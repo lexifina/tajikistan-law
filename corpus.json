@@ -1,0 +1,16 @@
+{
+ "corpus": "tj/national/acts",
+ "path": "tajikistan/national/acts",
+ "acts": 19231,
+ "future_branch": "future",
+ "publisher": "Majlisi namoyandagoni Majlisi Olii Jumhurii Tojikiston (parlament.tj)",
+ "name": "Tajikistan",
+ "code": "TJ",
+ "coverage": "19231 acts, 20714 dated versions from 1945-06-26 to 2026-02-16",
+ "history": "in-force",
+ "history_from": "1945-06-26",
+ "record_to": "2026-11-27",
+ "checked_on": "2026-11-27",
+ "record_note": "Publisher: Majlisi namoyandagoni Majlisi Olii Jumhurii Tojikiston (parlament.tj).",
+ "in_force_trailer": "In-force"
+}
