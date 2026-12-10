@@ -112,7 +112,7 @@ def main():
             'The 1994 original and the 1999 edition were not found online at an official source; they are named in earlier_laws.',
             'Belarusian ў in the publisher text is normalised to Tajik ӯ.',
         ],
-        'ai_use': ['none: no model wrote or transformed legal text; Claude Opus 5.5 wrote the scripts.'],
+        'ai_use': ['none: no model wrote or transformed legal text; an AI model wrote the scripts.'],
     }
     tmp = HERE / 'corpus.json.tmp'
     tmp.write_text(json.dumps(corpus, ensure_ascii=False, indent=1), encoding='utf-8', newline='\n')
