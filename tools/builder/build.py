@@ -539,9 +539,43 @@ def prepare(repo: Path) -> str | None:
     return remote
 
 
+KIND_FOLDERS = [  # an act without 'dir', by its title: the kind folder it is filed in (since 2026-12-17)
+    (re.compile(r'^(?:Қонуни конститутсионии|Конституционный закон)', re.I), 'qonunhoi-konstitutsioni'),
+    (re.compile(r'^(?:\S+\s+)?(?:Кодекс|Кодекси)\b', re.I), 'kodeksho'),
+    (re.compile(r'^(?:Қонуни|Закон)\b', re.I), 'qonunho'),
+    (re.compile(r'^(?:Қарори|Постановление)\s+(?:Ҳукумат|Правительств|№)', re.I), 'qarorhoi-hukumat'),
+    (re.compile(r'^Қарори Шӯрои Вазирон', re.I), 'qarorhoi-shuroi-vaziron'),
+]
+_FOLDERS: dict | None = None
+
+
+def folders() -> dict[str, str]:
+    """data/folders.json: {act id: folder} for the acts moved from the top level on 2026-12-17. Read beside the corpus
+    (tools/, as wave_loop.py runs the build) in the repository's data/, or next to this file's folder."""
+    global _FOLDERS
+    if _FOLDERS is None:
+        _FOLDERS = {}
+        for p in (Path.cwd().parent / 'data' / 'folders.json', HERE.parent.parent / 'data' / 'folders.json',
+                  HERE.parent / 'folders.json'):
+            if p.is_file():
+                _FOLDERS = json.loads(p.read_text(encoding='utf-8')).get('folders') or {}
+                break
+    return _FOLDERS
+
+
 def act_dir(act: dict) -> str:
-    # optional 'dir' (e.g. 'qonunho/2017'): the act's folder is <dir>/<slug>; without it, <slug> at the root
-    return f"{act['dir']}/{act['slug']}" if act.get('dir') else act['slug']
+    # optional 'dir' (e.g. 'qonunho/2017'): the act's folder is <dir>/<slug>. Without it, since 2026-12-17: the
+    # folder data/folders.json gives the act (the acts moved from the top level), else its kind's folder by its title
+    # (the Constitution stays konstitutsiya/; an act of no known kind goes in sanadhoi-digar/).
+    if act.get('dir'):
+        return f"{act['dir']}/{act['slug']}"
+    if act['slug'] in folders():
+        return folders()[act['slug']]
+    if act['slug'] == 'konstitutsiya':
+        return act['slug']
+    title = (act.get('title') or '').strip()
+    kind = next((f for rx, f in KIND_FOLDERS if rx.match(title)), 'sanadhoi-digar')
+    return f"{kind}/{act['slug']}"
 
 
 def act_files(act: dict, units: dict, prev: dict | None, keys: list[str] | None = None) -> dict[str, str | None]:
@@ -866,7 +900,9 @@ def docs_files(c: dict, folder: Path, raw: bytes, log: list[dict], tags: dict, d
     for name in ('on.py', 'check.py', 'build.py', 'SCHEMA.md', 'REPRODUCE.template.md'):
         text = (HERE / name).read_text(encoding='utf-8').replace('\r\n', '\n')
         # Passages for Lexifina's agents only (how sources are fetched, internal paths) stay out of the published copy.
-        text = re.sub(r'\n?', '', text, flags=re.S)
+        # (Written plainly, the markers were lost and this removed every newline of the published tools; the markers
+        # are [ ]-spaced as in gitlaw_common's build.py, lexifina/mexico-law#2.)
+        text = re.sub(r'\n?<!--[ ]private[ ]-->.*?<!--[ ]/private[ ]-->', '', text, flags=re.S)
         files[f'tools/{"check_repo.py" if name == "check.py" else name}'] = text
     # Every script and data file the country's fetch and parse use, so the repository alone can rebuild itself.
     # Subfolders (a helper agent's codes/ scripts) keep their relative path under tools/.

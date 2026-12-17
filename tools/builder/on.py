@@ -11,6 +11,10 @@ the source of truth: git cannot store dates before 1970, and reading the trailer
 in force on a day is the last commit on or before it that touches the act. Laws published but not yet in force live on
 the future branch, which is read for days after the newest commit on main. Merge commits are ignored. Standard library
 only.
+
+Until 2026-12-17 the codes, constitutional laws and the acts from andoz.tj and WIPO Lex were folders at the top
+level; data/folders.json gives each one's folder since (kodeksho/kodeksi-andoz/, ...). An act may be named either
+way (kodeksi-andoz or kodeksho/kodeksi-andoz), and commits before the move are read at the old path.
 """
 import datetime as dt
 import re
@@ -37,9 +41,42 @@ def branches() -> tuple[str, str | None]:
     return 'main', None
 
 
+_FOLDERS: dict | None = None
+
+
+def folders() -> dict[str, str]:
+    """{act id: folder} for the acts moved from the top level on 2026-12-17 (data/folders.json on main)."""
+    global _FOLDERS
+    if _FOLDERS is None:
+        import json
+        try:
+            _FOLDERS = json.loads(git('show', 'main:data/folders.json')).get('folders') or {}
+        except (subprocess.CalledProcessError, ValueError):
+            _FOLDERS = {}
+    return _FOLDERS
+
+
+def names(path: str) -> list[str]:
+    """A path under its act's folder now, then under the act's top-level folder before the move (when it moved)."""
+    top, _, rest = path.partition('/')
+    if top in folders():
+        new = folders()[top] + ('/' + rest if rest else '')
+        return [new, path]
+    back = {v: k for k, v in folders().items()}
+    for i in range(path.count('/') + 1, 0, -1):
+        head = '/'.join(path.split('/')[:i])
+        if head in back:
+            return [path, back[head] + path[len(head):]]
+    return [path]
+
+
+def exists(commit: str, path: str) -> bool:
+    return bool(git('ls-tree', '--name-only', commit, '--', path).strip())
+
+
 def history(branch: str, path: str) -> list[tuple[str, str, str]]:
-    """(commit, in-force day, author) for every commit touching path, newest first."""
-    out = git('log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)%x09%an', branch, '--', path)
+    """(commit, in-force day, author) for every commit touching path (under either name), newest first."""
+    out = git('log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)%x09%an', branch, '--', *names(path))
     rows = []
     for line in out.splitlines():
         h, d, a = (line.split('\t') + ['', ''])[:3]
@@ -69,13 +106,13 @@ def resolve(commit: str, act: str, unit: str) -> str | None:
         want = re.compile(rf'{re.escape(act)}/[a-z-]*0*{int(m.group(1))}{re.escape(m.group(2))}\.md$')
         hits = [f for f in files if want.match(f)]
         # A bare number means the article: "19" is art-019, not a transitional provision numbered 19.
-        arts = [f for f in hits if f.split('/', 1)[1].startswith(('art-', 'art'))]
+        arts = [f for f in hits if f.rsplit('/', 1)[1].startswith(('art-', 'art'))]
         if len(arts) == 1:
             return arts[0]
         if len(hits) == 1:
             return hits[0]
         if hits:
-            sys.exit(f'{unit} is ambiguous in {act}: {", ".join(h.split("/", 1)[1][:-3] for h in hits)}. Give the file name.')
+            sys.exit(f'{unit} is ambiguous in {act}: {", ".join(h.rsplit("/", 1)[1][:-3] for h in hits)}. Give the file name.')
     return None
 
 
@@ -98,11 +135,12 @@ def main():
             hit = commit_on(day, act)
             print(f'{act}\t' + (f'{hit[1]}\t{hit[0][:10]}\t{hit[2]}' if hit else 'not in force yet'))
         return
-    act = args[1]
+    act = args[1].rstrip('/')
     hit = commit_on(day, act)
     if not hit:
         sys.exit(f'{act} is not in the record on {day}: it took effect later, or the name is wrong (see `python tools/on.py {day}`).')
     commit = hit[0]
+    act = next((p for p in names(act) if exists(commit, p)), act)  # its folder in that commit: now, or before the move
     if len(args) > 2:
         path = resolve(commit, act, args[2])
         if not path:
