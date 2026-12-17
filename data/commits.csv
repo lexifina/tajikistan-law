@@ -10,7 +10,7 @@ day,kind,law,acts,files,branch
 1976-01-20,start,adlia-1551,sanadhoi-digar/1976/o-poryadke-soversheniya-notarialnykh-deystviy-gosudarstvennymi-notarialnymi-kont,1,main
 1977-04-28,start,adlia-162,sanadhoi-digar/1977/budapeshtskiy-dogovor-o-mezhdunarodnom-priznanii-deponirovaniya-mikroorganizmov,21,main
 1977-06-08,start,adlia-1153,sanadhoi-digar/1977/dopolnitelnyy-protokol-ii-k-zhenevskim-konventsiyam-ot-12-avgusta-1949-goda-kasa,29,main
-1979-12-17,start,adlia-43,kodeks-povedeniya-dolzhnostnykh-lits-po-podderzhaniyu-pravoporyadka,1,main
+1979-12-17,start,adlia-43,kodeksho/kodeks-povedeniya-dolzhnostnykh-lits-po-podderzhaniyu-pravoporyadka,1,main
 1981-05-11,start,adlia-8977,sanadhoi-digar/1981/448-polozhenie-o-gosudarstvennom-ispytanii-i-rayonirovanii-sortov-selskokhozyays,1,main
 1981-06-19,start,adlia-8973,qarorhoi-shuroi-vaziron/1981/171-postanovlenie-soveta-ministrov-sssr-ot-11-maya-1981g-448-o-gosudarstvennom-i,1,main
 1981-09-26,start,adlia-157,sanadhoi-digar/1981/nayrobskiy-dogovor-ob-okhrane-olimpiyskogo-simvola-ot-26-sentyabrya-1981-g,11,main
@@ -1184,7 +1184,7 @@ day,kind,law,acts,files,branch
 1994-08-03,start,adlia-5328,qarorhoi-shuroi-vaziron/1994/376-o-chastichnom-izmenenii-i-dopolnenii-postanovleniya-soveta-ministrov-respubl,1,main
 1994-08-04,start,adlia-5325,qarorhoi-shuroi-vaziron/1994/373-dar-borai-bo-hamkori-firmai-adzhind-svassital-alfayaj-italiya-sokhtani-zavod,1,main
 1994-08-05,start,adlia-9489,qarorhoi-majlisi-oli/1994/310-ob-uchrezhdenii-gosudarstvennogo-reestra-yuridicheskikh-aktov-respubliki-tad,1,main
-1994-08-05,start,,vodnyy-kodeks,140,main
+1994-08-05,start,,kodeksho/vodnyy-kodeks,140,main
 1994-08-08,start,adlia-5329,qarorhoi-shuroi-vaziron/1994/378-o-razreshenii-otgruzki-khlopka-volokna-kolkhozu-kommunizm-bokhtarskogo-rayon,1,main
 1994-08-09,start,adlia-5330,qarorhoi-shuroi-vaziron/1994/379-dar-borai-az-ikhtiyori-vazorati-ghallai-jumhurii-tojikiston-ba-hayati-vazora,1,main
 1994-08-09,start,adlia-5331,qarorhoi-shuroi-vaziron/1994/381-dar-borai-tashabbusi-tashkilotu-korkhonahoi-nohiyahoi-panjakent-ayni-va-masc,1,main
@@ -1739,7 +1739,7 @@ day,kind,law,acts,files,branch
 1995-11-02,start,adlia-1097,qarorhoi-hukumat/1995/666-dar-borai-sozishnomai-bayni-hukumati-jumhurii-tojikiston-va-hukumati-jumhuri,1,main
 1995-11-02,start,adlia-4984,qarorhoi-hukumat/1995/667-dar-borai-sozishnomai-bayni-hukumati-jumhurii-tojikiston-va-hukumati-jumhuri,1,main
 1995-11-02,start,adlia-1098,qarorhoi-hukumat/1995/668-dar-borai-loihai-sozishnomai-bayni-jumhurii-qazoqiston-jumhurii-qirghiziston,1,main
-1995-11-03,start,adlia-117,konstitutsionnyy-zakon-o-pravitelstve,29,main
+1995-11-03,start,adlia-117,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-pravitelstve,29,main
 1995-11-03,law,adlia-9162,qonunho/1990/136-o-konstitutsionnom-nadzore-v-tadzhikskoy-ssr,31,main
 1995-11-04,start,adlia-17,qonunho/1995/110-dar-borai-advokatura,34,main
 1995-11-04,start,adlia-18,qonunho/1995/114-dar-borai-khususigardonii-fondi-manzil-dar-jumhurii-tojikiston,24,main
@@ -1748,7 +1748,7 @@ day,kind,law,acts,files,branch
 1995-11-04,start,adlia-3939,qonunho/1995/213-dar-borai-mavridi-amal-qaror-dodani-kodeksi-murofiavii-khojagii-jumhurii-toj,7,main
 1995-11-04,start,,qarorhoi-majlisi-oli/1994/232-o-primenenii-kontrolno-kassovykh-mashin-pri-osushestvlenii-denezhnykh-rasche,1,main
 1995-11-04,start,,qonunho/1994/993-o-vynuzhdennykh-migrantakh,17,main
-1995-11-04,start,adlia-14,qonuni-konstitutsionii-dar-borai-viloyati-mukhtori-kuhistoni-badakhshon,31,main
+1995-11-04,start,adlia-14,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-viloyati-mukhtori-kuhistoni-badakhshon,31,main
 1995-11-04,unexplained,,qonunho/1992/557-o-poryadke-razresheniya-khozyaystvennykh-sporov-arbitrazhnymi-sudami-respubl,123,main
 1995-11-04,unexplained,,qarorhoi-hukumat/1995/606-dar-borai-tasisi-kontserni-davlatii-tojikzhilkommunservis,1,main
 1995-11-08,start,adlia-4986,qarorhoi-hukumat/1995/669-dar-borai-loihai-qarori-majlisi-olii-jumhurii-tojikiston-dar-khususi-beetibo,1,main
@@ -2164,7 +2164,7 @@ day,kind,law,acts,files,branch
 1996-12-14,start,adlia-55,qonunho/1996/339-o-gosudarstvennoy-tayne,34,main
 1996-12-14,start,adlia-577,qarorhoi-majlisi-oli/1996/347-ob-utverzhdenii-polozheniya-o-distsiplinarnoy-otvetstvennosti-sudey-sudov-re,1,main
 1996-12-14,start,adlia-2236,qonunho/1996/385-o-sobstvennosti-v-respublike-tadzhikistan,43,main
-1996-12-14,start,,konstitutsionnyy-zakon-o-statuse-narodnogo-deputata,38,main
+1996-12-14,start,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-statuse-narodnogo-deputata,38,main
 1996-12-14,law,adlia-22485,qonunho/1993/879-o-denezhnoy-sisteme-respubliki-tadzhikistan,16,main
 1996-12-14,unexplained,,qonunho/1992/559-o-poryadke-otzyva-narodnogo-deputata-respubliki-tadzhikistan-deputata-mestno,12,main
 1996-12-23,start,adlia-1965,sanadhoi-digar/1996/polozhenie-o-poryadke-formirovaniya-i-ispolzovaniya-fonda-pokrytiya-vozmozhnykh,1,main
@@ -2611,7 +2611,7 @@ day,kind,law,acts,files,branch
 1997-12-12,start,adlia-9328,qarorhoi-majlisi-oli/1997/512-o-vvedenii-v-deystvie-zakona-respubliki-tadzhikistan-o-gosudarstvennykh-zaku,1,main
 1997-12-12,start,adlia-347,qonunho/1997/513-ob-uproshennoy-sisteme-nalogooblozheniya-ucheta-i-otchetnosti-dlya-subektov,7,main
 1997-12-12,start,,qonunho/1992/544-o-dekhkanskom-fermerskom-khozyaystve,27,main
-1997-12-12,start,,kodeksi-manzili,156,main
+1997-12-12,start,,kodeksho/kodeksi-manzili,156,main
 1997-12-13,start,adlia-3572,qarorhoi-majlisi-oli/1997/536-o-prisoedinenii-respubliki-tadzhikistan-k-monrealskomu-protokolu-po-veshestv,1,main
 1997-12-16,start,adlia-8518,qarorhoi-hukumat/1997/512-o-realizatsii-aktsiy-aktsionernogo-obshestva-vakhsh-goroda-kurgan-tyube,1,main
 1997-12-16,start,adlia-9343,sanadhoi-digar/1997/513-zayavka-na-uchastie-v-tendere-po-prodazhe-obekta-privatizatsii-ot-16-dekabry,1,main
@@ -2653,7 +2653,7 @@ day,kind,law,acts,files,branch
 1997-12-27,law,adlia-3491,qarorhoi-hukumat/1995/19-ob-utverzhdenii-struktury-i-chislennosti-tsentralnogo-apparata-ministerstva-k,1,main
 1997-12-27,unexplained,,qarorhoi-hukumat/1995/443-dar-borai-tasdiqi-nizomnomai-vazorati-farhang-va-ittilooti-jumhurii-tojikist,1,main
 1997-12-27,unexplained,,sanadhoi-digar/1995/443-nizomnomai-vazorati-farhang-va-ittilooti-jumhurii-tojikiston-az-29-iyuni-sol,1,main
-1997-12-27,unexplained,,kodeksi-manzili,156,main
+1997-12-27,unexplained,,kodeksho/kodeksi-manzili,156,main
 1997-12-31,start,adlia-8594,qarorhoi-hukumat/1997/572-o-normirovanii-raskhoda-teplovoy-i-elektricheskoy-energii-v-narodnom-khozyay,1,main
 1997-12-31,start,adlia-8595,sanadhoi-digar/1997/572-osnovnye-polozheniya-po-normirovaniyu-raskhoda-elektricheskoy-i-teplovoy-ene,1,main
 1998-01-01,start,adlia-257,qonunho/1997/500-o-gosudarstvennom-byudzhete-respubliki-tadzhikistan-na-1998-god,31,main
@@ -2808,7 +2808,7 @@ day,kind,law,acts,files,branch
 1998-05-22,start,adlia-118,qonunho/1998/611-dar-borai-maqomoti-amniyati-davlati,27,main
 1998-05-22,start,adlia-137,qonunho/1998/651-dar-borai-faoliyati-operativi-justujui,24,main
 1998-05-22,start,,qonunho/1994/979-dar-borai-garav,70,main
-1998-05-22,start,,konstitutsionnyy-zakon-o-madzhlisi-oli,113,main
+1998-05-22,start,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-madzhlisi-oli,113,main
 1998-05-25,start,adlia-8172,qarorhoi-hukumat/1998/187-dar-borai-tashkili-kori-mablaghguzori-ba-istehsoli-pakhta-dar-jumhurii-tojik,1,main
 1998-05-26,start,adlia-1718,sanadhoi-digar/1998/71-o-respublikanskom-tsentre-sudebnoy-i-kriminalisticheskoy-ekspertizy-ministers,1,main
 1998-05-28,start,adlia-27884,qarorhoi-hukumat/1992/178-dar-borai-baze-tadbirhoi-tatbiqi-farmoni-prezidenti-jumhurii-tojikiston-az-1,1,main
@@ -3019,7 +3019,7 @@ day,kind,law,acts,files,branch
 1998-11-13,start,adlia-191,qarorhoi-majlisi-oli/1998/707-o-poryadke-primeneniya-postanovleniya-madzhlisi-oli-respubliki-tadzhikistan,1,main
 1998-11-13,start,adlia-8755,qarorhoi-majlisi-oli/1998/727-o-vvedenii-v-deystvie-zakona-respubliki-tadzhikistan-ob-avtorskom-prave-i-sm,1,main
 1998-11-13,start,,qonunho/1993/901-dar-borai-dodani-khun-va-juzhoi-on,15,main
-1998-11-13,start,,konstitutsionnyy-zakon-ob-ekonomicheskikh-sudakh,44,main
+1998-11-13,start,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-ob-ekonomicheskikh-sudakh,44,main
 1998-11-16,start,,qarorhoi-hukumat/1998/190-dar-borai-tadbirhoi-ilovagi-oid-ba-rafi-oqibathoi-ofati-tabii-dar-jumhurii-t,1,main
 1998-11-20,start,adlia-9428,sanadhoi-digar/1998/1111-o-nekotorykh-merakh-po-zashite-potrebitelskogo-rynka-respubliki-tadzhikista,1,main
 1998-11-20,start,adlia-4212,sanadhoi-digar/1998/304-polozhenie-o-poryadke-osushestvleniya-valyutnogo-kontrolya-za-obosnovannosty,1,main
@@ -3690,7 +3690,7 @@ day,kind,law,acts,files,branch
 2000-04-19,start,adlia-6330,qarorhoi-hukumat/2000/171-dar-khususi-tadbirhoi-ilovagii-tatbiqi-farmoni-prezidenti-jumhurii-tojikisto,1,main
 2000-04-19,start,adlia-20236,farmonhoi-prezident/2000/250-dar-borai-tasdiqi-nizomnoma-tartib-va-sharthoi-adoi-khizmat-az-jonibi-hayti,1,main
 2000-04-19,start,adlia-20237,sanadhoi-digar/2000/250-nizomnoma-tartib-va-sharthoi-adoi-khizmat-az-jonibi-hayti-qatori-va-rohbarik,1,main
-2000-04-19,unexplained,,konstitutsionnyy-zakon-o-madzhlisi-oli,113,main
+2000-04-19,unexplained,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-madzhlisi-oli,113,main
 2000-04-26,start,adlia-421,qarorhoi-majlisi-oli/2000/95-ob-izbranii-narodnykh-zasedateley-verkhovnogo-suda-respubliki-tadzhikistan,1,main
 2000-04-28,start,adlia-1529,sanadhoi-digar/2000/4-7-o-magistrature,1,main
 2000-04-29,start,adlia-1411,sanadhoi-digar/2000/100-instruktsiya-100-o-poryadke-registratsii-bankov-ikh-podrazdeleniy-i-litsenzi,1,main
@@ -3754,9 +3754,9 @@ day,kind,law,acts,files,branch
 2000-06-06,start,adlia-1226,qarorhoi-majlisi-oli/2000/82-o-ratifikatsii-soglasheniya-mezhdu-respublikoy-tadzhikistan-i-respublikoy-kaz,1,main
 2000-06-06,start,adlia-1223,qarorhoi-majlisi-oli/2000/83-o-ratifikatsii-konventsii-o-mezhdunarodnykh-avtomobilnykh-perevozkakh-passazh,1,main
 2000-06-06,start,adlia-1227,qarorhoi-majlisi-oli/2000/84-o-ratifikatsii-soglasheniya-mezhdu-respublikoy-tadzhikistan-i-respublikoy-kaz,1,main
-2000-06-06,start,,konstitutsionnyy-zakon-o-statuse-sudey-v-respublike-tadzhikistan,25,main
-2000-06-06,start,,konstitutsionnyy-zakon-o-sudoustroystve,58,main
-2000-06-06,start,,konstitutsionnyy-zakon-o-verkhovnom-sude,52,main
+2000-06-06,start,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-statuse-sudey-v-respublike-tadzhikistan,25,main
+2000-06-06,start,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-sudoustroystve,58,main
+2000-06-06,start,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-verkhovnom-sude,52,main
 2000-06-08,unexplained,,qarorhoi-hukumat/1997/460-dar-borai-tadbirhoi-takhirnopazir-oid-ba-behtar-namudani-parvarishi-tukhmii,1,main
 2000-06-13,start,adlia-8869,qarorhoi-hukumat/2000/236-dar-borai-loihai-sozishnomai-bayni-kumitai-gumruki-nazdi-hukumati-jumhurii-t,1,main
 2000-06-13,start,adlia-6410,qarorhoi-hukumat/2000/237-dar-borai-loihai-sozishnomai-bayni-kumitai-gumruki-nazdi-hukumati-jumhurii-t,1,main
@@ -3821,7 +3821,7 @@ day,kind,law,acts,files,branch
 2000-07-03,start,adlia-6435,qarorhoi-hukumat/2000/286-dar-borai-rizoiyat-dodan-baroi-tasis-namudani-rayosati-hisobi-khojagii-savdo,1,main
 2000-07-08,start,adlia-6436,qarorhoi-hukumat/2000/287-dar-borai-omoda-sokhtani-sohahoi-khojagii-khalqi-jumhuri-baroi-faoliyat-dar,1,main
 2000-07-10,start,adlia-1460,sanadhoi-digar/2000/103-ob-ustanovlenii-limitov-otkrytoy-valyutnoy-pozitsii-i-kontrole-za-ikh-soblyu,1,main
-2000-07-10,start,adlia-2385,kodeks-povedeniya-sozdateley-mezhbankovskogo-valyutnogo-rynka-respubliki-tadzhik,1,main
+2000-07-10,start,adlia-2385,kodeksho/kodeks-povedeniya-sozdateley-mezhbankovskogo-valyutnogo-rynka-respubliki-tadzhik,1,main
 2000-07-10,start,adlia-2416,sanadhoi-digar/2000/programma-provedeniya-kvalifikatsionnykh-ekzamenov-na-poluchenie-kvalifikatsionn,1,main
 2000-07-14,start,adlia-6437,qarorhoi-hukumat/2000/289-dar-borai-tasdiqi-sozishnoma-oid-ba-tasisi-bozori-umumii-kishovarzii-kishvar,1,main
 2000-07-18,start,adlia-6440,qarorhoi-hukumat/2000/291-dar-borai-baze-tadbirho-jihati-tatbiqi-qonuni-jumhurii-tojikiston-dar-borai,1,main
@@ -3971,7 +3971,7 @@ day,kind,law,acts,files,branch
 2000-10-19,start,adlia-1045,qarorhoi-hukumat/2000/409-dar-borai-tasdiqi-sozishnoma-oid-ba-tarifi-umumii-gumrukii-davlathoi-azoi-it,1,main
 2000-10-19,start,adlia-6528,qarorhoi-hukumat/2000/410-dar-borai-tasdiqi-protokol-oid-ba-nazorati-gumrukii-mol-va-vositahoi-naqliyo,1,main
 2000-10-20,start,adlia-9214,qarorhoi-majlisi-oli/2000/148-postanovlenie-soveta-madzhlisi-namoyandagon-madzhlisi-oli-respubliki-tadzhik,1,main
-2000-10-20,law,adlia-4234,vodnyy-kodeks,140,main
+2000-10-20,law,adlia-4234,kodeksho/vodnyy-kodeks,140,main
 2000-10-22,start,adlia-1511,farmoishhoi-prokurori-generali/2000/50-ob-uluchshenii-organizatsii-obshenadzornoy-deyatelnosti-transportnykh-prokura,1,main
 2000-10-22,start,adlia-1512,farmoishhoi-prokurori-generali/2000/51-o-neotlozhnykh-merakh-po-usileniyu-prokurorskogo-nadzora-za-ispolneniem-zakon,1,main
 2000-10-23,start,adlia-911,qarorhoi-majlisi-oli/2000/229-o-soglashenii-o-vzaimodeystvii-gosudarstv-uchastnikov-sodruzhestva-nezavisim,1,main
@@ -4049,7 +4049,7 @@ day,kind,law,acts,files,branch
 2000-11-29,start,adlia-934,qarorhoi-majlisi-oli/2000/184-ob-ustanovlenii-klassnykh-chinov-rabotnikam-soveta-yustitsii-respubliki-tadz,1,main
 2000-11-29,start,,qonunho/1995/206-o-prezidentskoy-gvardii-respubliki-tadzhikistan,19,main
 2000-11-29,start,adlia-4234,qonunho/2000/34-dar-borai-qabuli-kodeksi-obi-jumhurii-tojikiston,1,main
-2000-11-29,start,,konstitutsionnyy-zakon-o-voennykh-sudakh,32,main
+2000-11-29,start,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-voennykh-sudakh,32,main
 2000-11-29,law,adlia-927,qonunho/1993/885-o-gosudarstvennom-vnutrennem-dolge-respubliki-tadzhikistan,7,main
 2000-11-29,law,adlia-942,qonunho/1997/507-o-transporte,24,main
 2000-11-29,law,adlia-945,qonunho/1994/993-o-vynuzhdennykh-migrantakh,17,main
@@ -4239,7 +4239,7 @@ day,kind,law,acts,files,branch
 2001-04-19,start,adlia-1890,qarorhoi-hukumat/2001/206-dar-borai-holati-tashkili-nazorati-ijroi-sanadhoi-meyoriyu-huquqii-prezident,1,main
 2001-04-19,start,,sanadhoi-digar/1997/294-nizomnomai-nazorati-davlati-ba-istifoda-va-hifzi-zamin-dar-jumhurii-tojikist,1,main
 2001-04-19,start,,sanadhoi-digar/1999/31-nizomnomai-kumitahoi-mahallii-zamin-az-4-fevrali-soli-1999-31,1,main
-2001-04-19,start,adlia-2380,kodeks-professionalnoy-etiki-auditorov,1,main
+2001-04-19,start,adlia-2380,kodeksho/kodeks-professionalnoy-etiki-auditorov,1,main
 2001-04-19,unexplained,,qarorhoi-hukumat/1999/31-masalahoi-kumitai-oid-ba-zakhirahoi-zamin-va-zaminsozii-nazdi-hukumati-jumhur,1,main
 2001-04-19,unexplained,,sanadhoi-digar/1999/31-nizomnomai-kumitai-zakhirahoi-zamin-va-zaminsozii-nazdi-hukumati-jumhurii-toj,1,main
 2001-04-19,unexplained,,qarorhoi-hukumat/1995/377-dar-borai-tasdiq-namudani-hayati-komissiyai-davlati-tojikiston,1,main
@@ -4256,7 +4256,7 @@ day,kind,law,acts,files,branch
 2001-05-12,start,,qonunho/1997/413-dar-borai-tarbiyai-jismoni-va-varzish,31,main
 2001-05-12,start,,qonunho/1997/525-dar-borai-monopoliyahoi-tabii,14,main
 2001-05-12,start,,qonunho/1994/dar-borai-din-va-tashkilothoi-dini,32,main
-2001-05-12,unexplained,,konstitutsionnyy-zakon-o-pravitelstve,29,main
+2001-05-12,unexplained,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-pravitelstve,29,main
 2001-05-22,start,adlia-1892,qarorhoi-hukumat/2001/217-dar-borai-tashakkuli-nishondihandahoi-durnamoi-bujeti-davlatii-jumhurii-toji,1,main
 2001-05-25,start,adlia-1533,sanadhoi-digar/2001/91-polozhenie-o-poryadke-litsenzirovaniya-v-oblasti-televideniya-i-radioveshaniy,1,main
 2001-05-28,start,adlia-5813,qarorhoi-hukumat/2001/220-dar-borai-tasdiqi-naqshai-chorabiniho-oid-ba-tatbiqi-vazifaho-va-nishondodho,1,main
@@ -4407,12 +4407,12 @@ day,kind,law,acts,files,branch
 2001-08-06,start,adlia-1445,qarorhoi-hukumat/2001/373-dar-borai-baze-choraho-oid-ba-tatbiqi-kodeksi-obi-jumhurii-tojikiston,1,main
 2001-08-06,start,,qarorhoi-hukumat/1996/414-dar-borai-jori-namudani-pasporti-shahvandi-jumhurii-tojikiston,1,main
 2001-08-06,law,adlia-1196,qonunho/2000/4-dar-borai-shuroi-adliyai-jumhurii-tojikiston,15,main
-2001-08-06,unexplained,,konstitutsionnyy-zakon-o-statuse-narodnogo-deputata,38,main
-2001-08-06,unexplained,,konstitutsionnyy-zakon-o-statuse-sudey-v-respublike-tadzhikistan,25,main
-2001-08-06,unexplained,,konstitutsionnyy-zakon-o-sudoustroystve,58,main
-2001-08-06,unexplained,,konstitutsionnyy-zakon-o-verkhovnom-sude,52,main
-2001-08-06,unexplained,,konstitutsionnyy-zakon-o-voennykh-sudakh,32,main
-2001-08-06,unexplained,,konstitutsionnyy-zakon-ob-ekonomicheskikh-sudakh,44,main
+2001-08-06,unexplained,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-statuse-narodnogo-deputata,38,main
+2001-08-06,unexplained,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-statuse-sudey-v-respublike-tadzhikistan,25,main
+2001-08-06,unexplained,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-sudoustroystve,58,main
+2001-08-06,unexplained,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-verkhovnom-sude,52,main
+2001-08-06,unexplained,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-voennykh-sudakh,32,main
+2001-08-06,unexplained,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-ob-ekonomicheskikh-sudakh,44,main
 2001-08-07,start,adlia-8876,qarorhoi-hukumat/2001/380-dar-borai-jambasti-taraqqiyoti-iqtisodi-va-ijtimoii-jumhurii-tojikiston-dar,1,main
 2001-08-07,start,adlia-8874,qarorhoi-hukumat/2001/382-dar-borai-tasisi-komissiyai-bayniidoravii-mashvarati-oid-ba-naqliyot,1,main
 2001-08-07,start,adlia-8873,qarorhoi-hukumat/2001/385-dar-borai-limiti-shumorai-umumii-kormandoni-maqomoti-hokimiyati-ijroiya-dar,1,main
@@ -5340,8 +5340,8 @@ day,kind,law,acts,files,branch
 2003-07-31,start,adlia-5836,qarorhoi-hukumat/2003/322-dar-khususi-maqul-donistani-loihai-sozishnomai-tekhnikii-bayni-vazorati-naql,1,main
 2003-08-01,start,adlia-1931,qonunho/2003/41-dar-borai-kafolati-amonathoi-shakhsoni-voqei,19,main
 2003-08-01,start,adlia-1894,qonunho/2003/42-dar-borai-bekhatarii-radiatsioni,34,main
-2003-08-01,start,,kodeksi-murofiavii-khojagii,216,main
-2003-08-01,start,,qonuni-dar-borai-hunarhoi-badeii-khalqi,22,main
+2003-08-01,start,,kodeksho/kodeksi-murofiavii-khojagii,216,main
+2003-08-01,start,,qonunho/qonuni-dar-borai-hunarhoi-badeii-khalqi,22,main
 2003-08-01,law,adlia-1883,qonunho/1991/366-o-zanyatosti-naseleniya,40,main
 2003-08-04,start,adlia-5840,qarorhoi-hukumat/2003/334-dar-borai-peshnihodi-khulosahoi-hukumati-jumhurii-tojikiston-ba-loihahoi-qon,3,main
 2003-08-04,start,adlia-23988,qarorhoi-hukumat/2003/337-dar-borai-iltimosnomai-majlisi-vakiloni-khalqi-viloyati-sughd-oid-ba-taghyir,1,main
@@ -5530,8 +5530,8 @@ day,kind,law,acts,files,branch
 2003-12-08,start,adlia-2372,qonunho/2003/67-dar-borai-yorii-narkologi,30,main
 2003-12-08,start,,qonunho/1993/792-dar-borai-status-va-zamonathoi-himoyai-ijtimoi-va-huquqii-khizmatchiyoni-har,35,main
 2003-12-08,start,,qonunho/1993/899-dar-borai-maorif,50,main
-2003-12-08,start,,konstitutsionnyy-zakon-ob-organakh-prokuratury,63,main
-2003-12-08,start,,tamozhennyy-kodeks,453,main
+2003-12-08,start,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-ob-organakh-prokuratury,63,main
+2003-12-08,start,,kodeksho/tamozhennyy-kodeks,453,main
 2003-12-08,law,adlia-1925,qonunho/1998/698-dar-borai-sanadhoi-meyoriyu-huquqi qonunho/1999/900-dar-borai-tartibi-intishori-qonunhoi-jumhurii-tojikiston,65,main
 2003-12-08,law,adlia-2013,qonunho/1997/423-ob-osnovakh-byudzhetnogo-ustroystva-i-byudzhetnogo-protsessa,19,main
 2003-12-08,unexplained,,qonunho/1992/550-o-bankrotstve-predpriyatiy,40,main
@@ -5633,8 +5633,8 @@ day,kind,law,acts,files,branch
 2004-02-26,start,,sanadhoi-digar/2002/dasturulamali-120-oidi-tartibi-az-jonibi-bonkhoi-vakolatdor-kushodan-va-pesh-bur,1,main
 2004-02-28,start,,qonunho/2002/90-dar-borai-yorii-ravonpizishki,45,main
 2004-02-28,start,,qonunho/1994/985-dar-borai-zotparvari,14,main
-2004-02-28,start,,qonuni-dar-borai-ikhtiro,42,main
-2004-02-28,start,,qonuni-dar-borai-namunahoi-sanoati,35,main
+2004-02-28,start,,qonunho/qonuni-dar-borai-ikhtiro,42,main
+2004-02-28,start,,qonunho/qonuni-dar-borai-namunahoi-sanoati,35,main
 2004-02-28,law,adlia-2320,qonunho/1995/132-dar-borai-mudofiai-grazhdani,39,main
 2004-02-28,unexplained,,qonunho/1992/496-o-gosudarstvennoy-poshline,7,main
 2004-03-01,start,adlia-2325,qarorhoi-hukumat/2004/101-dar-khususi-tasdiqi-farmoni-komissiyai-bayniidoravii-nazdi-vazorati-moliyai,1,main
@@ -5775,7 +5775,7 @@ day,kind,law,acts,files,branch
 2004-05-15,start,adlia-2546,qarorhoi-hukumat/2004/210-dar-borai-naqshai-chorabiniho-jihati-tatbiqi-nishondihandahoe-ki-dar-payomi,1,main
 2004-05-17,start,adlia-2482,qonunho/2004/24-dar-borai-mintaqahoi-ozodi-iqtisodi-dar-jumhurii-tojikiston,22,main
 2004-05-17,start,adlia-2496,qonunho/2004/29-dar-borai-tender,39,main
-2004-05-17,start,,nalogovyy-kodeks,298,main
+2004-05-17,start,,kodeksho/nalogovyy-kodeks,298,main
 2004-05-17,law,adlia-2495,qonunho/1993/899-dar-borai-maorif,50,main
 2004-05-17,law,adlia-2500,qonunho/1992/650-dar-borai-milisa,43,main
 2004-05-17,law,adlia-2506,qonunho/1993/893-dar-borai-aloqa,39,main
@@ -5821,7 +5821,7 @@ day,kind,law,acts,files,branch
 2004-06-09,start,adlia-2805,qarorhoi-majlisi-oli/2004/1140-o-ratifikatsii-protokola-o-vnesenii-izmeneniy-i-dopolneniy-v-soglashenie-ob,1,main
 2004-06-09,start,adlia-5465,qarorhoi-hukumat/2004/256-dar-khususi-maqul-donistani-loihai-sozishnoma-bayni-hukumati-jumhurii-tojiki,1,main
 2004-06-14,start,adlia-3086,farmonhoi-prezident/2004/1343-dar-borai-tasdiqi-kodeksi-odobi-khizmatchii-davlati,1,main
-2004-06-14,start,adlia-2678,kodeksi-odobi-khizmatchii-davlati,1,main
+2004-06-14,start,adlia-2678,kodeksho/kodeksi-odobi-khizmatchii-davlati,1,main
 2004-06-16,start,,qarorhoi-hukumat/2001/10-dar-borai-muhojirati-ikhtiyorii-marhila-ba-marhilai-oilahoi-javon-az-viloyati,1,main
 2004-06-16,start,adlia-2806,qarorhoi-majlisi-oli/2004/1144-o-ratifikatsii-soglasheniya-o-pravovom-statuse-dolzhnostnykh-lits-i-sotrudn,1,main
 2004-06-16,start,adlia-2807,qarorhoi-majlisi-oli/2004/1145-o-ratifikatsii-dogovora-mezhdu-respublikoy-tadzhikistan-i-ukrainoy-o-pereda,1,main
@@ -6039,8 +6039,8 @@ day,kind,law,acts,files,branch
 2004-12-03,start,adlia-10314,sanadhoi-digar/2004/482-nizomnomai-tanzimi-davlati-dar-sohai-tamini-bekhatarii-radiatsioni-az-3-deka,1,main
 2004-12-03,start,adlia-3286,qarorhoi-hukumat/2004/483-dar-borai-komissiyai-davlatii-zakhirahoi-kandanihoi-foidanoki-nazdi-hukumati,1,main
 2004-12-03,start,adlia-5430,sanadhoi-digar/2004/polozhenie-o-konsultativnom-sovete-rukovoditeley-gosudarstvennykh-arkhivnykh-slu,1,main
-2004-12-03,law,adlia-3026,tamozhennyy-kodeks,453,main
-2004-12-03,law,adlia-3029,nalogovyy-kodeks qonunho/1999/902-dar-borai-muqarrar-namudani-koeffitsienthoi-indeksatsiyai-meyori-andozi-zami,301,main
+2004-12-03,law,adlia-3026,kodeksho/tamozhennyy-kodeks,453,main
+2004-12-03,law,adlia-3029,kodeksho/nalogovyy-kodeks qonunho/1999/902-dar-borai-muqarrar-namudani-koeffitsienthoi-indeksatsiyai-meyori-andozi-zami,301,main
 2004-12-03,unexplained,,qarorhoi-hukumat/1999/389-dar-borai-tasdiqi-nizomnomai-tartibi-barasmiyatdarori-va-dodani-sertifikatho,1,main
 2004-12-03,unexplained,,qarorhoi-hukumat/1997/437-dar-borai-ba-nizom-darovardani-marakai-omodagi-va-guzaronidani-haj,1,main
 2004-12-06,start,adlia-3308,qarorhoi-majlisi-oli/2004/1829-o-konventsii-o-zapreshenii-razrabotki-proizvodstva-i-nakopleniya-zapasov-ba,1,main
@@ -6094,7 +6094,7 @@ day,kind,law,acts,files,branch
 2004-12-31,unexplained,,qarorhoi-hukumat/1996/98-dar-borai-tasdiq-namudani-nizomnomai-kumitai-kor-bo-zanon-va-oilai-nazdi-huku,1,main
 2004-12-31,unexplained,,sanadhoi-digar/1996/98-nizomnomai-kumitai-kor-bo-zanon-va-oilai-nazdi-hukumati-jumhurii-tojikiston-a,1,main
 2005-01-01,start,adlia-3029,qonunho/2004/61-dar-borai-qabul-namudani-kodeksi-andozi-jumhurii-tojikiston-va-mavridi-amal-q,5,main
-2005-01-01,start,,qonuni-dar-borai-qabul-namudani-kodeksi-gumruki-jumhurii-tojikiston-va-mavrid,6,main
+2005-01-01,start,,qonunho/qonuni-dar-borai-qabul-namudani-kodeksi-gumruki-jumhurii-tojikiston-va-mavrid,6,main
 2005-01-04,start,adlia-3202,farmonhoi-prezident/2005/1430-dar-borai-tasdiqi-naqshai-chorabiniho-jihati-tatbiqi-suporishu-dasturhoi-pr,1,main
 2005-01-10,start,adlia-3528,qarorhoi-majlisi-oli/2005/1853-ob-itogakh-raboty-s-obrasheniyami-grazhdan-v-madzhlisi-namoyandagon-madzhli,1,main
 2005-01-11,start,adlia-3201,qarorhoi-hukumat/2005/12-dar-borai-tamdid-namudani-qarzhoi-jamiyati-sahomii-pushidai-somon-sughd-va-ja,1,main
@@ -6401,7 +6401,7 @@ day,kind,law,acts,files,branch
 2005-07-16,start,adlia-6205,qarorhoi-hukumat/2005/253-dar-borai-tasdiqi-nizomnomai-muvaqqatii-tasis-va-istifodabarii-fondi-innovat,1,main
 2005-07-16,start,adlia-6206,sanadhoi-digar/2005/253-nizomnomai-muvaqqatii-tasis-va-istifodabarii-fondi-innovatsionii-shirkati-sa,1,main
 2005-07-25,law,adlia-3771,qonunho/1999/875-dar-borai-muboriza-bar-ziddi-korrupsiya,19,main
-2005-07-25,unexplained,,konstitutsionnyy-zakon-ob-organakh-prokuratury,63,main
+2005-07-25,unexplained,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-ob-organakh-prokuratury,63,main
 2005-07-29,start,adlia-9020,farmonhoi-prezident/2005/1579-dar-borai-vorid-namudini-ilova-ba-farmoni-prezidenti-jumhurii-tojikiston-az,1,main
 2005-07-29,start,,farmonhoi-prezident/1996/609-dar-borai-tasis-dodani-stipendiyai-prezidenti-jumhurii-tojikiston-baroi-doni,1,main
 2005-08-01,start,,qarorhoi-hukumat/2005/128-dar-borai-tajlili-jashni-1025-solagii-abuali-ibni-sino,1,main
@@ -6634,7 +6634,7 @@ day,kind,law,acts,files,branch
 2005-12-21,start,adlia-9029,farmonhoi-prezident/2005/1659-oid-ba-behtar-namudani-faoliyati-sudyahoi-jumhuri,1,main
 2005-12-22,start,adlia-9935,sanadhoi-digar/2005/sukhanronii-prezidenti-jumhurii-tojikiston-e-sh-rahmonov-dar-muloqot-bo-kormando,1,main
 2005-12-26,start,adlia-8433,sanadhoi-digar/2005/25-poryadok-provedeniya-ispytanii-i-utverzhdeniya-tipa-sredstv-izmereniy-pr-50-2,1,main
-2005-12-26,start,,qonuni-dar-borai-hifzi-ittiloot,20,main
+2005-12-26,start,,qonunho/qonuni-dar-borai-hifzi-ittiloot,20,main
 2005-12-27,start,adlia-5655,qarorhoi-hukumat/2005/493-dar-borai-tasisi-muassisai-davlatii-markazi-idorai-loihai-idorakunii-zakhira,1,main
 2005-12-27,start,adlia-5656,sanadhoi-digar/2005/493-oinnomai-muasisai-davlatii-markazi-idorai-loihai-idorakunii-zakhirahoi-obii,1,main
 2005-12-28,start,,qonunho/2004/1-dar-borai-muomiloti-mavodi-tarkandai-tainoti-grazhdani,28,main
@@ -7154,7 +7154,7 @@ day,kind,law,acts,files,branch
 2006-12-22,start,adlia-7274,qonunho/2006/220-dar-borai-mohiparvari,21,main
 2006-12-22,start,adlia-7275,qonunho/2006/221-dar-borai-himoyai-ghizodihii-tabiii-kudakon,20,main
 2006-12-22,start,adlia-7277,qonunho/2006/223-qonuni-jumhurii-tojikiston-az-22-dekabri-soli-2006-223-dar-borai-himoyai-aho,23,main
-2006-12-22,start,,qonuni-dar-borai-hifzi-huquqii-topologiyahoi-mikroskhemahoi-integrali,24,main
+2006-12-22,start,,qonunho/qonuni-dar-borai-hifzi-huquqii-topologiyahoi-mikroskhemahoi-integrali,24,main
 2006-12-28,start,,qarorhoi-hukumat/2004/100-dar-borai-judo-namudani-qismi-mablaghhoe-ki-az-hisobi-ijorai-amvoli-davlati,1,main
 2006-12-28,start,,sanadhoi-digar/2005/105-qoidahoi-faoliyati-vobasta-ba-jamovarii-poravu-partovhoi-metallhoi-siyoh-va,1,main
 2006-12-28,start,,qarorhoi-hukumat/2005/125-dar-borai-chorahoi-tezonidani-rafti-restrukturizatsiyai-subekthoi-monopoliya,1,main
@@ -7357,7 +7357,7 @@ day,kind,law,acts,files,branch
 2007-03-05,start,adlia-8323,sanadhoi-digar/2007/3-ttartibi-barrasii-parvandaho-dar-khususi-vayronkunii-qonunguzorii-ziddiinhisor,1,main
 2007-03-05,start,,qonunho/1991/460-dar-borai-muhofizati-mehnat-dar-jumhurii-tojikiston,38,main
 2007-03-05,start,adlia-8310,sanadhoi-digar/2007/5-pravila-po-opredeleniyu-dominiruyushego-polozheniya-khozyaystvuyushego-subekta,1,main
-2007-03-05,start,,qonuni-dar-borai-ishorahoi-jughrofi,25,main
+2007-03-05,start,,qonunho/qonuni-dar-borai-ishorahoi-jughrofi,25,main
 2007-03-05,law,adlia-7795,qonunho/1993/768-dar-borai-purzur-namudani-javobgari-baroi-poymol-namudani-kishtzor-va-kharob,1,main
 2007-03-05,law,adlia-7804,qonunho/1998/687-o-gosudarstvennoy-sluzhbe,35,main
 2007-03-05,law,adlia-7806,qonunho/1991/456-dar-borai-alomathoi-molu-khizmatrasoni,36,main
@@ -7374,7 +7374,7 @@ day,kind,law,acts,files,branch
 2007-03-20,start,adlia-9515,sanadhoi-digar/2007/sukhanronii-prezidenti-jumhurii-tojikiston-e-sh-rahmonov-dar-muloqot-bo-namoyand,1,main
 2007-03-26,start,adlia-7803,sanadhoi-digar/2007/224-ob-uvolnenii-v-zapas-voennosluzhashikh-vysluzhivshikh-ustanovlennye-sroki-vo,1,main
 2007-03-28,start,adlia-9835,farmonhoi-prezident/2007/225-o-natsionalnom-dne-bega,1,main
-2007-03-28,start,,qoidahoi-tartibdihi-peshnihod-va-barrasii-ariza-dar-borai-baqaydgirii-topologiya,1,main
+2007-03-28,start,,sanadhoi-digar/qoidahoi-tartibdihi-peshnihod-va-barrasii-ariza-dar-borai-baqaydgirii-topologiya,1,main
 2007-03-29,law,adlia-7881,sanadhoi-digar/2005/208-polozhenie-o-predstavitelstve-ministerstva-truda-i-sotsialnoy-zashity-nasele,1,main
 2007-04-02,start,adlia-8317,sanadhoi-digar/2007/gigienicheskie-trebovaniya-k-ustroystvu-i-ekspluatatsii-rentgenovskikh-kabinetov,1,main
 2007-04-03,start,adlia-25300,qarorhoi-hukumat/2007/135-o-chlenakh-kollegii-ministerstva-ekonomicheskogo-razvitiya-i-torgovli-respub,1,main
@@ -7599,7 +7599,7 @@ day,kind,law,acts,files,branch
 2007-06-30,unexplained,,sanadhoi-digar/2005/91-qoidahoi-taini-nafaqaho-baroi-khizmathoi-makhsus-dar-nazdi-jumhurii-tojikisto,1,main
 2007-07-01,start,adlia-8031,qonunho/2007/287-dar-borai-bujeti-ilovagii-davlatii-jumhurii-tojikiston-baroi-soli-2007,10,main
 2007-07-04,start,adlia-8242,sanadhoi-digar/2007/59-nizomnoma-dar-borai-mahdudiyati-ba-davlati-digar-dodani-ittilooti-doroi-sirri,1,main
-2007-07-10,start,,qoidahoi-maruf-donistani-tamghai-moli-dar-jumhurii-tojikiston,1,main
+2007-07-10,start,,sanadhoi-digar/qoidahoi-maruf-donistani-tamghai-moli-dar-jumhurii-tojikiston,1,main
 2007-07-13,start,adlia-8098,qarorhoi-hukumat/2007/384-dar-borai-tasis-dodani-muassisai-davlatii-markazi-idorakunii-loihai-rushdi-d,1,main
 2007-07-13,start,adlia-8099,sanadhoi-digar/2007/384-oinnomai-muassisai-davlatii-markazi-idorai-loihai-rushdi-dehot-az-13-iyuli-s,1,main
 2007-07-17,start,adlia-8100,qarorhoi-hukumat/2007/387-dar-borai-peshnihodi-majlisi-vakiloni-khalqi-viloyati-khatlon-oid-ba-taghyir,1,main
@@ -7618,7 +7618,7 @@ day,kind,law,acts,files,branch
 2007-07-30,start,,qonunho/2005/88-dar-borai-bekhatarii-biologi,30,main
 2007-07-30,start,,qonunho/1994/995-dar-borai-ehtiyot-az-sukhtor,21,main
 2007-07-30,start,,qonunho/1993/dar-borai-faoliyati-iqtisodii-khorijii-jumhurii-tojikiston,21,main
-2007-07-30,law,adlia-8111,qonuni-konstitutsionii-dar-borai-viloyati-mukhtori-kuhistoni-badakhshon,31,main
+2007-07-30,law,adlia-8111,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-viloyati-mukhtori-kuhistoni-badakhshon,31,main
 2007-08-03,start,,sanadhoi-digar/2005/209-qoidahoi-khizmatrasonihoi-khuroki-umumi-az-6-iyuni-soli-2005-209,1,main
 2007-08-03,start,,sanadhoi-digar/2005/209-qoidahoi-khizmatrasonihoi-kommunali-az-6-iyuni-soli-2005-209,1,main
 2007-08-03,start,,qarorhoi-hukumat/2003/223-dar-borai-takmili-mekhanizmi-istehsol-va-furushi-pakhta,1,main
@@ -7856,10 +7856,10 @@ day,kind,law,acts,files,branch
 2008-01-05,start,,qonunho/1991/458-dar-borai-himoyai-ijtimoii-mayubon-dar-jumhurii-tojikiston,57,main
 2008-01-05,start,,qonunho/2004/47-dar-borai-muboriza-ba-muqobili-kharidu-furushi-odamon,25,main
 2008-01-05,start,,qonunho/1992/583-dar-borai-kooperatsiyai-matlubot-dar-jumhurii-tojikiston,20,main
-2008-01-05,start,,qonuni-dar-borai-tukhmiparvari,36,main
+2008-01-05,start,,qonunho/qonuni-dar-borai-tukhmiparvari,36,main
 2008-01-05,law,adlia-8681,qonunho/1994/989-dar-borai-muhofizat-va-istifodai-olami-hayvonot,72,main
 2008-01-05,law,adlia-8685,qonunho/1963/qonuni-respublikai-sovetii-sotsialistii-tojikiston-dar-borai-tasdiq-kardani-kode,3,main
-2008-01-05,law,adlia-8686,kodeksi-murofiavii-khojagii qonunho/1995/213-dar-borai-mavridi-amal-qaror-dodani-kodeksi-murofiavii-khojagii-jumhurii-toj,223,main
+2008-01-05,law,adlia-8686,kodeksho/kodeksi-murofiavii-khojagii qonunho/1995/213-dar-borai-mavridi-amal-qaror-dodani-kodeksi-murofiavii-khojagii-jumhurii-toj,223,main
 2008-01-05,law,adlia-8899,qonunho/2001/20-dar-borai-zaminsozi,37,main
 2008-01-05,unexplained,,qonunho/2002/70-dar-borai-tukhmiparvari,39,main
 2008-01-05,unexplained,,sanadhoi-digar/1963/grazhdanskiy-protsessualnyy-kodeks-respubliki-tadzhikistan-ot-30-yanvarya-1975g,473,main
@@ -8040,8 +8040,8 @@ day,kind,law,acts,files,branch
 2008-04-01,start,adlia-9233,qarorhoi-hukumat/2008/182-oid-ba-loihai-qonuni-jumhurii-tojikiston-dar-borai-vorid-namudani-ilovaho-ba,15,main
 2008-04-01,start,adlia-9234,qarorhoi-hukumat/2008/183-dar-borai-loihai-qonuni-jumhurii-tojikiston-oid-ba-vorid-namudani-ilova-ba-k,3,main
 2008-04-01,start,adlia-9235,qarorhoi-hukumat/2008/184-dar-borai-loihai-qonuni-jumhurii-tojikiston-oid-ba-vorid-namudani-ilova-ba-q,3,main
-2008-04-01,start,,qonuni-dar-borai-qabul-va-mavridi-amal-qaror-dodani-kodeksi-jumhurii-tojikist,5,main
-2008-04-01,start,,qonuni-dar-borai-qabul-va-mavridi-amal-qaror-dodani-kodeksi-murofiavii-grazhd,5,main
+2008-04-01,start,,qonunho/qonuni-dar-borai-qabul-va-mavridi-amal-qaror-dodani-kodeksi-jumhurii-tojikist,5,main
+2008-04-01,start,,qonunho/qonuni-dar-borai-qabul-va-mavridi-amal-qaror-dodani-kodeksi-murofiavii-grazhd,5,main
 2008-04-01,law,adlia-9225,qarorhoi-hukumat/1994/12-ob-utverzhdenii-polozheniya-o-poryadke-podgotovki-i-zaklyucheniya-generalnogo sanadhoi-digar/1994/12-polozhenie-o-poryadke-podgotovki-i-zaklyucheniya-generalnogo-i-otraslevykh-so sanadhoi-digar/1994/12-polozhenie-o-trekhstoronney-komissii-po-regulirovaniyu-sotsialno-trudovykh-ot,3,main
 2008-04-01,law,adlia-9237,qarorhoi-hukumat/1998/393-dar-borai-sokhtor-shtatho-va-nizomnomai-idorai-maorifi-hukumati-shahri-dusha sanadhoi-digar/1998/393-nizomnomai-idorai-maorifi-hukumati-shahri-dushanbe-az-5-oktyabri-soli-1998-3,2,main
 2008-04-01,law,adlia-9241,sanadhoi-digar/1995/312-gosudarstvennaya-programma-po-borbe-s-zabolevaniem-spid-v-respublike-tadzhik sanadhoi-digar/1995/312-pravila-meditsinskogo-osvidetelstvovaniya-na-vyyavlenie-zarazheniya-virusom,2,main
@@ -8170,8 +8170,8 @@ day,kind,law,acts,files,branch
 2008-06-18,start,adlia-9681,qonunho/2008/411-dar-borai-huquqi-dastrasi-ba-ittiloot,19,main
 2008-06-18,start,adlia-9760,farmonhoi-prezident/2008/476-dar-borai-barham-dodani-shuroi-hamohangsozi-maktabhoi-oli-miyona-va-ibtidoii,1,main
 2008-06-18,start,,qonunho/2002/48-dar-borai-khojagii-dehqoni-fermeri,35,main
-2008-06-18,start,,kodeksi-jangali,60,main
-2008-06-18,start,,qonuni-dar-borai-sirri-tijorati,16,main
+2008-06-18,start,,kodeksho/kodeksi-jangali,60,main
+2008-06-18,start,,qonunho/qonuni-dar-borai-sirri-tijorati,16,main
 2008-06-18,unexplained,,farmonhoi-prezident/2002/842-dar-borai-tasisi-shuroi-hamohangsozi-maktabhoi-oli-miyona-va-ibtidoii-kasbii,1,main
 2008-06-20,start,adlia-9961,qarorhoi-majlisi-oli/2008/1015-dar-khususi-tasdiqi-sozishnoma-dar-borai-tartibi-gustarishi-amaliyoti-istif,22,main
 2008-06-20,start,adlia-9960,qarorhoi-majlisi-oli/2008/1016-dar-borai-sozishnomai-bayni-hukumati-jumhurii-tojikiston-va-hukumati-jumhur,26,main
@@ -8388,8 +8388,8 @@ day,kind,law,acts,files,branch
 2008-10-03,start,adlia-10585,sanadhoi-digar/2008/sukhanronii-prezidenti-jumhurii-tojikiston-emomali-rahmon-dar-vokhuri-bo-10585,1,main
 2008-10-04,start,adlia-10584,sanadhoi-digar/2008/sukhanronii-prezidenti-jumhurii-tojikiston-emomali-rahmon-dar-vokhuri-bo-10584,1,main
 2008-10-06,start,,qonunho/2006/196-dar-borai-faoliyati-bahodihi-narkhguzori,26,main
-2008-10-06,start,,konstitutsionnyy-zakon-o-grazhdanstve,55,main
-2008-10-06,start,,qonuni-konstitutsionii-dar-borai-shahrvandii,55,main
+2008-10-06,start,,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-grazhdanstve,55,main
+2008-10-06,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-shahrvandii,55,main
 2008-10-07,start,adlia-15489,farmonhoi-prezident/2008/546-dar-borai-loihai-sozishnoma-bayni-jumhurii-tojikiston-va-jumhurii-belarus-oi,15,main
 2008-10-08,unexplained,,farmonhoi-prezident/2003/1072-dar-borai-tasdiqi-nizomnomai-tartibi-peshburdi-deloi-shakhsii-shakhsone-ki,1,main
 2008-10-08,unexplained,,sanadhoi-digar/2003/1072-nizomnomai-tartibi-peshburdi-deloi-shakhsii-shakhsone-ki-mansabhoi-davlatii,1,main
@@ -8569,8 +8569,8 @@ day,kind,law,acts,files,branch
 2008-12-31,start,adlia-10772,sanadhoi-digar/2008/688-oinnomai-korkhonai-vohidi-davlatii-havopaymoii-tojik-eyr-az-31-dekabri-soli,1,main
 2008-12-31,start,adlia-10777,sanadhoi-digar/2008/688-oinnomai-korkhonai-vohidi-davlatii-tojikaeronavigatsiya-az-31-dekabri-soli-2,1,main
 2008-12-31,start,,qonunho/2004/73-dar-borai-tibbi-khalqi,21,main
-2008-12-31,start,,kodeks-ob-administrativnykh-pravonarusheniyakh,466,main
-2008-12-31,start,,qonuni-dar-borai-dastgirii-davlatii-sohahoi-kompleksi-agrosanoatii-jumhurii-t,15,main
+2008-12-31,start,,kodeksho/kodeks-ob-administrativnykh-pravonarusheniyakh,466,main
+2008-12-31,start,,qonunho/qonuni-dar-borai-dastgirii-davlatii-sohahoi-kompleksi-agrosanoatii-jumhurii-t,15,main
 2008-12-31,law,adlia-10759,qarorhoi-hukumat/2002/320-dar-borai-tasdiqi-oinnomai-donishgohi-davlatii-millii-tojikiston sanadhoi-digar/2002/320-oinnomai-donishgohi-davlatii-millii-tojikiston-az-3-avgusti-soli-2002-320,2,main
 2008-12-31,unexplained,,sanadhoi-digar/2006/416-oinnomai-korkhonai-vohidi-davlatii-havopaymoii-tojik-eyr-az-7-sentyabri-soli,1,main
 2009-01-01,start,adlia-10945,qarorhoi-hukumat/2009/211-dar-borai-muqarrar-namudani-shumorai-naqliyoti-kommunaliyu-musofirkashoni-ki,1,main
@@ -8678,7 +8678,7 @@ day,kind,law,acts,files,branch
 2009-03-26,start,adlia-10914,qonunho/2009/503-dar-borai-donorii-khun-va-juzhoi-on,20,main
 2009-03-26,start,adlia-10915,qonunho/2009/505-dar-borai-moratoriyai-sanjishhoi-faoliyati-subekthoi-sohibkorii-khurdu-miyon,9,main
 2009-03-26,start,,qonunho/2002/60-dar-borai-faoliyati-khususii-tibbi,23,main
-2009-03-26,start,,ugolovno-protsessualnyy-kodeks,476,main
+2009-03-26,start,,kodeksho/ugolovno-protsessualnyy-kodeks,476,main
 2009-03-26,law,adlia-10905,qonunho/2001/25-dar-borai-karantini-rastani,27,main
 2009-03-26,law,adlia-10906,qonunho/1994/dar-borai-din-va-tashkilothoi-dini,32,main
 2009-03-26,law,adlia-10914,qonunho/1993/901-dar-borai-dodani-khun-va-juzhoi-on,15,main
@@ -8686,7 +8686,7 @@ day,kind,law,acts,files,branch
 2009-04-01,start,adlia-11006,qarorhoi-majlisi-oli/2009/1277-dar-khususi-hamrohshavii-jumhurii-tojikiston-ba-sozishnoma-oid-ba-imtiyoz-v,1,main
 2009-04-01,start,adlia-11004,qarorhoi-majlisi-oli/2009/1278-dar-borai-tasdiqi-sozishnoma-oid-ba-hamkorii-davlathoi-azoi-ittihodi-davlat,1,main
 2009-04-01,start,adlia-11008,qarorhoi-majlisi-oli/2009/1279-oid-ba-hamrohshavii-jumhurii-tojikiston-ba-islohi-kopengagenii-protokoli-mo,1,main
-2009-04-01,start,,qonuni-dar-borai-qabul-va-mavridi-amal-qaror-dodani-kodeksi-huquqvayronkunii,5,main
+2009-04-01,start,,qonunho/qonuni-dar-borai-qabul-va-mavridi-amal-qaror-dodani-kodeksi-huquqvayronkunii,5,main
 2009-04-02,start,adlia-10931,qarorhoi-hukumat/2009/178-dar-borai-hisoboti-raisi-nohiyai-varzob-oid-ba-rafti-ijroi-qarori-hukumati-j,1,main
 2009-04-02,start,adlia-10954,qarorhoi-hukumat/2009/182-dar-borai-iltimosnomai-majlisi-vakiloni-khalqi-nohiyai-tojikobod-oid-ba-tagh,1,main
 2009-04-02,start,adlia-10958,qarorhoi-hukumat/2009/190-dar-borai-peshnihodi-khulosai-hukumati-jumhurii-tojikiston-ba-loihai-qonuni,1,main
@@ -8791,7 +8791,7 @@ day,kind,law,acts,files,branch
 2009-05-19,start,adlia-11056,qonunho/2009/521-dar-borai-haddi-aqali-zindagi,11,main
 2009-05-19,start,adlia-11061,qonunho/2009/526-dar-borai-khojagii-dehqoni-fermeri,46,main
 2009-05-19,start,adlia-11060,qonunho/2009/527-dar-borai-himoyai-tibbiyu-ijtimoii-shahrvandoni-mubtaloi-diabeti-qand,24,main
-2009-05-19,start,,qonuni-dar-borai-muflisshavi,102,main
+2009-05-19,start,,qonunho/qonuni-dar-borai-muflisshavi,102,main
 2009-05-19,law,adlia-11057,qonunho/1998/605-dar-borai-baruykhatgirii-aholi,13,main
 2009-05-19,law,adlia-11058,qonunho/1991/460-dar-borai-muhofizati-mehnat-dar-jumhurii-tojikiston,38,main
 2009-05-19,law,adlia-11063,qonunho/1998/648-dar-borai-bonkho-va-faoliyati-bonki,50,main
@@ -8843,7 +8843,7 @@ day,kind,law,acts,files,branch
 2009-06-03,start,adlia-11120,qarorhoi-hukumat/2009/334-dar-borai-tashkil-va-guzaronidani-konferensiyai-baynalmilalii-tekhnikii-kuli,1,main
 2009-06-04,start,adlia-11121,qarorhoi-hukumat/2009/336-oid-ba-sarhadhoi-hududii-mintaqai-ozodi-iqtisodii-sughd,1,main
 2009-06-04,start,adlia-11122,qarorhoi-hukumat/2009/337-oid-ba-sarhadhoi-hududii-mintaqai-ozodi-iqtisodii-panj,1,main
-2009-06-09,start,,qoidahoi-guzaronidani-attestatsiya-va-baqaydgirii-namoyandagoni-patentii-jumhuri,1,main
+2009-06-09,start,,sanadhoi-digar/qoidahoi-guzaronidani-attestatsiya-va-baqaydgirii-namoyandagoni-patentii-jumhuri,1,main
 2009-06-11,start,adlia-11154,qarorhoi-hukumat/2009/340-dar-khususi-tasdiqi-qaror-dar-borai-samthoi-afzaliyatnoki-hamkorii-davlathoi,1,main
 2009-06-11,start,adlia-11157,qarorhoi-hukumat/2009/341-dar-khususi-tasdiqi-qaror-dar-borai-samthoi-asosii-rushdi-bozori-khizmatraso,1,main
 2009-06-12,start,adlia-12212,sanadhoi-digar/2009/4a-tartibi-guzaronidani-ekspertizai-baytoriyu-sanitarii-mahsuloti-hayvonot-az-12,1,main
@@ -9160,7 +9160,7 @@ day,kind,law,acts,files,branch
 2010-01-08,start,adlia-11531,qarorhoi-hukumat/2010/1-ob-utverzhdenii-polozheniya-i-struktury-komiteta-po-yazyku-i-terminologii-pri,1,main
 2010-01-09,start,adlia-21592,sanadhoi-digar/2010/1-dar-borai-tasdiqi-tartibi-guzaronidani-muzoyada-oid-ba-furushi-alomathoi-qaydi,1,main
 2010-01-12,start,,qonunho/2003/20-dar-borai-ekspertizai-ekologi,35,main
-2010-01-12,start,,qonuni-dar-borai-nazorati-davlatii-moliyavi-dar-jumhurii-tojikiston,26,main
+2010-01-12,start,,qonunho/qonuni-dar-borai-nazorati-davlatii-moliyavi-dar-jumhurii-tojikiston,26,main
 2010-01-13,start,adlia-12196,sanadhoi-digar/2010/3-qoidahoi-hamlu-naqli-borho-tavassuti-naqliyoti-avtomobili-az-13-yanvari-soli-2,1,main
 2010-01-14,start,adlia-11534,qarorhoi-hukumat/2010/5-dar-borai-hayati-komissiyai-havzavii-intikhobot-oid-ba-intikhoboti-azoi-majlis,1,main
 2010-01-14,start,adlia-11524,sanadhoi-digar/2010/756-nizomnoma-dar-borai-zakhirai-kadrhoi-khizmati-davlatii-jumhurii-tojikiston-a,1,main
@@ -9336,8 +9336,8 @@ day,kind,law,acts,files,branch
 2010-03-30,start,,qarorhoi-hukumat/2003/88-dar-borai-tasdiq-namudani-nizomnomai-ittihodiyahoi-tashkiloti-naqliyoti-avtom,1,main
 2010-03-30,start,,sanadhoi-digar/2003/88-nizomnomai-ittihodiyahoi-tashkiloti-naqliyoti-avtomobili-az-3-marti-soli-2003,1,main
 2010-03-30,law,adlia-11755,qarorhoi-hukumat/1999/6-dar-borai-tadbirho-ijroi-farmoni-prezidenti-jumhurii-tojikiston-az-26-noyabri,1,main
-2010-04-01,start,,qonuni-dar-borai-qabul-va-mavridi-amal-qaror-dodani-kodeksi-murofiavii-jinoya,4,main
-2010-04-01,law,adlia-11474,ugolovno-protsessualnyy-kodeks,476,main
+2010-04-01,start,,qonunho/qonuni-dar-borai-qabul-va-mavridi-amal-qaror-dodani-kodeksi-murofiavii-jinoya,4,main
+2010-04-01,law,adlia-11474,kodeksho/ugolovno-protsessualnyy-kodeks,476,main
 2010-04-06,start,adlia-11809,sanadhoi-digar/2010/12-dasturamali-peshnihod-namudani-shakli-hisoboti-omorii-1-am-amaliyoti-moliyavi,1,main
 2010-04-08,start,adlia-11793,qarorhoi-hukumat/2010/192-dar-borai-sozishnomai-grantii-bayni-jumhurii-tojikiston-va-assotsiatsiyai-ba,1,main
 2010-04-16,start,adlia-11810,qarorhoi-hukumat/2010/193-dar-borai-direktori-generalii-korkhonai-vohidi-davlatii-khojagii-manziliyu-k,1,main
@@ -9500,7 +9500,7 @@ day,kind,law,acts,files,branch
 2010-07-21,start,adlia-12061,qarorhoi-hukumat/2010/354-dar-borai-ghiyosov-a-m,1,main
 2010-07-21,start,adlia-12045,qonunho/2010/633-dar-borai-parrandaparvari,14,main
 2010-07-21,start,,qonunho/1995/98-dar-borai-ruzhoi-id,1,main
-2010-07-21,start,,qonuni-dar-borai-ikhtirooti-makhfi,18,main
+2010-07-21,start,,qonunho/qonuni-dar-borai-ikhtirooti-makhfi,18,main
 2010-07-29,unexplained,,qonunho/2009/505-dar-borai-moratoriyai-sanjishhoi-faoliyati-subekthoi-sohibkorii-khurdu-miyon,9,main
 2010-07-31,start,adlia-12062,qarorhoi-hukumat/2010/357-dar-borai-giriftan-va-dodani-qitai-zamin,1,main
 2010-08-01,start,adlia-12016,qarorhoi-hukumat/2010/340-dar-borai-ruykhati-shtati-va-smetai-kharojoti-nigohdorii-namoyandagii-doimii,1,main
@@ -9598,8 +9598,8 @@ day,kind,law,acts,files,branch
 2010-09-14,start,adlia-12180,farmonhoi-prezident/2010/931-dar-borai-tasdiqi-sozishnomai-grantii-bayni-jumhurii-tojikiston-va-assotsiat,1,main
 2010-09-15,start,adlia-12183,qarorhoi-hukumat/2010/458-dar-borai-loihai-sozishnomai-bayni-hukumati-jumhurii-tojikiston-va-hukumati,6,main
 2010-09-15,start,adlia-12528,farmonhoi-prezident/2010/932-dar-borai-kodeksi-odobi-khizmatchii-davlatii-jumhurii-tojikiston,1,main
-2010-09-15,start,adlia-12529,kodeksi-odobi-khizmatchii-davlatii,1,main
-2010-09-15,law,adlia-12528,kodeksi-odobi-khizmatchii-davlati,1,main
+2010-09-15,start,adlia-12529,kodeksho/kodeksi-odobi-khizmatchii-davlatii,1,main
+2010-09-15,law,adlia-12528,kodeksho/kodeksi-odobi-khizmatchii-davlati,1,main
 2010-09-15,unexplained,,farmonhoi-prezident/2004/1343-dar-borai-tasdiqi-kodeksi-odobi-khizmatchii-davlati,1,main
 2010-09-16,start,adlia-12184,qarorhoi-hukumat/2010/459-dar-borai-tajdidi-sokhtoriyu-idorii-akademiyai-ilmhoi-jumhurii-tojikiston,1,main
 2010-09-29,start,adlia-12186,qarorhoi-hukumat/2010/461-dar-borai-rektori-muassisai-davlatii-talimii-donishkadai-islomii-tojikiston,1,main
@@ -9798,10 +9798,10 @@ day,kind,law,acts,files,branch
 2010-12-29,start,adlia-12446,qonunho/2010/676-dar-borai-tibbi-oilavi,17,main
 2010-12-29,start,,qonunho/2002/68-dar-borai-kooperativhoi-istehsoli,30,main
 2010-12-29,start,adlia-12470,qonunho/2010/680-dar-borai-immunoprofilaktikai-bemorihoi-siroyati,23,main
-2010-12-29,start,,kodeksi-andoz-2004,353,main
-2010-12-29,start,,qonuni-dar-borai-hifzi-navhoi-rastani,33,main
-2010-12-29,start,,qonuni-dar-borai-jamiyati-masuliyati-mahdud,64,main
-2010-12-29,start,,qonuni-dar-borai-palatai-savdoi-sanoatii-jumhurii-tojikiston,15,main
+2010-12-29,start,,kodeksho/kodeksi-andoz-2004,353,main
+2010-12-29,start,,qonunho/qonuni-dar-borai-hifzi-navhoi-rastani,33,main
+2010-12-29,start,,qonunho/qonuni-dar-borai-jamiyati-masuliyati-mahdud,64,main
+2010-12-29,start,,qonunho/qonuni-dar-borai-palatai-savdoi-sanoatii-jumhurii-tojikiston,15,main
 2010-12-29,law,adlia-12430,qonunho/1996/333-dar-borai-standartoni,15,main
 2010-12-29,law,adlia-12433,qonunho/1995/118-dar-borai-dastovardhoi-seleksionii-ziroat,34,main
 2010-12-29,law,adlia-12435,qonunho/2003/73-dar-borai-baytori,47,main
@@ -10281,12 +10281,12 @@ day,kind,law,acts,files,branch
 2011-08-01,law,adlia-13044,qarorhoi-hukumat/2010/342-oid-ba-sarhadhoi-hududii-mintaqai-ozodi-iqtisodii-ishkoshim,1,main
 2011-08-02,start,adlia-13341,qarorhoi-hukumat/2011/558-dar-borai-ba-takhir-guzoshtani-muhlati-suporidani-pardokhthoi-gumrukii-tajhi,1,main
 2011-08-02,start,,qonunho/2002/57-dar-borai-nomgui-malumoti-doroi-sirri-davlati,14,main
-2011-08-02,start,adlia-13006,kodeksi-jangali-2011,76,main
+2011-08-02,start,adlia-13006,kodeksho/kodeksi-jangali-2011,76,main
 2011-08-02,law,adlia-12997,qonunho/1995/98-dar-borai-ruzhoi-id,1,main
 2011-08-02,law,adlia-13001,qonunho/1992/575-dar-borai-ittifoqhoi-kasaba-huquq-va-kafolathoi-faoliyati-onho,25,main
 2011-08-02,law,adlia-13002,qonunho/2003/41-dar-borai-kafolati-amonathoi-shakhsoni-voqei,19,main
 2011-08-02,law,adlia-13005,qonunho/1993/905-dar-borai-hifzi-tabiat,91,main
-2011-08-02,law,adlia-13006,kodeksi-jangali,60,main
+2011-08-02,law,adlia-13006,kodeksho/kodeksi-jangali,60,main
 2011-08-11,start,adlia-13063,farmonhoi-prezident/2011/1132-dar-borai-hamrohshavii-jumhurii-tojikiston-ba-konvensiyai-baynalmilali-oid,1,main
 2011-08-11,start,adlia-13057,qarorhoi-hukumat/2011/386-qarori-hukumati-jumhurii-tojikiston-az-11-avgusti-soli-2011-386-dar-borai-oz,1,main
 2011-08-18,start,adlia-13708,sanadhoi-digar/2011/387-nizomnoma-tartibi-hisob-va-pardokhti-muzdi-mehnati-khizmatchiyoni-davlatii-m,1,main
@@ -10334,7 +10334,7 @@ day,kind,law,acts,files,branch
 2011-08-30,start,adlia-13127,qarorhoi-hukumat/2011/438-dar-borai-vorid-namudani-tagyiru-ilovaho-ba-qarori-hukumati-jumhurii-tojikis,1,main
 2011-08-30,start,,qarorhoi-hukumat/2006/617-dar-borai-saridorai-geologiyai-nazdi-hukumati-jumhurii-tojikiston,1,main
 2011-08-30,start,,sanadhoi-digar/2006/617-nizomnomai-saridorai-geologiyai-nazdi-hukumati-jumhurii-tojikiston-az-28-dek,1,main
-2011-08-30,start,,qoidahoi-peshburdi-fehristi-davlatii-ikhtirooti-makhfii-jumhurii-tojikiston,1,main
+2011-08-30,start,,sanadhoi-digar/qoidahoi-peshburdi-fehristi-davlatii-ikhtirooti-makhfii-jumhurii-tojikiston,1,main
 2011-08-30,law,adlia-13086,qarorhoi-hukumat/2008/502-dar-khususi-loihai-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati,26,main
 2011-08-30,law,adlia-13110,qarorhoi-hukumat/2000/513-dar-borai-tasdiqi-tartibi-muayyan-kardani-meyori-royalti-hangomi-bastani-qar qarorhoi-hukumat/2001/277-dar-borai-bastani-qarordodho-oid-ba-istifodai-qari-zamin qarorhoi-hukumat/2001/594-dar-borai-tasdiqi-tartibi-bastani-qarordodho-oid-ba-istifodabarii-qari-zamin sanadhoi-digar/2000/513-tartibi-guzaronidani-tahqiqi-andozi-qarordodhoi-istifodabarandagoni-kon-az-3 sanadhoi-digar/2000/513-tartibi-hisob-kardani-bonusho-az-30-dekabri-soli-2000-513 sanadhoi-digar/2000/513-tartibi-muayyan-kardani-meyori-royalti-hangomi-bastani-qarordodho-baroi-isti sanadhoi-digar/2000/513-tartibi-muayyan-namudani-meyori-foidai-dokhila-az-30-dekabri-soli-2000-513 sanadhoi-digar/2001/594-tartibi-bastani-qarordodho-oid-ba-istifodabarii-qari-zamin-az-30-dekabri-sol,8,main
 2011-08-30,law,adlia-13117,qarorhoi-hukumat/1995/359-dar-borai-oinnomai-shirkati-davlatii-sughurtai-tojikiston,1,main
@@ -10542,7 +10542,7 @@ day,kind,law,acts,files,branch
 2011-12-26,start,adlia-13441,qonunho/2011/783-dar-borai-konsessiyaho,23,main
 2011-12-26,start,adlia-13443,qonunho/2011/785-dar-borai-auditi-ekologi,20,main
 2011-12-26,start,adlia-13450,qonunho/2011/792-dar-borai-nuskhai-hatmii-hujjatho,18,main
-2011-12-26,start,,qonuni-dar-borai-jamiyathoi-sahomi,106,main
+2011-12-26,start,,qonunho/qonuni-dar-borai-jamiyathoi-sahomi,106,main
 2011-12-26,law,adlia-13441,qonunho/1997/429-dar-borai-konsessiyaho,22,main
 2011-12-26,law,adlia-13446,qonunho/1996/328-dar-borai-hududhoi-tabii-va-obekthoi-makhsus-muhofizatshavanda,46,main
 2011-12-27,start,adlia-15155,qarorhoi-majlisi-oli/2011/81-dar-borai-muqarrar-namudani-meyori-andozhoi-mahalli-baroi-soli-2012,1,main
@@ -10777,8 +10777,8 @@ day,kind,law,acts,files,branch
 2012-04-03,start,adlia-13813,qarorhoi-hukumat/2012/165-dar-borai-giriftan-va-ba-shirkati-mushtaraki-khuaksin-ghayur-sement-dodani-q,1,main
 2012-04-03,start,adlia-13826,qarorhoi-hukumat/2012/167-qarori-hukumati-jumhurii-tojikiston-az-3-apreli-soli-2012-167-dar-borai-vori,1,main
 2012-04-03,start,,qarorhoi-hukumat/2011/249-dar-borai-muvaqqatan-man-namudani-sodiroti-ashyoi-khomi-chorvoi-pust-va-pash,1,main
-2012-04-03,start,,qarori-hukumat-143-dar-borai-tasdiqi-barnomai-davlatii-tatbiqi-konsepsiyai-peshg-ii-inkishofi-q,1,main
-2012-04-03,start,,qarori-hukumati-jumhurii-tojikiston-dar-borai-muayyan-namudani-maqomi-vakolatdor,1,main
+2012-04-03,start,,qarorhoi-hukumat/qarori-hukumat-143-dar-borai-tasdiqi-barnomai-davlatii-tatbiqi-konsepsiyai-peshg-ii-inkishofi-q,1,main
+2012-04-03,start,,qarorhoi-hukumat/qarori-hukumati-jumhurii-tojikiston-dar-borai-muayyan-namudani-maqomi-vakolatdor,1,main
 2012-04-03,law,adlia-13823,qarorhoi-hukumat/2008/62-dar-borai-jadvali-shtati-va-smetai-kharojoti-nigahdorii-saforati-jumhurii-toj,1,main
 2012-04-03,law,adlia-13824,qarorhoi-hukumat/2007/446-masalahoi-saforathoi-jumhurii-tojikiston-dar-jumhurihoi-qazoqiston-qirghizis,1,main
 2012-04-04,start,adlia-13815,qarorhoi-hukumat/2012/170-dar-borai-peshnihodi-khulosai-hukumati-jumhurii-tojikiston-ba-loihai-qonuni,2,main
@@ -10797,10 +10797,10 @@ day,kind,law,acts,files,branch
 2012-04-16,start,adlia-13758,qonunho/2012/818-dar-borai-ekspertizai-ekologi,29,main
 2012-04-16,start,adlia-13760,qonunho/2012/820-dar-borai-zanburiasalparvari,32,main
 2012-04-16,start,adlia-13769,qonunho/2012/828-dar-borai-nizomi-maqomoti-idorakunii-davlatii-jumhurii-tojikiston,23,main
-2012-04-16,start,,kodeksi-obi,159,main
-2012-04-16,start,,kodeksi-obii,159,main
-2012-04-16,start,,qonuni-dar-borai-faoliyati-innovatsioni,23,main
-2012-04-16,start,,qonuni-dar-borai-kharidi-davlatii-mol-kor-va-khizmatrasoni,86,main
+2012-04-16,start,,kodeksho/kodeksi-obi,159,main
+2012-04-16,start,,kodeksho/kodeksi-obii,159,main
+2012-04-16,start,,qonunho/qonuni-dar-borai-faoliyati-innovatsioni,23,main
+2012-04-16,start,,qonunho/qonuni-dar-borai-kharidi-davlatii-mol-kor-va-khizmatrasoni,86,main
 2012-04-16,law,adlia-13740,qonunho/1999/879-dar-borai-omodagii-safarbari-va-safarbari,20,main
 2012-04-16,law,adlia-13756,qonunho/2004/38-dar-borai-tashkilothoi-mablaghguzorii-khurd,43,main
 2012-04-16,law,adlia-13758,qonunho/2003/20-dar-borai-ekspertizai-ekologi,35,main
@@ -11010,7 +11010,7 @@ day,kind,law,acts,files,branch
 2012-06-30,start,adlia-14109,qarorhoi-hukumat/2012/348-dar-borai-vorid-namudani-taghiyru-ilovaho-ba-qarori-hukumati-jumhurii-tojiki,1,main
 2012-06-30,start,,qarorhoi-hukumat/2002/37-dar-borai-andozahoi-haddi-aqali-haqqi-qalami-muallif-baroi-korhoi-nigorishi-b,1,main
 2012-06-30,start,adlia-14529,sanadhoi-digar/2012/nizomnomai-shuroi-hamohangsozi-oid-ba-karantini-rastanii-davlathoi-azoi-idm-az-3,1,main
-2012-06-30,start,,qarori-hukumat-126-dar-borai-meyorhoi-andozi-aksiz-baroi-baze-molhoi-dar-jumhurii-tojikiston-is,1,main
+2012-06-30,start,,qarorhoi-hukumat/qarori-hukumat-126-dar-borai-meyorhoi-andozi-aksiz-baroi-baze-molhoi-dar-jumhurii-tojikiston-is,1,main
 2012-06-30,law,adlia-14096,qarorhoi-hukumat/2009/75-dar-borai-tasdiqi-naqshai-generalii-shahraki-hisori-nohiyai-hisor,1,main
 2012-07-03,start,,qonunho/2003/1-dar-borai-istehsol-va-munosibati-ehtiyotkorona-bo-pestitsidho-va-agrokimiyoho,29,main
 2012-07-03,start,,qonunho/2006/216-dar-borai-zakhirai-moddii-davlati,22,main
@@ -11019,12 +11019,12 @@ day,kind,law,acts,files,branch
 2012-07-03,start,adlia-14033,qonunho/2012/839-dar-borai-kriptografiya,11,main
 2012-07-03,start,adlia-14054,qonunho/2012/860-dar-borai-bahisobgirii-infirodi-dar-nizomi-sughurtai-hatmii-nafaqavi,18,main
 2012-07-03,start,adlia-14064,qonunho/2012/870-dar-borai-angisht,24,main
-2012-07-03,start,,kodeksi-grazhdanii-qismi-iii,112,main
-2012-07-03,start,,qonuni-dar-borai-istehsoloti-ijro,111,main
+2012-07-03,start,,kodeksho/kodeksi-grazhdanii-qismi-iii,112,main
+2012-07-03,start,,qonunho/qonuni-dar-borai-istehsoloti-ijro,111,main
 2012-07-03,law,adlia-14032,qonunho/2004/15-dar-borai-osorkhonaho-va-fondi-osorkhonaho,33,main
 2012-07-03,law,adlia-14040,qonunho/1999/822-dar-borai-tanzimi-davlatii-faoliyati-tijoratii-khoriji,25,main
-2012-07-03,unexplained,,qonuni-dar-borai-ishorahoi-jughrofi,21,main
-2012-07-03,unexplained,,qonuni-dar-borai-namunahoi-sanoati,25,main
+2012-07-03,unexplained,,qonunho/qonuni-dar-borai-ishorahoi-jughrofi,21,main
+2012-07-03,unexplained,,qonunho/qonuni-dar-borai-namunahoi-sanoati,25,main
 2012-07-05,start,adlia-14112,qarorhoi-hukumat/2012/351-dar-borai-loihai-qonuni-jumhurii-tojikiston-oid-ba-vorid-namudani-ilovaho-ba,1,main
 2012-07-05,start,adlia-14114,qarorhoi-hukumat/2012/353-dar-borai-safarov-x,1,main
 2012-07-07,start,adlia-14116,qarorhoi-hukumat/2012/355-dar-borai-az-vazifai-direktori-muassisai-davlatii-markazi-barnomahoi-baynalm,1,main
@@ -11069,9 +11069,9 @@ day,kind,law,acts,files,branch
 2012-08-01,start,adlia-14193,qarorhoi-hukumat/2012/399-oid-ba-loihai-kodeksi-andozi-jumhurii-tojikiston,1,main
 2012-08-01,start,adlia-14217,qonunho/2012/892-dar-borai-jamovari-nigohdori-va-istifodabarii-oqilonai-zakhirahoi-genetikii,24,main
 2012-08-01,start,adlia-14220,qonunho/2012/895-dar-borai-tayyor-namudani-mutakhassison-bo-nazardoshti-talaboti-bozori-mehna,21,main
-2012-08-01,start,,kodeksi-zamini,129,main
-2012-08-01,start,,qarori-shuroi-vazironi-jumhurii-tojikiston-dar-borai-tasisi-muassisai-davlatii-m,1,main
-2012-08-01,start,,qonuni-dar-borai-hifzi-mehnat,33,main
+2012-08-01,start,,kodeksho/kodeksi-zamini,129,main
+2012-08-01,start,,qarorhoi-shuroi-vaziron/qarori-shuroi-vazironi-jumhurii-tojikiston-dar-borai-tasisi-muassisai-davlatii-m,1,main
+2012-08-01,start,,qonunho/qonuni-dar-borai-hifzi-mehnat,33,main
 2012-08-01,law,adlia-14167,qarorhoi-hukumat/1997/181-dar-borai-tasdiqi-dasturulamal-oid-ba-muayyan-namudani-arzishi-obekthoe-ki-k sanadhoi-digar/1997/181-dasturulamal-oid-ba-muayyan-namudani-arzishi-obekthoe-ki-khususi-gardonida-m,2,main
 2012-08-01,law,adlia-14215,qonunho/2002/54-dar-borai-sifat-va-bekhatarii-mahsuloti-khurokvori,29,main
 2012-08-02,start,adlia-17335,sanadhoi-digar/2012/168-oid-ba-tasdiqi-dasturamali-196-dar-borai-tartibi-tanzimi-faoliyati-tashkilot,1,main
@@ -11149,7 +11149,7 @@ day,kind,law,acts,files,branch
 2012-08-31,start,adlia-14304,qarorhoi-hukumat/2012/477-dar-borai-nomgui-organizmhoi-zararrasoni-makhsusan-khavfnok,1,main
 2012-08-31,start,,qarorhoi-hukumat/2006/600-dar-borai-vazorati-mehnat-va-hifzi-ijtimoii-aholii-jumhurii-tojikiston,1,main
 2012-08-31,start,adlia-14307,sanadhoi-digar/2012/ap-2031-amri-prezidenti-jumhurii-tojikiston-az-31-avgusti-soli-2012-ap-2031,1,main
-2012-08-31,start,,qarori-hukumat-456-dar-borai-vorid-namudani-taghyirot-ba-hukumati-jt-az-31-avgusti-soli-2012,1,main
+2012-08-31,start,,qarorhoi-hukumat/qarori-hukumat-456-dar-borai-vorid-namudani-taghyirot-ba-hukumati-jt-az-31-avgusti-soli-2012,1,main
 2012-08-31,law,adlia-14273,qarorhoi-hukumat/2007/589-dar-borai-tasdiqi-naqshai-azkhudkunii-zaminhoi-navi-obyorishavanda-dar-jumhu,1,main
 2012-08-31,law,adlia-14275,qarorhoi-hukumat/2009/656-dar-borai-tasdiqi-qoidahoi-andozbandii-shakhsoni-voqeie-ki-biduni-tasisi-sha sanadhoi-digar/2009/656-qoidahoi-andozbandii-shakhsoni-voqeie-ki-biduni-tasisi-shakhsi-huquqi-ba-fao,2,main
 2012-08-31,law,adlia-14278,qarorhoi-hukumat/2005/482-dar-borai-tartibi-firistodani-nuskhahoi-nazorati-va-hatmii-matbuoti-davri-ba sanadhoi-digar/2005/482-qoidahoi-firistodani-nuskhahoi-roygonii-nazorati-va-hatmii-matbuoti-davri-ba,2,main
@@ -11179,7 +11179,7 @@ day,kind,law,acts,files,branch
 2012-09-14,start,adlia-14347,qarorhoi-majlisi-oli/2012/418-oid-ba-taghyir-dodani-nomi-baze-mahalhoi-aholinishini-nohiyai-bokhtari-viloy,1,main
 2012-09-14,start,adlia-14328,qarorhoi-hukumat/2012/494-dar-borai-tasdiki-nomguy-va-miqdori-molhoi-voridshavanda-baroi-sokhtmoni-kha,1,main
 2012-09-15,start,adlia-14309,qarorhoi-hukumat/2012/495-dar-borai-tasdiqi-pudratchii-generali-nomguy-va-hajmi-molhoi-voridshavanda-b,1,main
-2012-09-15,start,,kodeksi-andoz-2012,330,main
+2012-09-15,start,,kodeksho/kodeksi-andoz-2012,330,main
 2012-09-17,start,adlia-14319,farmonhoi-prezident/2012/1352-dar-khususi-hamrohshavii-jumhurii-tojikiston-ba-protokoli-nagoya-dar-borai,1,main
 2012-09-17,start,,qarorhoi-hukumat/2006/595-dar-borai-vazorati-melioratsiya-va-zakhirahoi-obi-jumhurii-tojikiston,1,main
 2012-09-19,start,adlia-15149,sanadhoi-digar/2012/65-dar-borai-tasdiqi-nomgui-vositakhoi-hifzi-ittiloot-ki-boyad-khatman-sertifika,1,main
@@ -11437,7 +11437,7 @@ day,kind,law,acts,files,branch
 2012-12-28,start,,qonunho/2010/592-dar-borai-jamiyati-hiloli-ahmari-tojikiston,18,main
 2012-12-28,start,adlia-14710,qonunho/2012/907-dar-borai-sharikii-davlat-va-bakhshi-khususi,51,main
 2012-12-28,start,adlia-14718,qonunho/2012/915-dar-borai-hifzi-havoi-atmosfera,36,main
-2012-12-28,start,,kodeksi-rasmiyoti-mamurii,140,main
+2012-12-28,start,,kodeksho/kodeksi-rasmiyoti-mamurii,140,main
 2012-12-28,law,adlia-14718,qonunho/1996/228-dar-borai-hifzi-havoi-atmosfera,37,main
 2012-12-28,law,adlia-14736,qonunho/1994/997-dar-borai-sokhtmoni-manzilhoi-shakhsi qonunho/1997/454-dar-borai-masuliyati-iqtisodii-korkhonaho-tashkilotu-muassisaho-baroi-qonuns qonunho/2008/380-dar-borai-faoliyati-memori-shahrsozi-va-sokhtmoni,94,main
 2012-12-29,start,,sanadhoi-digar/2007/103-nizomnomai-agentii-davlatii-sughurtai-ijtimoi-va-nafaqa-az-3-marti-soli-2007,1,main
@@ -11635,10 +11635,10 @@ day,kind,law,acts,files,branch
 2013-03-19,start,adlia-14824,qonunho/2013/951-dar-borai-charogoh,31,main
 2013-03-19,start,adlia-14827,qonunho/2013/954-dar-borai-peshgirii-zurovari-dar-oila,27,main
 2013-03-19,start,adlia-14828,qonunho/2013/955-dar-borai-sughurtai-hatmii-nafaqavi,19,main
-2013-03-19,start,,qonuni-konstitutsionii-dar-borai-sudi-konstitutsionii,65,main
+2013-03-19,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-sudi-konstitutsionii,65,main
 2013-03-19,law,adlia-14812,qonunho/1996/232-dar-borai-yaroq,32,main
 2013-03-19,law,adlia-14834,qonunho/1990/199-dar-borai-matbuot-va-digar-vositahoi-akhbori-omma,41,main
-2013-03-19,unexplained,,qonuni-dar-borai-ikhtiro,34,main
+2013-03-19,unexplained,,qonunho/qonuni-dar-borai-ikhtiro,34,main
 2013-03-20,start,adlia-14902,qarorhoi-hukumat/2013/119-dar-borai-az-vazifai-muovini-yakumi-direktori-agentii-taminoti-amvoli-makhsu,1,main
 2013-03-20,start,adlia-24089,farmonhoi-prezident/2013/1439-dar-borai-muqarrar-namudani-kvotai-muhojirati-khoriji-va-jalbi-quvvai-korii,1,main
 2013-03-25,start,adlia-24088,farmonhoi-prezident/2013/1440-dar-borai-muqarrar-kardani-shumorai-sudyahoi-sudhoi-harbi-sudhoi-viloyati-m,1,main
@@ -11857,8 +11857,8 @@ day,kind,law,acts,files,branch
 2013-07-22,start,,qonunho/1997/521-dar-borai-nazorati-davlatii-eksporti-asliha-tekhnikai-harbi-va-mahsuloti-duh,13,main
 2013-07-22,start,,qonunho/1999/908-dar-borai-shartnomahoi-baynalmilalii-jumhurii-tojikiston,29,main
 2013-07-22,start,adlia-15268,qonunho/2013/991-dar-borai-kooperativho,46,main
-2013-07-22,start,,kodeksi-mehnati,272,main
-2013-07-22,start,,qonuni-dar-borai-omori-davlati,22,main
+2013-07-22,start,,kodeksho/kodeksi-mehnati,272,main
+2013-07-22,start,,qonunho/qonuni-dar-borai-omori-davlati,22,main
 2013-07-22,law,adlia-15268,qonunho/2002/68-dar-borai-kooperativhoi-istehsoli,30,main
 2013-07-22,law,adlia-15281,qonunho/2004/34-dar-borai-maorif,58,main
 2013-07-27,start,adlia-15299,qarorhoi-hukumat/2013/320-dar-khususi-loihai-yoddoshti-tafohum-bayni-hukumati-jumhurii-tojikiston-va-h,11,main
@@ -12047,7 +12047,7 @@ day,kind,law,acts,files,branch
 2013-11-02,start,adlia-15550,qarorhoi-hukumat/2013/508-dar-borai-giriftan-va-ba-maqomoti-ijroiyai-hokimiyati-davlatii-nohiyai-panji,1,main
 2013-11-02,start,adlia-15551,qarorhoi-hukumat/2013/509-dar-borai-giriftan-va-ba-maktabi-tahsiloti-ibtidoii-105-voqe-dar-dehai-qarok,1,main
 2013-11-02,start,adlia-15552,qarorhoi-hukumat/2013/510-dar-borai-giriftan-va-ba-jamiyati-sahomii-pushidai-tojplaza-dodani-qitahoi-z,1,main
-2013-11-02,start,,qarori-hukumat-493-qoidahoi-guzaronidani-baqaydgirii-davlatii-shakhsoni-huquqi-sohibkoroni-infi,1,main
+2013-11-02,start,,qarorhoi-hukumat/qarori-hukumat-493-qoidahoi-guzaronidani-baqaydgirii-davlatii-shakhsoni-huquqi-sohibkoroni-infi,1,main
 2013-11-12,start,adlia-15574,qarorhoi-hukumat/2013/517-dar-borai-az-vazifai-direktori-generalii-jamiyati-sahomii-kushodai-osoishgoh,1,main
 2013-11-12,start,adlia-15575,qarorhoi-hukumat/2013/518-dar-borai-direktori-generalii-jamiyati-sahomii-kushodai-osoishgohi-khoja-obi,1,main
 2013-11-13,start,adlia-15571,qarorhoi-majlisi-oli/2013/1332-dar-borai-tasdiqi-durnamoi-siyosati-puliyu-qarzii-jumhurii-tojikiston-baroi,1,main
@@ -12408,7 +12408,7 @@ day,kind,law,acts,files,branch
 2014-03-03,start,adlia-16017,qarorhoi-hukumat/2014/164-dar-borai-peshnihodi-majlisi-vakiloni-khalqi-viloyati-khatlon-oid-ba-taghyir,1,main
 2014-03-03,start,adlia-16018,qarorhoi-hukumat/2014/165-dar-borai-peshnihodi-majlisi-vakkiloni-khalqi-viloyati-khatlon-oid-ba-taghyi,1,main
 2014-03-03,start,,qarorhoi-hukumat/1997/294-dar-borai-tasdiqi-nizomnomai-nazorati-davlati-ba-istifoda-va-hifzi-zamin-dar,1,main
-2014-03-03,start,,qarori-hukumat-155-tartibi-az-hisob-barovardani-qarzhoi-beetimod-az-rui-andozho-jarimaho-va-foi,1,main
+2014-03-03,start,,qarorhoi-hukumat/qarori-hukumat-155-tartibi-az-hisob-barovardani-qarzhoi-beetimod-az-rui-andozho-jarimaho-va-foi,1,main
 2014-03-03,law,adlia-15976,qarorhoi-hukumat/2010/160-dar-borai-azoi-hayati-mushovarai-vazorati-korhoi-dokhilii-jumhurii-tojikisto,1,main
 2014-03-03,law,adlia-15987,qarorhoi-hukumat/2006/594-dar-borai-vazorati-maorifi-jumhurii-tojikiston sanadhoi-digar/2006/594-nizomnomai-vazorati-maorifi-jumhurii-tojikiston-az-28-dekabri-soli-2006-594,2,main
 2014-03-03,law,adlia-15989,qarorhoi-hukumat/2006/600-dar-borai-vazorati-mehnat-va-hifzi-ijtimoii-aholii-jumhurii-tojikiston sanadhoi-digar/2006/600-nizomnomai-vazorati-mehnat-va-hifzi-ijtimoii-aholii-jumhurii-tojikiston-az-2,2,main
@@ -12451,7 +12451,7 @@ day,kind,law,acts,files,branch
 2014-03-14,start,,qonunho/1996/230-dar-borai-vazi-huquqii-shahrvandoni-khoriji-dar-jumhurii-tojikiston,36,main
 2014-03-14,start,adlia-17471,sanadhoi-digar/2014/40-dar-borai-tasdiq-namudani-asoshoi-konseptualii-hisoboti-moliyavi-dar-bakhshi,1,main
 2014-03-14,start,,qonunho/2010/681-dar-borai-faoliyati-sughurtavi,32,main
-2014-03-14,start,,qonuni-dar-borai-bahisobgirii-muhosibavi-va-hisoboti-moliyavi,30,main
+2014-03-14,start,,qonunho/qonuni-dar-borai-bahisobgirii-muhosibavi-va-hisoboti-moliyavi,30,main
 2014-03-14,law,adlia-16075,qonunho/1993/dar-borai-faoliyati-iqtisodii-khorijii-jumhurii-tojikiston,21,main
 2014-03-15,start,adlia-16048,qarorhoi-hukumat/2014/188-dar-khususi-tasdiqi-protokol-dar-borai-vorid-namudani-ilova-ba-sozishnoma-ba,3,main
 2014-03-15,law,adlia-16059,farmonhoi-prezident/2007/264-dar-borai-rayosati-khizmati-davlatii-nazdi-prezidenti-jumhurii-tojikiston sanadhoi-digar/2007/264-nizomnomai-rayosati-khizmati-davlatii-nazdi-prezidenti-jumhurii-tojikiston-a,2,main
@@ -12809,9 +12809,9 @@ day,kind,law,acts,files,branch
 2014-07-26,start,,qonunho/2004/50-dar-borai-gvardiyai-millii-jumhurii-tojikiston,21,main
 2014-07-26,start,,qonunho/1998/612-dar-borai-majlisho-girdihamoiho-namoishho-va-rohpaymoiho,28,main
 2014-07-26,start,,qonunho/2011/707-dar-borai-monitoringi-ekologi,23,main
-2014-07-26,start,,qonuni-dar-borai-bonki-millii-jumhurii-tojikiston,91,main
-2014-07-26,start,,qonuni-konstitutsionii-dar-borai-nizomi-huquqii-vaziyati-favqulodda,18,main
-2014-07-26,law,adlia-16426,qonuni-konstitutsionii-dar-borai-sudi-konstitutsionii,65,main
+2014-07-26,start,,qonunho/qonuni-dar-borai-bonki-millii-jumhurii-tojikiston,91,main
+2014-07-26,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-nizomi-huquqii-vaziyati-favqulodda,18,main
+2014-07-26,law,adlia-16426,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-sudi-konstitutsionii,65,main
 2014-07-26,law,adlia-16439,qonunho/2002/57-dar-borai-nomgui-malumoti-doroi-sirri-davlati,14,main
 2014-07-26,law,adlia-16440,qonunho/2004/47-dar-borai-muboriza-ba-muqobili-kharidu-furushi-odamon,25,main
 2014-07-26,law,adlia-16451,qonunho/2002/46-dar-borai-himoya-va-dastgirii-davlatii-sohibkori-dar-jumhurii-tojikiston,36,main
@@ -12876,7 +12876,7 @@ day,kind,law,acts,files,branch
 2014-08-07,start,,qarorhoi-hukumat/2013/474-dar-borai-naqshai-miyonamuhlati-mutashakkilona-kuchonidani-muhojironi-ekolog,1,main
 2014-08-07,start,,sanadhoi-digar/2012/98-nizomnomai-platformai-millii-jumhurii-tojikiston-oid-ba-past-kardani-khavfi-o,1,main
 2014-08-08,start,adlia-17458,qarorhoi-majlisi-oli/2014/7-dar-borai-muqarrar-namudani-meyorhoi-andoz-va-pardokhthoi-mahalli-dar-nohiyai,1,main
-2014-08-08,law,adlia-17757,konstitutsionnyy-zakon-o-grazhdanstve,55,main
+2014-08-08,law,adlia-17757,qonunhoi-konstitutsioni/konstitutsionnyy-zakon-o-grazhdanstve,55,main
 2014-08-09,start,,sanadhoi-digar/2003/313-nizomnoma-dar-borai-qismi-tojikistonii-komissiyai-baynidavlati-oid-ba-hamkor,1,main
 2014-08-09,start,adlia-16539,qarorhoi-hukumat/2014/536-dar-borai-barhamdihii-muassisai-davlatii-kitobkhonai-millii-jumhurii-tojikis,1,main
 2014-08-09,start,adlia-16540,qarorhoi-hukumat/2014/537-dar-borai-barhamdihii-muassisai-davlatii-osorkhonai-millii-jumhurii-tojikist,1,main
@@ -13113,7 +13113,7 @@ day,kind,law,acts,files,branch
 2014-11-27,start,,qonunho/1999/830-dar-borai-baqaydgirii-davlatii-daktiloskopi,11,main
 2014-11-27,start,,qonunho/1999/897-dar-borai-farmoishi-davlatii-mudofiavi,12,main
 2014-11-27,start,,qonunho/2005/93-dar-borai-garavi-molu-mulki-manqul,64,main
-2014-11-27,start,,qonuni-dar-borai-faoliyati-bonki,60,main
+2014-11-27,start,,qonunho/qonuni-dar-borai-faoliyati-bonki,60,main
 2014-11-27,law,adlia-16765,qarorhoi-hukumat/2010/576-dar-borai-ruykhati-shtati-va-smetai-kharojoti-nigohdorii-saforati-jumhurii-t,1,main
 2014-11-29,start,,qonunho/2013/1025-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2014,29,main
 2014-11-29,start,adlia-16766,qarorhoi-hukumat/2014/719-dar-borai-az-vazifai-rektori-donishgohi-davlatii-khorugh-ba-nomi-moyonsho-na,1,main
@@ -13251,7 +13251,7 @@ day,kind,law,acts,files,branch
 2015-01-01,start,adlia-16413,qarorhoi-hukumat/2014/466-dar-borai-ruykhati-shtati-va-smetai-kharojoti-nigohdorii-saforati-jumhurii-t,1,main
 2015-01-01,start,adlia-16764,qarorhoi-hukumat/2014/716-dar-borai-ruykhati-mansabho-va-smetai-kharojoti-nigohdorii-saforati-jumhurii,1,main
 2015-01-01,start,adlia-16765,qarorhoi-hukumat/2014/717-dar-borai-ruykhati-mansabho-va-smetai-kharojoti-nigohdorii-saforati-jumhurii,1,main
-2015-01-01,unexplained,,kodeksi-andoz-2012,262,main
+2015-01-01,unexplained,,kodeksho/kodeksi-andoz-2012,262,main
 2015-01-02,start,adlia-16886,qarorhoi-hukumat/2015/1-dar-borai-direktori-generalii-jamiyati-sahomii-kushodai-osoishgohi-shohambari,1,main
 2015-01-07,start,adlia-16969,qarorhoi-majlisi-oli/2015/1721-oid-ba-tasdiqi-sozishnomai-sarmoyaguzori-bayni-hukumati-jumhurii-tojikiston,1,main
 2015-01-13,start,adlia-18248,sanadhoi-digar/2015/7-a-a,1,main
@@ -13454,7 +13454,7 @@ day,kind,law,acts,files,branch
 2015-03-18,start,,qonunho/2006/198-dar-borai-raqobat-va-mahdudkunii-faoliyati-inhisori-dar-bozorhoi-mol,29,main
 2015-03-18,start,,qonunho/2002/72-dar-borai-solimii-reproduktivi-va-huquqhoi-reproduktivi,25,main
 2015-03-18,start,,qonunho/1993/796-dar-borai-tamini-nafaqai-shahrvandoni-jumhurii-tojikiston,125,main
-2015-03-18,start,,qonuni-dar-borai-arbitrazhi-baynalmilalii-tijorati,56,main
+2015-03-18,start,,qonunho/qonuni-dar-borai-arbitrazhi-baynalmilalii-tijorati,56,main
 2015-03-18,law,adlia-17201,qonunho/1995/110-dar-borai-advokatura,34,main
 2015-03-18,law,adlia-17246,qonunho/1998/597-dar-borai-ilm-va-siyosati-davlati-oid-ba-ilmu-tekhnika,28,main
 2015-03-26,start,,qarorhoi-hukumat/2013/339-dar-borai-tasisi-muassisai-davlatii-khona-internati-bemoroni-ruhi-baroi-kalo,1,main
@@ -13849,11 +13849,11 @@ day,kind,law,acts,files,branch
 2015-08-06,start,adlia-17756,qarorhoi-hukumat/2015/511-dar-borai-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati-federats,13,main
 2015-08-08,start,adlia-17766,qonunho/2015/1214-dar-borai-tamini-amniyati-ekologii-naqliyoti-avtomobili,25,main
 2015-08-08,start,,qonunho/2013/939-dar-borai-siloh,37,main
-2015-08-08,start,,qonuni-dar-borai-faoliyati-savdoi-khoriji,58,main
-2015-08-08,start,,qonuni-dar-borai-savdo-va-khizmatrasonii-maishi,26,main
-2015-08-08,start,,qonuni-dar-borai-sughurtai-mutaqobila,23,main
-2015-08-08,start,adlia-17757,qonuni-konstitutsionii-dar-borai-shahrvandii-2015,44,main
-2015-08-08,law,adlia-17757,qonuni-konstitutsionii-dar-borai-shahrvandii,55,main
+2015-08-08,start,,qonunho/qonuni-dar-borai-faoliyati-savdoi-khoriji,58,main
+2015-08-08,start,,qonunho/qonuni-dar-borai-savdo-va-khizmatrasonii-maishi,26,main
+2015-08-08,start,,qonunho/qonuni-dar-borai-sughurtai-mutaqobila,23,main
+2015-08-08,start,adlia-17757,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-shahrvandii-2015,44,main
+2015-08-08,law,adlia-17757,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-shahrvandii,55,main
 2015-08-14,start,adlia-17812,qarorhoi-hukumat/2015/512-dar-borai-az-vazifai-sardori-omuzishgohi-olii-sarhadii-sarrayosati-qushunhoi,1,main
 2015-08-14,start,adlia-17813,qarorhoi-hukumat/2015/513-dar-borai-az-vazifai-muovini-sardori-sarrayosati-qushunhoi-sarhadii-kumitai,1,main
 2015-08-14,start,adlia-17814,qarorhoi-hukumat/2015/514-dar-borai-sardori-omuzishgohi-olii-sarhadii-sarrayosati-qushunhoi-sarhadii-k,1,main
@@ -14035,9 +14035,9 @@ day,kind,law,acts,files,branch
 2015-11-18,start,adlia-18124,sanadhoi-digar/2015/674-oinnomai-muassisai-davlatii-markazi-milli-oid-ba-akkreditatsiya-az-18-noyabr,1,main
 2015-11-18,law,adlia-18122,qarorhoi-hukumat/2015/593-oid-ba-tadbirhoi-vusat-dodani-jamovarii-pardokhtho,1,main
 2015-11-23,start,,qonunho/2008/355-dar-borai-tukhmiparvari,44,main
-2015-11-23,start,,kodeksi-murofiyavii-iqtisodii,323,main
-2015-11-23,start,,qonuni-dar-borai-bozori-koghazhoi-qimmatnok,60,main
-2015-11-23,start,,qonuni-dar-borai-digar-pardokhthoi-hatmi-ba-bujet,93,main
+2015-11-23,start,,kodeksho/kodeksi-murofiyavii-iqtisodii,323,main
+2015-11-23,start,,qonunho/qonuni-dar-borai-bozori-koghazhoi-qimmatnok,60,main
+2015-11-23,start,,qonunho/qonuni-dar-borai-digar-pardokhthoi-hatmi-ba-bujet,93,main
 2015-11-24,start,adlia-18191,farmonhoi-prezident/2015/583-dar-borai-muovini-direktori-agentii-nazorati-davlatii-moliyavi-va-muboriza-b,1,main
 2015-11-24,start,adlia-18192,farmonhoi-prezident/2015/584-dar-borai-az-vazifai-muovini-direktori-agentii-nazorati-davlatii-moliyavi-va,1,main
 2015-11-24,start,adlia-18193,farmonhoi-prezident/2015/585-dar-borai-az-vazifai-farmondehi-qushunhoi-khushkigardi-quvvahoi-musallahi-ju,1,main
@@ -14118,7 +14118,7 @@ day,kind,law,acts,files,branch
 2015-12-03,start,adlia-18198,farmonhoi-prezident/2015/591-dar-borai-kodeksi-odobi-khizmatchii-davlatii-jumhurii-tojikiston,1,main
 2015-12-03,start,adlia-18213,qarorhoi-hukumat/2015/751-dar-borai-tartibi-hifz-va-nigohdorii-sarvathoi-tarikhiyu-farhangii-muvaqqata,1,main
 2015-12-03,start,adlia-18214,sanadhoi-digar/2015/751-tartibi-hifz-va-nigohdorii-sarvathoi-tarikhiyu-farhangii-muvaqqatan-ba-jumhu,1,main
-2015-12-03,law,adlia-18198,kodeksi-odobi-khizmatchii-davlatii farmonhoi-prezident/2010/932-dar-borai-kodeksi-odobi-khizmatchii-davlatii-jumhurii-tojikiston,2,main
+2015-12-03,law,adlia-18198,kodeksho/kodeksi-odobi-khizmatchii-davlatii farmonhoi-prezident/2010/932-dar-borai-kodeksi-odobi-khizmatchii-davlatii-jumhurii-tojikiston,2,main
 2015-12-04,start,adlia-18215,qarorhoi-hukumat/2015/752-dar-borai-az-vazifai-muovini-vaziri-maorif-va-ilmi-jumhurii-tojikiston-ozod,1,main
 2015-12-04,start,adlia-18216,qarorhoi-hukumat/2015/753-dar-borai-tavozuni-fosilavii-barhamdihii-muassisai-davlatii-markazi-idorakun,1,main
 2015-12-05,start,adlia-21589,qarorhoi-hukumat/2018/578-dar-khususi-loihai-yoddoshti-tafohum-bayni-markazi-tadqiqoti-strategii-nazdi,10,main
@@ -14215,7 +14215,7 @@ day,kind,law,acts,files,branch
 2015-12-31,start,adlia-18327,qarorhoi-hukumat/2015/827-dar-borai-masalahoi-jori-namudani-hammablaghguzorii-sarikasi-dar-muassisahoi,1,main
 2015-12-31,start,adlia-18328,sanadhoi-digar/2015/827-tartibi-mablaghguzorii-muassisahoi-kumaki-avvaliyai-tibbiyu-sanitari-muvofiq,1,main
 2016-01-01,start,adlia-17953,qarorhoi-hukumat/2015/626-dar-borai-tasis-dodani-muassisai-davlatii-markazi-milli-oid-ba-akkreditatsiy,1,main
-2016-01-01,unexplained,,kodeksi-andoz-2012,4,main
+2016-01-01,unexplained,,kodeksho/kodeksi-andoz-2012,4,main
 2016-01-02,start,adlia-18329,qarorhoi-hukumat/2016/1-dar-borai-loihai-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati-sho,14,main
 2016-01-03,start,adlia-25162,sanadhoi-digar/2016/yoddoshti-tafohum-bayni-hukumati-jumhurii-tojikiston-va-hukumati-shohigarii-arab,9,main
 2016-01-11,start,adlia-18351,qarorhoi-hukumat/2016/2-dar-borai-muovini-vaziri-maorif-va-ilmi-jumhurii-tojikiston-tain-namudani-nazi,1,main
@@ -14410,8 +14410,8 @@ day,kind,law,acts,files,branch
 2016-03-03,start,adlia-18683,qarorhoi-majlisi-oli/2016/207-oid-ba-tasis-dodani-shahrakhoi-ismoili-somoni-va-shirinshoh-shohtemuri-shahr,1,main
 2016-03-03,start,adlia-18684,qarorhoi-majlisi-oli/2016/208-qarori-majlisi-millii-majlisi-olii-jumhurii-tojikiston-az-3-marti-soli-2016,1,main
 2016-03-03,start,adlia-18685,qarorhoi-majlisi-oli/2016/209-dar-borai-dar-hududi-dehoti-suchoni-nohiyai-shughnoni-viloyati-mukhtori-kuhi,1,main
-2016-03-03,start,,qonuni-dar-borai-khojagii-dehqoni-fermeri,40,main
-2016-03-03,start,,qonuni-dar-borai-sarmoyaguzori,32,main
+2016-03-03,start,,qonunho/qonuni-dar-borai-khojagii-dehqoni-fermeri,40,main
+2016-03-03,start,,qonunho/qonuni-dar-borai-sarmoyaguzori,32,main
 2016-03-03,law,adlia-18505,qarorhoi-hukumat/2006/606-dar-borai-kumitai-davlatii-omori-jumhurii-tojikiston sanadhoi-digar/2006/606-nizomnomai-kumitai-davlatii-omori-jumhurii-tojikiston-az-28-dekabri-soli-200,2,main
 2016-03-04,start,adlia-18506,qarorhoi-hukumat/2016/109-dar-borai-hayati-komissiyai-davlatii-qabul-jihati-ba-istifoda-dodani-inshoot,1,main
 2016-03-09,start,adlia-18622,qarorhoi-majlisi-oli/2016/370-dar-borai-tasdiqi-sozishnomai-granti-mablaghguzorii-beruna-oid-ba-loihai-taq,1,main
@@ -14431,10 +14431,10 @@ day,kind,law,acts,files,branch
 2016-03-15,start,,qonunho/2004/51-dar-borai-sistemai-ijroi-jazoi-jinoyati,54,main
 2016-03-15,start,adlia-18519,farmonhoi-prezident/2016/649-farmoni-prezidenti-jumhurii-tojikiston-az-15-marti-soli-2016-649-dar-borai-b,1,main
 2016-03-15,start,,qonunho/2013/953-dar-borai-tayyorii-varzishi,23,main
-2016-03-15,start,,kodeksi-gumruki,514,main
-2016-03-15,start,,qonuni-dar-borai-ijorai-moliyavi-lizing,28,main
-2016-03-15,start,,qonuni-dar-borai-khizmati-davlati,50,main
-2016-03-15,start,adlia-18523,qonuni-konstitutsionii-oid-ba-vorid-namudani-taghiyru-ilovaho-ba-qonuni-konstitu,3,main
+2016-03-15,start,,kodeksho/kodeksi-gumruki,514,main
+2016-03-15,start,,qonunho/qonuni-dar-borai-ijorai-moliyavi-lizing,28,main
+2016-03-15,start,,qonunho/qonuni-dar-borai-khizmati-davlati,50,main
+2016-03-15,start,adlia-18523,qonunhoi-konstitutsioni/qonuni-konstitutsionii-oid-ba-vorid-namudani-taghiyru-ilovaho-ba-qonuni-konstitu,3,main
 2016-03-15,law,adlia-18571,qonunho/2009/526-dar-borai-khojagii-dehqoni-fermeri,46,main
 2016-03-17,start,adlia-20637,sanadhoi-digar/2016/yoddoshti-tafohum-bayni-kumitai-javonon-varzash-va-sayyohii-nazdi-hukumati-jumhu,10,main
 2016-03-28,start,adlia-18627,qarorhoi-hukumat/2016/119-dar-borai-loihai-qonuni-jumhurii-tojikiston-oid-ba-vorid-namudani-ilova-ba-q,1,main
@@ -14538,8 +14538,8 @@ day,kind,law,acts,files,branch
 2016-05-14,start,adlia-18783,qarorhoi-hukumat/2016/218-dar-khususi-loihai-yoddoshti-tafohum-bayni-hukumati-jumhurii-tojikiston-va-h,9,main
 2016-05-14,start,adlia-18784,qarorhoi-hukumat/2016/219-dar-khususi-loihai-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati,23,main
 2016-05-14,start,adlia-18785,qarorhoi-hukumat/2016/220-dar-khususi-sozishnomai-hamkori-dar-sohai-energetika-bayni-hukumati-jumhurii,13,main
-2016-05-14,start,,kodeksi-fazoi-havoii,131,main
-2016-05-14,start,,kodeksi-murofiyavii-grazhdanii,434,main
+2016-05-14,start,,kodeksho/kodeksi-fazoi-havoii,131,main
+2016-05-14,start,,kodeksho/kodeksi-murofiyavii-grazhdanii,434,main
 2016-05-15,start,adlia-19869,sanadhoi-digar/2016/yoddoshti-tafohum-bayni-hukumati-jumhurii-tojikiston-va-hukumati-davlati-kuvayt,9,main
 2016-05-19,start,adlia-17638,qarorhoi-hukumat/2015/405-dar-borai-az-vazifai-direktori-muassisai-davlatii-televizioni-kudakonu-navra,1,main
 2016-05-22,law,raypursi-2016-05-22,konstitutsiya,55,main
@@ -14647,19 +14647,19 @@ day,kind,law,acts,files,branch
 2016-07-11,start,adlia-18955,farmonhoi-prezident/2016/722-dar-borai-loihai-sozishnoma-oid-ba-shuroi-bonkhoi-markazii-millii-evraziya,1,main
 2016-07-14,law,adlia-18957,qarorhoi-hukumat/2014/476-dar-khususi-loihai-yoddoshti-tafohum-bayni-hukumati-jumhurii-tojikiston-va-h,9,main
 2016-07-15,start,adlia-19430,sanadhoi-digar/2016/2122-dar-borai-tasdiq-namudani-nizomnomai-khorij-barqaror-va-intiqoli-donishjuyo,1,main
-2016-07-15,start,,qonuni-dar-borai-murojiathoi-shakhsoni-voqei-va-huquqi,28,main
+2016-07-15,start,,qonunho/qonuni-dar-borai-murojiathoi-shakhsoni-voqei-va-huquqi,28,main
 2016-07-17,start,adlia-18957,qarorhoi-hukumat/2016/308-dar-khususi-loihai-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati,10,main
 2016-07-20,start,adlia-19429,sanadhoi-digar/2016/48b-z-395-dar-bori-tasdiqi-dasturamali-mushtaraki-tartibi-tatbiqi-qoidahoi-dodan,1,main
 2016-07-20,start,adlia-19433,sanadhoi-digar/2016/79-dar-borai-tasdiq-namudani-nizomi-yagonai-kadastri-davlatii-jangal,1,main
 2016-07-23,start,adlia-19039,qonunho/2016/1338-dar-borai-faoliyati-bashardustonai-ziddi-minaho,18,main
 2016-07-23,start,,sanadhoi-digar/2008/468-nizomnomai-tartib-va-sharthoi-guzaronidani-attestatsiyai-khizmatchiyoni-davl,1,main
 2016-07-23,start,,qonunho/2002/86-dar-borai-faoliyati-obuhavoshinosi,30,main
-2016-07-23,law,adlia-18982,kodeksi-mehnati qonunho/2006/202-dar-borai-sharikii-ijtimoi-sozishnomaho-va-shartnomahoi-kollektivi,301,main
+2016-07-23,law,adlia-18982,kodeksho/kodeksi-mehnati qonunho/2006/202-dar-borai-sharikii-ijtimoi-sozishnomaho-va-shartnomahoi-kollektivi,301,main
 2016-07-23,law,adlia-19042,qonunho/2010/681-dar-borai-faoliyati-sughurtavi,32,main
 2016-07-23,law,adlia-19045,qonunho/1993/897-dar-borai-tabu-nashr,36,main
 2016-07-23,law,adlia-19048,qonunho/1999/908-dar-borai-shartnomahoi-baynalmilalii-jumhurii-tojikiston,29,main
 2016-07-23,law,adlia-19051,qonunho/1996/343-dar-borai-murojiathoi-shahrvandon,25,main
-2016-07-23,unexplained,,qonuni-dar-borai-murojiathoi-shakhsoni-voqei-va-huquqi,13,main
+2016-07-23,unexplained,,qonunho/qonuni-dar-borai-murojiathoi-shakhsoni-voqei-va-huquqi,13,main
 2016-07-26,start,adlia-19054,qarorhoi-hukumat/2016/312-dar-borai-muoviii-raisi-kumitai-oid-ba-korhoi-din-tanzimi-anana-va-jashnu-ma,1,main
 2016-07-27,start,adlia-19055,qarorhoi-hukumat/2016/313-dar-borai-azoi-hayati-mushovarai-vazorati-naqliyoti-jumhurii-tojikiston,1,main
 2016-07-27,start,adlia-19056,qarorhoi-hukumat/2016/314-dar-borai-azoi-hayati-mushovarai-vazorati-energetika-va-zakhirahoi-obi-jumhu,1,main
@@ -14780,7 +14780,7 @@ day,kind,law,acts,files,branch
 2016-10-06,start,adlia-19179,qarorhoi-hukumat/2016/419-dar-borai-tartibi-oshkorkuni-va-bahisobgirii-kudakone-ki-be-parastorii-padar,1,main
 2016-10-06,start,adlia-19180,sanadhoi-digar/2016/419-tartibi-oshkorkuni-va-bahisobgirii-kudakone-ki-be-parastorii-padaru-modar-mo,1,main
 2016-10-07,start,adlia-19517,qarorhoi-hukumat/2016/421-dar-borai-kodeksi-odobi-shakhsoni-mansabdori-maqomoti-sanjishi,1,main
-2016-10-07,start,adlia-19518,kodeksi-odobi-shakhsoni-mansabdori-maqomoti-sanjishi,1,main
+2016-10-07,start,adlia-19518,kodeksho/kodeksi-odobi-shakhsoni-mansabdori-maqomoti-sanjishi,1,main
 2016-10-12,start,adlia-19862,sanadhoi-digar/2016/3836-dar-borai-tasdiqi-tartibi-barguzorii-imtihonhoi-ejodi-va-mahorati-makhsus-b,1,main
 2016-10-12,start,adlia-19863,sanadhoi-digar/2016/3837-dar-borai-muqarrar-kardani-shumorai-imkonpaziri-haddi-aksari-bal-az-har-sub,1,main
 2016-10-12,start,adlia-19820,sanadhoi-digar/2016/3839-dar-borai-tasdiqi-tartibi-dodani-imtiyozho-ba-dovtalabon-dar-imtihonhoi-mar,1,main
@@ -14855,7 +14855,7 @@ day,kind,law,acts,files,branch
 2016-10-28,start,adlia-19247,qarorhoi-hukumat/2016/464-dar-borai-tamdid-namudani-muhlati-voridoti-muvaqqati,1,main
 2016-10-28,start,adlia-19249,qarorhoi-hukumat/2016/466-dar-borai-tajdidi-sokhtori-instituti-zabon-adabnyot-sharqshinosi-va-merosi-h,1,main
 2016-10-28,start,adlia-19250,qarorhoi-hukumat/2016/467-dar-borai-sanadi-komissiyai-davlatii-qabuli-inshooti-sokhtmonash-anjomyoftai,1,main
-2016-10-28,start,,qarori-hukumat-465-dar-borai-tasdiki-metodologiyai-tartib-va-metodikai-guzaronidani-tahlili-fao,1,main
+2016-10-28,start,,qarorhoi-hukumat/qarori-hukumat-465-dar-borai-tasdiki-metodologiyai-tartib-va-metodikai-guzaronidani-tahlili-fao,1,main
 2016-11-02,start,adlia-19331,qarorhoi-majlisi-oli/2016/600-dar-borai-tasdiqi-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati,1,main
 2016-11-04,start,adlia-19253,qarorhoi-hukumat/2016/470-dar-borai-tartibi-mablaghguzorii-tahiyai-hujjathoi-shahrsozii-obekthoi-ahami,1,main
 2016-11-04,start,adlia-19254,sanadhoi-digar/2016/470-tartibi-mablaghguzorii-tahiyai-hujjathoi-shahrsozii-obekthoi-ahamiyati-umumi,1,main
@@ -14863,7 +14863,7 @@ day,kind,law,acts,files,branch
 2016-11-08,start,adlia-19332,qarorhoi-majlisi-oli/2016/311-oid-ba-ivaz-namudani-nomi-baze-mahalhoi-aholinishini-nohiyahoi-abdurahmoni-j,1,main
 2016-11-08,start,adlia-19333,qarorhoi-majlisi-oli/2016/312-oid-ba-ivaz-namudani-nomi-shahraki-proletari-nohiyai-jabbor-rasulov-dehai-qa,1,main
 2016-11-08,start,adlia-19334,qarorhoi-majlisi-oli/2016/313-oid-ba-ivaz-namudani-nomi-baze-mahalhoi-aholinishini-shahri-vahdat,1,main
-2016-11-08,start,,qonuni-konstitutsionii-dar-borai-asosguzori-sulhu-vahdati-milli-peshvoi-milla,20,main
+2016-11-08,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-asosguzori-sulhu-vahdati-milli-peshvoi-milla,20,main
 2016-11-11,start,adlia-19257,qarorhoi-hukumat/2016/473-dar-borai-tasdaqi-hayati-qismi-tojikistonii-komissiyai-mushtaraki-tojikiston,1,main
 2016-11-12,start,adlia-19258,qarorhoi-hukumat/2016/474-dar-borai-tasisi-korkhonai-vohidi-davlatii-qarorgohi-prezidenti-jumhurii-toj,1,main
 2016-11-12,start,adlia-19259,qarorhoi-hukumat/2016/475-dar-borai-tasisi-korkhonai-vohidi-davlatii-qarorgohi-prezidenti-jumhurii-toj,1,main
@@ -14874,10 +14874,10 @@ day,kind,law,acts,files,branch
 2016-11-14,start,adlia-19856,sanadhoi-digar/2016/34-dar-borai-tasldqi-qoidahoi-muvaqqatan-mahfuz-doshtan-va-barham-dodani-inshoot,1,main
 2016-11-14,start,,qonunho/2003/39-dar-borai-aloqai-pochta,32,main
 2016-11-14,start,,qonunho/2011/745-dar-borai-bozori-koghazhoi-qimatnok,60,main
-2016-11-14,start,adlia-19264,qonuni-konstitutsionii-dar-borai-taminoti-ijtimoi-khizmatrasoni-va-muhofizati-pr,15,main
+2016-11-14,start,adlia-19264,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-taminoti-ijtimoi-khizmatrasoni-va-muhofizati-pr,15,main
 2016-11-14,law,adlia-19264,qonunho/1991/364-dar-borai-himoyai-shanu-etibori-prezidenti-rss-tojikiston qonunho/1995/204-dar-borai-taminot-adoi-khizmat-va-muhofizati-prezidenti-jumhurii-tojikiston,16,main
 2016-11-14,law,adlia-19267,qonunho/2015/1259-dar-borai-asosguzori-sulhu-vahdati-milli-peshvoi-millat,17,main
-2016-11-14,unexplained,,qonuni-konstitutsionii-dar-borai-asosguzori-sulhu-vahdati-milli-peshvoi-milla,13,main
+2016-11-14,unexplained,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-asosguzori-sulhu-vahdati-milli-peshvoi-milla,13,main
 2016-11-16,start,adlia-19335,qarorhoi-majlisi-oli/2016/629-dar-borai-tasdiqi-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati,6,main
 2016-11-17,start,adlia-19815,sanadhoi-digar/2016/175-f-dar-borai-tasdiqi-tartibi-bekor-kardan-bozkhondan-va-bozdoshtani-amali-sha,1,main
 2016-11-18,start,adlia-19329,qarorhoi-hukumat/2016/478-dar-borai-az-vazifai-sardori-khadamoti-nazorati-davlati-dar-sohai-bekhatarii,1,main
@@ -14945,8 +14945,8 @@ day,kind,law,acts,files,branch
 2016-12-31,start,adlia-19400,qarorhoi-hukumat/2016/532-dar-borai-naqshai-kori-hukumati-jumhurii-tojikiston-dar-nimsolai-yakumi-soli,1,main
 2017-01-01,start,adlia-19176,qarorhoi-hukumat/2016/408-dar-borai-masalahoi-khadamoti-davlatii-nazorati-sughurtavi,1,main
 2017-01-01,start,,sanadhoi-digar/2015/588-tartibi-indeksatsiyai-nafaqaho-va-sarmoyai-shartii-nafaqavi-az-25-sentyabri,1,main
-2017-01-01,start,,qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2017,27,main
-2017-01-01,unexplained,,kodeksi-andoz-2012,265,main
+2017-01-01,start,,qonunho/qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2017,27,main
+2017-01-01,unexplained,,kodeksho/kodeksi-andoz-2012,265,main
 2017-01-03,start,adlia-19403,qarorhoi-hukumat/2017/1-dar-borai-direktori-muassisai-talimii-davlatii-maktabi-prezidenti-baroi-khonan,1,main
 2017-01-05,start,adlia-19434,sanadhoi-digar/2017/ap-820-amri-prezidenti-jumhurii-tojikiston-az-5-yanvari-soli-2017-ap-820,1,main
 2017-01-11,start,adlia-19409,qarorhoi-hukumat/2017/2-dar-borai-az-vazifai-sardori-saridorai-boygonii-nazdi-hukumati-jumhurii-tojiki,1,main
@@ -15036,9 +15036,9 @@ day,kind,law,acts,files,branch
 2017-02-24,start,,qonunho/2003/53-dar-borai-durnamohoi-davlati-konsepsiyaho-va-barnomahoi-rushdi-ijtimoiyu-iqti,15,main
 2017-02-24,start,,qonunho/2002/56-dar-borai-aloqai-barqi,48,main
 2017-02-24,start,,qonunho/2011/702-dar-borai-bahisobgirii-muhosibi-va-hisoboti-moliyavi,30,main
-2017-02-24,start,,kodeksi-oilai,183,main
-2017-02-24,start,,qonuni-dar-borai-matbuoti-davri-va-digar-vositahoi-akhbori-omma,39,main
-2017-02-24,start,,qonuni-dar-borai-tanzimi-davlatii-istehsol-va-muomiloti-baze-namudhoi-mahsulo,16,main
+2017-02-24,start,,kodeksho/kodeksi-oilai,183,main
+2017-02-24,start,,qonunho/qonuni-dar-borai-matbuoti-davri-va-digar-vositahoi-akhbori-omma,39,main
+2017-02-24,start,,qonunho/qonuni-dar-borai-tanzimi-davlatii-istehsol-va-muomiloti-baze-namudhoi-mahsulo,16,main
 2017-02-24,law,adlia-19545,qonunho/2001/29-dar-borai-mukofothoi-davlatii-jumhurii-tojikiston,36,main
 2017-02-25,start,adlia-19540,qarorhoi-hukumat/2017/100-dar-borai-nomguy-va-miqdori-tekhnika-va-naqliyoti-makhsusi-kommunaliyu-musof,1,main
 2017-02-25,start,adlia-19542,qarorhoi-hukumat/2017/103-dar-borai-loihai-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati-f,16,main
@@ -15192,8 +15192,8 @@ day,kind,law,acts,files,branch
 2017-05-08,start,adlia-19809,qarorhoi-hukumat/2017/232-dar-borai-sardori-bozrasii-davlatii-nazorat-dar-sohai-televizion-va-radioshu,1,main
 2017-05-08,start,,qarorhoi-hukumat/2014/740-dar-borai-naqshai-chorabinihoi-hukumati-jumhurii-tojikiston-oid-ba-tatbiqi-m,1,main
 2017-05-11,start,adlia-19811,qarorhoi-hukumat/2017/234-dar-khususi-loihai-sozishnoma-bayni-maqomoti-ijroiyai-hokimiyati-davlatii-vi,1,main
-2017-05-18,start,,kodeksi-tandurustii,224,main
-2017-05-18,start,,qonuni-dar-borai-himoyai-raqobat,33,main
+2017-05-18,start,,kodeksho/kodeksi-tandurustii,224,main
+2017-05-18,start,,qonunho/qonuni-dar-borai-himoyai-raqobat,33,main
 2017-05-26,start,adlia-19865,qarorhoi-hukumat/2017/235-dar-khususi-yoddoshti-tafohum-bayni-hukumati-jumhurii-tojikiston-va-hukumati,1,main
 2017-05-26,start,adlia-19874,qarorhoi-hukumat/2017/237-dar-borai-az-vazifai-namoyandai-tijoratii-jumhurii-tojikiston-dar-jumhurii-t,1,main
 2017-05-26,start,adlia-19875,qarorhoi-hukumat/2017/238-dar-borai-az-vazifai-namoyandai-tijoratii-jumhurii-tojikiston-dar-jumhurii-u,1,main
@@ -15235,7 +15235,7 @@ day,kind,law,acts,files,branch
 2017-05-30,start,,qonunho/2008/372-dar-borai-vakolatdor-oid-ba-huquqi-inson-dar-jumhurii-tojikiston,46,main
 2017-05-30,start,,qonunho/2011/749-dar-borai-palatai-hisobi-jumhurii-tojikiston,39,main
 2017-05-30,start,,qonunho/2013/944-dar-borai-sozishnomai-sarmoyaguzori,25,main
-2017-05-30,start,,qonuni-dar-borai-sozishnomai-sarmoyaguzori,25,main
+2017-05-30,start,,qonunho/qonuni-dar-borai-sozishnomai-sarmoyaguzori,25,main
 2017-05-30,law,adlia-19892,qonunho/2009/506-qonuni-jumhurii-tojikiston-dar-borai-sanadhoi-meyorii-huquqi-az-26-marti-sol,79,main
 2017-05-30,law,adlia-19901,qonunho/2006/198-dar-borai-raqobat-va-mahdudkunii-faoliyati-inhisori-dar-bozorhoi-mol,29,main
 2017-05-30,law,adlia-19976,qonunho/1991/371-dar-borai-muolijai-majburii-bemoroni-mayzadagi-yo-nashamandi qonunho/1997/419-dar-borai-hifzi-salomatii-aholi qonunho/2002/60-dar-borai-faoliyati-khususii-tibbi qonunho/2002/72-dar-borai-solimii-reproduktivi-va-huquqhoi-reproduktivi qonunho/2002/90-dar-borai-yorii-ravonpizishki qonunho/2003/49-dar-borai-tamini-amniyati-sanitariyu-epidemiologii-aholi qonunho/2003/67-dar-borai-yorii-narkologi qonunho/2004/73-dar-borai-tibbi-khalqi qonunho/2005/150-dar-borai-muqovimat-bo-virusi-norasoii-masuniyati-odam-va-bemorii-norasoii-m qonunho/2006/221-dar-borai-himoyai-ghizodihii-tabiii-kudakon qonunho/2006/223-qonuni-jumhurii-tojikiston-az-22-dekabri-soli-2006-223-dar-borai-himoyai-aho qonunho/2007/331-dar-borai-payvandsozii-transplantatsiyai-uzv-va-yo-boftahoi-inson qonunho/2009/503-dar-borai-donorii-khun-va-juzhoi-on qonunho/2009/527-dar-borai-himoyai-tibbiyu-ijtimoii-shahrvandoni-mubtaloi-diabeti-qand qonunho/2010/676-dar-borai-tibbi-oilavi qonunho/2010/680-dar-borai-immunoprofilaktikai-bemorihoi-siroyati,496,main
@@ -15244,7 +15244,7 @@ day,kind,law,acts,files,branch
 2017-06-01,start,adlia-20015,qarorhoi-hukumat/2017/275-dar-borai-direktori-generalii-jamiyati-sahomii-kushodai-furudgohi-baynalmila,1,main
 2017-06-01,start,adlia-20017,sanadhoi-digar/2017/276-tartibi-korguzori-va-bahisobgirii-omori-oid-ba-murojiathoi-shakhsoni-voqei-v,1,main
 2017-06-01,start,,qarorhoi-hukumat/2017/92-dar-borai-nomgui-molii-faoliyati-iqtisodii-khorijii-jumhurii-tojikiston,1,main
-2017-06-01,start,,qarori-hukumat-276-dar-borai-tartibi-korguzori-va-bahisobgirii-omori-oid-ba-murojiathoi-shakhso,1,main
+2017-06-01,start,,qarorhoi-hukumat/qarori-hukumat-276-dar-borai-tartibi-korguzori-va-bahisobgirii-omori-oid-ba-murojiathoi-shakhso,1,main
 2017-06-01,law,adlia-20016,qarorhoi-hukumat/1998/345-ob-utverzhdenii-instruktsii-o-vedenii-deloproizvodstva-po-obrasheniyam-grazh sanadhoi-digar/1998/345-dasturamali-korguzori-bo-murojiathoi-shahrvandon-az-2-sentyabri-soli-1998-34,2,main
 2017-06-02,start,adlia-20019,qarorhoi-hukumat/2017/278-qarori-hukumati-jumhurii-tojikiston-az-2-iyuni-soli-2017-278-tsdar-khususi-l,26,main
 2017-06-02,start,adlia-20020,qarorhoi-hukumat/2017/279-dar-borai-muayyan-namudani-maqomi-vakolatdori-jumhurii-tojikiston-oid-ba-anj,1,main
@@ -15335,8 +15335,8 @@ day,kind,law,acts,files,branch
 2017-07-18,start,adlia-20160,qonunho/2017/1450-qonuni-jumhurii-tojikiston-dar-borai-sayyohii-dokhili-az-18-iyuli-soli-2017,65,main
 2017-07-18,start,,qonunho/1995/196-dar-borai-harakat-dar-roh,44,main
 2017-07-18,start,,qonunho/2011/687-dar-borai-faoliyati-operativi-justujui,26,main
-2017-07-18,start,,qonuni-konstitutsionii-dar-borai-hukumati-jumhurii-tojikiston,40,main
-2017-07-18,start,,qonuni-konstitutsionii-dar-borai-majlisi-olii-jumhurii-tojikiston,72,main
+2017-07-18,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-hukumati-jumhurii-tojikiston,40,main
+2017-07-18,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-majlisi-olii-jumhurii-tojikiston,72,main
 2017-07-28,start,adlia-20196,qarorhoi-hukumat/2017/347-dar-borai-jambasti-natijahoi-rushdi-ijtimoiyu-iqtisodii-jumhurii-tojikiston,1,main
 2017-07-28,start,adlia-20197,qarorhoi-hukumat/2017/348-dar-borai-durnamoi-nishondihandahoi-asosii-makroiqtisodii-jumhurii-tojikisto,1,main
 2017-07-28,start,adlia-20198,qarorhoi-hukumat/2017/349-dar-borai-loihai-qonuni-jumhurii-tojikiston-oid-ba-vorid-namudani-ilova-ba-q,1,main
@@ -15374,7 +15374,7 @@ day,kind,law,acts,files,branch
 2017-08-11,start,adlia-20231,qarorhoi-hukumat/2017/376-dar-khususi-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati-davlat,1,main
 2017-08-11,start,adlia-20232,qarorhoi-hukumat/2017/377-dar-khususi-loihai-sozishnoma-oid-ba-hamkori-bayni-agentii-millii-ittilootii,12,main
 2017-08-11,start,adlia-20233,qarorhoi-hukumat/2017/378-dar-khususi-loihai-yoddoshti-tafohum-oid-ba-hamkori-bayni-agentii-millii-itt,16,main
-2017-08-11,start,,kodeksi-odobi-khizmatchii-davlatii-2015,1,main
+2017-08-11,start,,kodeksho/kodeksi-odobi-khizmatchii-davlatii-2015,1,main
 2017-08-14,start,adlia-20238,qarorhoi-hukumat/2017/379-dar-khususi-sozishnoma-bayni-vazorati-adliyai-jumhurii-tojikiston-va-vazorat,1,main
 2017-08-16,start,adlia-20241,qarorhoi-hukumat/2017/381-qarori-hukumati-jumhurii-tojikiston-az-16-avusti-soli-2017-381-dar-borai-loi,12,main
 2017-08-16,start,adlia-20242,qarorhoi-hukumat/2017/382-dar-borai-loihai-yoddoshti-tafohum-oid-ba-hamkori-bayni-kumitai-oid-ba-korho,9,main
@@ -15537,7 +15537,7 @@ day,kind,law,acts,files,branch
 2017-11-17,start,adlia-21555,sanadhoi-digar/2017/84-ob-utverzhdenii-pravil-provedeniya-proverok-deyatelnosti-khozyaystvuyushikh-s,1,main
 2017-11-21,start,adlia-20431,sanadhoi-digar/2017/533-tartibi-az-fehristi-yagonai-davlatii-shakhsoni-huquqi-va-sohibkoroni-infirod,1,main
 2017-11-21,start,adlia-20432,qarorhoi-hukumat/2017/534-dar-borai-tavozuni-fosilavii-barhamdihii-muassisai-markazi-tatbiqi-loihai-ba,1,main
-2017-11-21,start,,qarori-hukumat-533-dar-borai-tartibi-az-fahristi-yagonai-davlatii-shakhsoni-huquqi-va-sohibkoro,1,main
+2017-11-21,start,,qarorhoi-hukumat/qarori-hukumat-533-dar-borai-tartibi-az-fahristi-yagonai-davlatii-shakhsoni-huquqi-va-sohibkoro,1,main
 2017-11-23,start,adlia-20434,qarorhoi-hukumat/2017/536-dar-borai-rohbari-namoyandagii-khadamoti-gumruki-nazdi-khukumati-jumhurii-to,1,main
 2017-11-27,start,adlia-21156,sanadhoi-digar/2017/108-f-dar-borai-tasdiqi-meyoru-qoidahoi-shahrsozi,1,main
 2017-11-28,start,adlia-20435,qarorhoi-hukumat/2017/537-dar-borai-az-vazifai-direktori-agentii-standartizatsiya-metrologiya-sertifik,1,main
@@ -15633,7 +15633,7 @@ day,kind,law,acts,files,branch
 2018-01-01,start,adlia-20958,qarorhoi-hukumat/2018/233-dar-borai-nomguy-va-hajmi-molhoe-ki-baroi-sokhtmoni-mehmonkhonai-ismoili-som,1,main
 2018-01-01,start,adlia-20509,qarorhoi-hukumat/2017/595-dar-borai-kumitai-bekhatarii-ozuqavorii-nazdi-hukumati-jumhurii-tojikiston,1,main
 2018-01-01,start,adlia-20510,sanadhoi-digar/2017/595-nizomnomai-kumitai-bekhatarii-ozuqavorii-nazdi-hukumati-jumhurii-tojikiston,1,main
-2018-01-01,unexplained,,kodeksi-andoz-2012,77,main
+2018-01-01,unexplained,,kodeksho/kodeksi-andoz-2012,77,main
 2018-01-02,start,,qonunho/2006/192-dar-borai-ramzhoi-prezidenti-jumhurii-tojikiston,9,main
 2018-01-02,start,,qonunho/2000/30-dar-borai-uhdadorii-umumii-harbi-va-khizmati-harbi,55,main
 2018-01-02,start,,qonunho/2007/303-dar-borai-viloyati-mukhtori-kuhistoni-badakhshon,22,main
@@ -15641,16 +15641,16 @@ day,kind,law,acts,files,branch
 2018-01-02,start,,qonunho/2009/492-dar-borai-tarikhi-qarz-kredit,33,main
 2018-01-02,start,,qonunho/2010/670-dar-borai-obi-nushoki-va-tamini-on,26,main
 2018-01-02,start,,qonunho/2010/672-dar-borai-hifzi-navhoi-rastani,34,main
-2018-01-02,start,,qonuni-dar-borai-faoliyati-auditori,33,main
-2018-01-02,start,,qonuni-dar-borai-faoliyati-ehsonkori,27,main
-2018-01-02,start,,qonuni-dar-borai-himoyai-huquqi-istemolkunandagon,49,main
-2018-01-02,start,,qonuni-dar-borai-huquqi-muallif-va-huquqhoi-vobasta-ba-on,50,main
-2018-01-02,start,,qonuni-dar-borai-teatr-va-faoliyati-teatri,30,main
-2018-01-02,start,,qonuni-konstitutsionii,30,main
+2018-01-02,start,,qonunho/qonuni-dar-borai-faoliyati-auditori,33,main
+2018-01-02,start,,qonunho/qonuni-dar-borai-faoliyati-ehsonkori,27,main
+2018-01-02,start,,qonunho/qonuni-dar-borai-himoyai-huquqi-istemolkunandagon,49,main
+2018-01-02,start,,qonunho/qonuni-dar-borai-huquqi-muallif-va-huquqhoi-vobasta-ba-on,50,main
+2018-01-02,start,,qonunho/qonuni-dar-borai-teatr-va-faoliyati-teatri,30,main
+2018-01-02,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii,30,main
 2018-01-02,law,adlia-20525,qonunho/1996/230-dar-borai-vazi-huquqii-shahrvandoni-khoriji-dar-jumhurii-tojikiston,36,main
 2018-01-02,law,adlia-20564,qonunho/2010/649-dar-borai-mahdud-namudani-istifodai-mahsuloti-tamoku,11,main
 2018-01-02,law,adlia-20594,qonunho/1996/311-dar-borai-statusi-poytakhti-jumhurii-tojikiston,15,main
-2018-01-02,unexplained,,qonuni-dar-borai-hifzi-navhoi-rastani,26,main
+2018-01-02,unexplained,,qonunho/qonuni-dar-borai-hifzi-navhoi-rastani,26,main
 2018-01-06,start,,sanadhoi-digar/2014/187-tartibi-tashkil-va-guzaronidani-ekspertizai-davlatii-hujjathoi-shahrsozi-az,1,main
 2018-01-06,start,,qarorhoi-hukumat/2009/202-dar-borai-tasdiqi-konsepsiyai-rushdi-sayyohi-dar-jumhurii-tojikiston-baroi-s,1,main
 2018-01-06,start,,sanadhoi-digar/2009/202-konsepsiyai-rushdi-sohai-sayyohi-dar-jumhurii-tojikiston-baroi-solhoi-2009-2,1,main
@@ -15728,7 +15728,7 @@ day,kind,law,acts,files,branch
 2018-02-20,start,adlia-20706,farmonhoi-prezident/2018/1024-farmoni-prezidenti-jumhurii-tojikiston-az-20-fevrali-soli-2018-1024-dar-bor,1,main
 2018-02-21,start,adlia-20845,qarorhoi-majlisi-oli/2018/1003-dar-borai-tasdiqi-sozishnomai-granti-s-35552-1990-10273-baroi-loihai-kam-na,1,main
 2018-02-21,start,,qonunho/2013/1020-dar-borai-zotparvari,33,main
-2018-02-21,start,,qonuni-konstitutsionii-dar-borai-intikhoboti-majlisi-olii,64,main
+2018-02-21,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-intikhoboti-majlisi-olii,64,main
 2018-02-22,start,adlia-24153,farmonhoi-prezident/2018/1025-dar-borai-tasisi-fondi-asosguzori-sulhu-vahdati-milli-peshvoi-millat,1,main
 2018-02-26,start,adlia-21520,sanadhoi-digar/2018/192-dar-borai-tasdiq-namudani-qoida-va-tartibi-peshnihodi-khizmatrasonihoi-ijtim,1,main
 2018-02-26,start,adlia-20735,qarorhoi-hukumat/2018/61-dar-borai-azoi-hayati-mushovarai-vazorati-mehnat-muhojirat-va-shughli-aholii,1,main
@@ -15946,8 +15946,8 @@ day,kind,law,acts,files,branch
 2018-05-17,start,,qonunho/2010/666-dar-borai-bekhatarii-inshoothoi-gidrotekhniki,21,main
 2018-05-17,start,,qonunho/2011/684-dar-borai-muqovimat-ba-qonunigardonii-rasmikunonii-daromadhoi-bo-rohi-jinoya,21,main
 2018-05-17,start,,qonunho/2005/82-dar-borai-qushunhoi-sarhadii-kumitai-davlatii-amniyati-millii-jumhurii-tojiki,24,main
-2018-05-17,start,,qonuni-dar-borai-mavodi-doruvori-va-faoliyati-farmasevti,39,main
-2018-05-17,start,,qonuni-dar-borai-moliyai-davlatii-jumhurii-tojikiston,72,main
+2018-05-17,start,,qonunho/qonuni-dar-borai-mavodi-doruvori-va-faoliyati-farmasevti,39,main
+2018-05-17,start,,qonunho/qonuni-dar-borai-moliyai-davlatii-jumhurii-tojikiston,72,main
 2018-05-17,law,adlia-21043,qonunho/1995/196-dar-borai-harakat-dar-roh,44,main
 2018-05-21,start,adlia-21558,sanadhoi-digar/2018/216-o-poryadke-ischisleniya-nalogov-na-osnovanii-tamozhennykh-dannykh-pri-voznik,1,main
 2018-05-21,start,adlia-21561,sanadhoi-digar/2018/480-ob-utverzhdenii-poryadka-zagotovki-pererabotki-khraneniya-i-obespecheniya-be,1,main
@@ -16035,7 +16035,7 @@ day,kind,law,acts,files,branch
 2018-06-25,start,adlia-22064,qarorhoi-majlisi-oli/2018/307-dar-borai-muqarrar-namudani-meyorhoi-andoz-va-pardokhthoi-mahalli-dar-nohiya,1,main
 2018-06-25,start,adlia-21213,qarorhoi-hukumat/2018/341-dar-borai-muayyan-namudani-maqomi-vakolatdori-davlati-dar-sohai-arzyobii-tas,1,main
 2018-07-01,start,,sanadhoi-digar/2011/1141-nizomnoma-dar-borai-tartibi-dodani-rutbahoi-darajavii-kormandoni-maqomoti-a,1,main
-2018-07-01,start,,qonuni-dar-borai-sanjishi-faoliyati-subekthoi-khojagidor,47,main
+2018-07-01,start,,qonunho/qonuni-dar-borai-sanjishi-faoliyati-subekthoi-khojagidor,47,main
 2018-07-03,start,adlia-22052,sanadhoi-digar/2018/122-ob-opredelenii-minimalnoy-normy-raspredeleniya-priusadebnykh-zemelnykh-uchas,1,main
 2018-07-04,start,,qarorhoi-hukumat/2017/257-dar-borai-kumitai-kor-bo-javonon-va-varzishi-nazdi-hukumati-jumhurii-tojikis,1,main
 2018-07-04,start,adlia-21220,qarorhoi-hukumat/2018/343-dar-khususi-loihai-yoddoshti-tafohum-bayni-markazi-tadqiqoti-strategii-nazdi,10,main
@@ -16088,7 +16088,7 @@ day,kind,law,acts,files,branch
 2018-08-01,start,,qarorhoi-hukumat/2017/412-dar-borai-tarifhoi-nerui-barq-va-garmi,1,main
 2018-08-01,law,adlia-21258,qarorhoi-hukumat/2015/340-dar-borai-tain-namudani-direktoroni-jonibi-tojikiston-dar-shuroi-direktoroni,1,main
 2018-08-01,law,adlia-21265,qarorhoi-hukumat/2009/658-dar-borai-tasdiqi-oinnomai-muassisai-davlatii-donishgohi-agrarii-tojikiston,1,main
-2018-08-02,start,,qonuni-dar-borai-durnamohoi-davlati-konsepsiyaho-strategiyaho-va-barnomahoi-r,19,main
+2018-08-02,start,,qonunho/qonuni-dar-borai-durnamohoi-davlati-konsepsiyaho-strategiyaho-va-barnomahoi-r,19,main
 2018-08-03,start,adlia-21268,qonunho/2018/1537-dar-borai-hifzi-malumoti-shakhsi,28,main
 2018-08-03,start,adlia-21289,qonunho/2018/1544-dar-borai-durnamohoi-davlati-konsepsiyaho-strategiyaho-va-barnomahoi-rushdi,19,main
 2018-08-03,start,,sanadhoi-digar/2009/203-qoidahoi-dodani-shinosnomahoi-khorijii-doroi-malumoti-elektroni-va-shahodatn,1,main
@@ -16096,9 +16096,9 @@ day,kind,law,acts,files,branch
 2018-08-03,start,adlia-21322,qarorhoi-hukumat/2018/387-dar-khususi-loihai-sozishnoma-bayni-agentii-obuhavoshinosii-kumitai-hifzi-mu,16,main
 2018-08-03,start,,qonunho/2011/721-dar-borai-amniyat,36,main
 2018-08-03,start,,qonunho/1999/881-dar-borai-muhojirat,33,main
-2018-08-03,start,,qonuni-konstitutsionii-dar-borai-raypursii,36,main
+2018-08-03,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-raypursii,36,main
 2018-08-03,law,adlia-21289,qonunho/2003/53-dar-borai-durnamohoi-davlati-konsepsiyaho-va-barnomahoi-rushdi-ijtimoiyu-iqti,15,main
-2018-08-03,unexplained,,qonuni-dar-borai-sarmoyaguzori,25,main
+2018-08-03,unexplained,,qonunho/qonuni-dar-borai-sarmoyaguzori,25,main
 2018-08-04,start,adlia-21327,qarorhoi-hukumat/2018/392-dar-borai-natijahoi-rushdi-ijtimoiyu-iqtisodii-jumhurii-tojikiston-dar-nimso,1,main
 2018-08-04,start,adlia-21328,qarorhoi-hukumat/2018/393-dar-khususi-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati-jumhur,1,main
 2018-08-06,start,adlia-21318,farmonhoi-prezident/2018/1079-dar-borai-loihahoi-sozishnomaho-bo-bonki-avrupoii-tajdid-va-rushd-oid-ba-lo,1,main
@@ -16202,7 +16202,7 @@ day,kind,law,acts,files,branch
 2018-10-01,start,adlia-21429,qarorhoi-hukumat/2018/486-dar-borai-az-vazifai-muovini-yakumi-raisi-kumitai-din-tanzimi-anana-va-jashn,1,main
 2018-10-01,start,adlia-21423,qarorhoi-hukumat/2018/487-dar-borai-loihahoi-yoddoshthoi-taboduli-bayni-hukumati-jumhurii-tojikiston-v,1,main
 2018-10-01,start,adlia-21424,qarorhoi-hukumat/2018/488-dar-borai-loihai-yoddoshti-tafohumi-hamkori-bayni-kumitai-kor-bo-javonon-va,7,main
-2018-10-02,start,,qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2018,28,main
+2018-10-02,start,,qonunho/qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2018,28,main
 2018-10-10,start,adlia-21446,qarorhoi-majlisi-oli/2018/1159-dar-khususi-tasdiqi-sozishnoma-bayni-jumhurii-tojikiston-va-turkmaniston-da,1,main
 2018-10-10,start,adlia-21433,qarorhoi-hukumat/2018/492-dar-borai-tasdiqi-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati,1,main
 2018-10-10,start,adlia-21434,qarorhoi-hukumat/2018/493-dar-khususi-tasdiqi-yoddoshti-tafohum-bayni-hukumati-jumhurii-tojikiston-va,1,main
@@ -16367,7 +16367,7 @@ day,kind,law,acts,files,branch
 2019-01-01,start,,qarorhoi-hukumat/2008/551-dar-borai-basti-vazifaho-va-smetai-kharojoti-nigahdorii-saforati-jumhurii-to,1,main
 2019-01-01,start,adlia-21565,qarorhoi-hukumat/2018/557-dar-borai-naqshai-chorabiniho-oid-ba-hamohangsozii-amalishavii-siyosati-makr,1,main
 2019-01-01,start,,sanadhoi-digar/2016/57-qoidahoi-bahisobgirii-joyhoi-korii-mavjuda-barqarorshuda-va-nav-dar-sohahoi-i,1,main
-2019-01-01,start,,qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2019,28,main
+2019-01-01,start,,qonunho/qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2019,28,main
 2019-01-02,start,,qonunho/2014/1096-dar-borai-muqovimat-ba-savdoi-odamon-va-rasonidani-kumak-ba-qurboniyoni-sav,49,main
 2019-01-02,start,adlia-21649,farmonhoi-prezident/2019/1170-dar-borai-solhoi-rushdi-dehot-sayyohi-va-hunarhoi-mardumi-elon-namudani-sol,1,main
 2019-01-02,start,,qonunho/2014/1173-dar-borai-khizmati-diplomati,32,main
@@ -16383,18 +16383,18 @@ day,kind,law,acts,files,branch
 2019-01-02,start,,qonunho/2005/83-dar-borai-khadamoti-sadamaviyu-najotdihi-sokhtorhoi-sadamaviyu-najotdihi-va-v,32,main
 2019-01-02,start,,qonunho/2003/9-dar-borai-ijorai-moliyavi-lizing,28,main
 2019-01-02,start,adlia-21752,sanadhoi-digar/2019/ap-1146-amri-prezidenti-jumhurii-tojikiston-az-2-yanvari-soli-2019-ap-1146,1,main
-2019-01-02,start,,kodeksi-grazhdanii-qismi-ii,638,main
-2019-01-02,start,,qonuni-dar-borai-ittihodiyahoi-jamiyati,46,main
-2019-01-02,start,,qonuni-dar-borai-mintaqahoi-ozodi-iqtisodi,35,main
-2019-01-02,start,,qonuni-dar-borai-tamghahoi-moli-va-tamghahoi-khizmatrasoni,43,main
+2019-01-02,start,,kodeksho/kodeksi-grazhdanii-qismi-ii,638,main
+2019-01-02,start,,qonunho/qonuni-dar-borai-ittihodiyahoi-jamiyati,46,main
+2019-01-02,start,,qonunho/qonuni-dar-borai-mintaqahoi-ozodi-iqtisodi,35,main
+2019-01-02,start,,qonunho/qonuni-dar-borai-tamghahoi-moli-va-tamghahoi-khizmatrasoni,43,main
 2019-01-02,law,adlia-21690,qonunho/2003/1-dar-borai-istehsol-va-munosibati-ehtiyotkorona-bo-pestitsidho-va-agrokimiyoho qonunho/2012/817-dar-borai-muhofizati-rastaniho,50,main
 2019-01-02,law,adlia-21717,qonunho/2005/93-dar-borai-garavi-molu-mulki-manqul,64,main
-2019-01-02,unexplained,,qonuni-dar-borai-hifzi-huquqii-topologiyahoi-mikroskhemahoi-integrali,17,main
-2019-01-02,unexplained,,qonuni-dar-borai-hunarhoi-badeii-khalqi,20,main
-2019-01-02,unexplained,,qonuni-dar-borai-ikhtirooti-makhfi,18,main
-2019-01-02,unexplained,,qonuni-dar-borai-ishorahoi-jughrofi,22,main
-2019-01-02,unexplained,,qonuni-dar-borai-muflisshavi,25,main
-2019-01-02,unexplained,,qonuni-dar-borai-namunahoi-sanoati,25,main
+2019-01-02,unexplained,,qonunho/qonuni-dar-borai-hifzi-huquqii-topologiyahoi-mikroskhemahoi-integrali,17,main
+2019-01-02,unexplained,,qonunho/qonuni-dar-borai-hunarhoi-badeii-khalqi,20,main
+2019-01-02,unexplained,,qonunho/qonuni-dar-borai-ikhtirooti-makhfi,18,main
+2019-01-02,unexplained,,qonunho/qonuni-dar-borai-ishorahoi-jughrofi,22,main
+2019-01-02,unexplained,,qonunho/qonuni-dar-borai-muflisshavi,25,main
+2019-01-02,unexplained,,qonunho/qonuni-dar-borai-namunahoi-sanoati,25,main
 2019-01-04,start,adlia-21754,farmonhoi-prezident/2019/1171-dar-borai-nizomnomai-sitodi-generalii-quvvahoi-musallahi-jumhurii-tojikisto,1,main
 2019-01-04,start,adlia-21755,sanadhoi-digar/2019/1171-polozhenie-o-generalnom-shtabe-vooruzhennykh-sil-respubliki-tadzhikistan-ot,1,main
 2019-01-14,start,adlia-21758,qarorhoi-hukumat/2019/2-dar-borai-az-vazifai-raisi-kumitai-hifzi-muhiti-zisti-nazdi-hukumati-jumhurii,1,main
@@ -16538,7 +16538,7 @@ day,kind,law,acts,files,branch
 2019-03-01,start,adlia-21882,qarorhoi-hukumat/2019/97-dar-borai-tasisi-mintaqai-ozodi-iqtisodii-kulob,1,main
 2019-03-01,start,adlia-21883,qarorhoi-hukumat/2019/98-dar-borai-naqshai-hududii-mintaqai-ozodi-iqtisodii-kulob,1,main
 2019-03-01,start,adlia-21884,qarorhoi-hukumat/2019/99-dar-borai-az-hisob-barovardani-qarzhoi-beetimod-az-rui-andozho-jarimaho-va-fo,1,main
-2019-03-01,start,,qarori-hukumat-83-dar-bora-tartibi-peshburdi-fehristi-loihahoi-sarmoyaguzori-az-01-marti-soli-2,1,main
+2019-03-01,start,,qarorhoi-hukumat/qarori-hukumat-83-dar-bora-tartibi-peshburdi-fehristi-loihahoi-sarmoyaguzori-az-01-marti-soli-2,1,main
 2019-03-01,law,adlia-21869,qarorhoi-hukumat/2000/34-dar-borai-dodani-ijozat-baroi-intiqoli-borhoi-bashardustona-tavassuti-sarhadi,1,main
 2019-03-04,start,adlia-21895,qarorhoi-hukumat/2019/110-qarori-hukumati-jumhurii-tojikiston-az-4-marti-soli-2019-dar-khususi-tasdiqi,1,main
 2019-03-04,start,adlia-21897,qarorhoi-hukumat/2019/111-dar-borai-az-vazifai-muovini-yakumi-direktor-sarmuhandisi-muassisai-davlatii,1,main
@@ -16560,7 +16560,7 @@ day,kind,law,acts,files,branch
 2019-03-06,start,adlia-21898,sanadhoi-digar/2019/ap-1176-amri-prezidenti-jumhurii-tojikiston-az-6-marti-soli-2019-ap-1176,1,main
 2019-03-11,start,adlia-22523,sanadhoi-digar/2019/148-dar-borai-tasdiq-namudani-meyorho-va-qoidahoi-sanitari-talabothoi-sanitariyu,1,main
 2019-03-13,start,adlia-22521,sanadhoi-digar/2019/22-dar-borai-tasdiqi-tartibi-peshnihod-va-barrasii-darkhost-oid-ba-tamdid-kardan,1,main
-2019-03-13,start,,tartibi-peshnihod-va-barrasii-darkhost-oid-ba-tamdid-kardani-muhlati-amali-hujja,1,main
+2019-03-13,start,,sanadhoi-digar/tartibi-peshnihod-va-barrasii-darkhost-oid-ba-tamdid-kardani-muhlati-amali-hujja,1,main
 2019-03-20,start,adlia-22504,sanadhoi-digar/2019/175-dar-borai-tartibi-baqaydgirii-davlatii-navhoi-alohidai-mavod-va-mol,1,main
 2019-03-23,start,adlia-21940,qarorhoi-hukumat/2019/132-dar-borai-qoidahoi-muqarrar-namudani-talaboti-samaranokii-energetikii-mol-ko,1,main
 2019-03-27,start,adlia-22505,sanadhoi-digar/2019/1714-dar-borai-tasdiqi-tartibi-qabul-baqaydgiri-nigohdori-va-suporidani-hujjatho,1,main
@@ -16606,11 +16606,11 @@ day,kind,law,acts,files,branch
 2019-04-04,start,,qonunho/2001/40-dar-borai-ittilootoni,46,main
 2019-04-04,start,,qonunho/2010/671-dar-borai-amniyati-ozuqavori,19,main
 2019-04-04,start,,qonunho/2012/925-dar-borai-ekspertizai-ziddikorrupsionii-sanadhoi-meyorii-huquqi-va-loihahoi,18,main
-2019-04-04,start,,qonuni-dar-borai-boji-davlati,10,main
-2019-04-04,start,,qonuni-dar-borai-ekspertizai-ziddikorrupsionii-sanadhoi-meyorii-huquqi-va-loi,18,main
-2019-04-04,start,,qonuni-dar-borai-maqomoti-khudidorakunii-shahrak-va-dehot,50,main
-2019-04-04,start,,qonuni-dar-borai-masuliyati-padaru-modar-dar-talimu-tarbiyai-farzand,18,main
-2019-04-04,start,,qonuni-dar-borai-moratoriyai-sanjishhoi-faoliyati-subekthoi-sohibkori-dar-soh,12,main
+2019-04-04,start,,qonunho/qonuni-dar-borai-boji-davlati,10,main
+2019-04-04,start,,qonunho/qonuni-dar-borai-ekspertizai-ziddikorrupsionii-sanadhoi-meyorii-huquqi-va-loi,18,main
+2019-04-04,start,,qonunho/qonuni-dar-borai-maqomoti-khudidorakunii-shahrak-va-dehot,50,main
+2019-04-04,start,,qonunho/qonuni-dar-borai-masuliyati-padaru-modar-dar-talimu-tarbiyai-farzand,18,main
+2019-04-04,start,,qonunho/qonuni-dar-borai-moratoriyai-sanjishhoi-faoliyati-subekthoi-sohibkori-dar-soh,12,main
 2019-04-04,law,adlia-21970,qonunho/2001/42-dar-borai-berun-barovardan-va-vorid-kardani-sarvathoi-tarikhiyu-farhangi,23,main
 2019-04-05,start,adlia-21954,qarorhoi-hukumat/2019/147-dar-borai-muovini-yakumi-direktori-agentii-sodiroti-nazdi-hukumati-jumhurii,1,main
 2019-04-05,start,adlia-23203,sanadhoi-digar/2019/208-oid-ba-tasdiqi-tartibi-joygirkunonii-padar-modar-yo-shakhsi-digari-ba-kudaki,1,main
@@ -16757,7 +16757,7 @@ day,kind,law,acts,files,branch
 2019-06-20,start,adlia-22319,qonunho/2019/1619-dar-borai-hunarmandi,16,main
 2019-06-20,start,,qonunho/2002/78-dar-borai-razvedkai-harbii-quvvahoi-musallahi-jumhurii-tojikiston,28,main
 2019-06-20,start,,qonunho/2012/816-dar-borai-tashkilothoi-mablaghguzorii-khurd,33,main
-2019-06-20,start,,qonuni-dar-borai-notariati-davlati,113,main
+2019-06-20,start,,qonunho/qonuni-dar-borai-notariati-davlati,113,main
 2019-06-20,law,adlia-22316,qonunho/2013/951-dar-borai-charogoh,31,main
 2019-06-21,start,adlia-22238,qarorhoi-hukumat/2019/307-dar-borai-az-vazifai-raisi-komissiyai-davlatii-jumhurii-tojikiston-oid-ba-za,1,main
 2019-06-21,start,adlia-22239,qarorhoi-hukumat/2019/308-dar-borai-raisi-komissiyai-davlatii-jumhurii-tojikiston-oid-ba-zakhirahoi-ka,1,main
@@ -16833,12 +16833,12 @@ day,kind,law,acts,files,branch
 2019-07-19,start,,qonunho/2009/523-dar-borai-baruykhatgirii-aholi,16,main
 2019-07-19,start,,qonunho/1998/680-dar-borai-hizbhoi-siyosi,27,main
 2019-07-19,start,adlia-23234,sanadhoi-digar/2019/80-dar-borai-tartibi-anjomdihii-amaliyoti-baqaydgirii-davlati-berun-az-binoi-tas,1,main
-2019-07-19,start,,qonuni-konstitutsionii-dar-borai-intikhoboti-prezidenti,42,main
-2019-07-19,start,,qonuni-konstitutsionii-dar-borai-intikhoboti-vakilon-ba-majlishoi-mahallii-vakil,53,main
+2019-07-19,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-intikhoboti-prezidenti,42,main
+2019-07-19,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-intikhoboti-vakilon-ba-majlishoi-mahallii-vakil,53,main
 2019-07-19,law,adlia-22377,qonunho/2010/670-dar-borai-obi-nushoki-va-tamini-on,26,main
 2019-07-19,law,adlia-22383,qonunho/2002/85-dar-borai-yodnokgardonii-namak,13,main
 2019-07-19,law,adlia-22425,farmonhoi-prezident/2011/1018-oid-ba-tasdiqi-qoidahoi-guzaronidani-bahodihii-faoliyati-khizmatchii-davlat sanadhoi-digar/2011/1018-qoidahoi-guzaronidani-bahodihii-faoliyati-khizmatchii-davlatii-jumhurii-toj,2,main
-2019-07-19,unexplained,,kodeksi-andoz-2012,85,main
+2019-07-19,unexplained,,kodeksho/kodeksi-andoz-2012,85,main
 2019-07-22,start,adlia-22443,farmonhoi-prezident/2019/1328-dar-borai-qoidahoi-guzaronidani-joyivazkunii-rotatsiyai-kadrhoi-rohbarikuna,1,main
 2019-07-22,start,adlia-22444,sanadhoi-digar/2019/1328-qoidahoi-guzaronidani-joyivazkunii-rotatsiyai-kadrhoi-rohbarikunandai-khizm,1,main
 2019-07-22,start,adlia-22450,qarorhoi-hukumat/2019/359-dar-borai-guzaronidani-taftishi-ghayrinavbatii-holati-fondi-davlatii-metallh,1,main
@@ -17147,7 +17147,7 @@ day,kind,law,acts,files,branch
 2019-12-18,start,adlia-22808,qarorhoi-majlisi-oli/2019/1549-dar-borai-tasdiqi-sozishnomai-qolabi-bayni-jumhurii-tojikiston-va-bonki-isl,1,main
 2019-12-18,start,adlia-22799,qonunho/2019/1652-dar-borai-avf-vobasta-ba-qonunigardonii-maqomi-huquqii-shahrvandoni-khoriji,9,main
 2019-12-20,start,adlia-23746,sanadhoi-digar/2019/82-dar-borai-tasdiqi-qoidahoi-peshnihod-va-barrasii-ariza-baroi-dodani-patent-va,1,main
-2019-12-20,start,,qoidahoi-peshnihod-va-barrasii-ariza-baroi-dodani-patent-va-nakhustpatent-ba-ikh,1,main
+2019-12-20,start,,sanadhoi-digar/qoidahoi-peshnihod-va-barrasii-ariza-baroi-dodani-patent-va-nakhustpatent-ba-ikh,1,main
 2019-12-23,start,adlia-23814,qarorhoi-majlisi-oli/2019/248-dar-borai-muqarrar-namudani-meyorhoi-andoz-va-pardokhthoi-hatmii-mahalli-dar,1,main
 2019-12-25,start,adlia-22868,qarorhoi-majlisi-oli/2019/1555-dar-borai-tasdiqi-sozishnomai-qolabi-oid-ba-kumaki-granti-bayni-hukumati-ju,1,main
 2019-12-25,start,adlia-22975,qarorhoi-majlisi-oli/2019/1556-dar-borai-tasdiqi-sozishnomai-granti-bayni-jumhurii-tojikiston-va-muassisai,1,main
@@ -17156,7 +17156,7 @@ day,kind,law,acts,files,branch
 2019-12-25,start,adlia-22805,qarorhoi-hukumat/2019/628-dar-borai-nomguy-va-miqdori-poygohhoi-obkashi-va-sistemai-obyori-tajhizoti-z,1,main
 2019-12-25,start,adlia-22959,qarorhoi-majlisi-oli/2019/733-dar-khususi-ba-kategoriyai-shahrak-mansub-donistani-dehai-murghob-markazi-ma,1,main
 2019-12-25,start,adlia-23745,sanadhoi-digar/2019/86-f-a-tojikstandart-az-25-dekabri-soli-2019-86-f-a-dar-borai-tasdiqi-qoidahoi-g,1,main
-2019-12-25,start,,qonuni-dar-borai-khazinadori,28,main
+2019-12-25,start,,qonunho/qonuni-dar-borai-khazinadori,28,main
 2019-12-26,start,adlia-22810,qarorhoi-hukumat/2019/629-qarori-hukumati-jumhurii-tojikiston-az-26-dekabri-soli-2019-629-dar-borai-no,1,main
 2019-12-26,start,adlia-23044,sanadhoi-digar/2019/payomi-prezidenti-jumhurii-tojikiston-peshvoi-millat-muhtaram-emomali-rahmon-ba,1,main
 2019-12-28,start,,qarorhoi-hukumat/2016/195-dar-borai-limiti-shumorai-moshinhoi-sabukravi-khizmatii-maqomoti-ijroiyai-ma,1,main
@@ -17209,7 +17209,7 @@ day,kind,law,acts,files,branch
 2019-12-31,start,adlia-22858,qarorhoi-hukumat/2019/670-dar-borai-tasisi-komissiyai-davlatii-qabuli-inshooti-sokhtmonash-baitmomrasi,1,main
 2019-12-31,start,adlia-22859,qarorhoi-hukumat/2019/671-dar-borai-tasisi-komissiyai-davlatii-qabuli-inshooti-sokhtmonash-baitmomrasi,1,main
 2020-01-01,start,,qarorhoi-hukumat/2011/115-dar-borai-nizomnoma-va-sokhtori-namunavii-dastgohi-rais-maqomoti-ijroiyai-ma,1,main
-2020-01-01,start,,qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2020,26,main
+2020-01-01,start,,qonunho/qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2020,26,main
 2020-01-02,start,adlia-22861,qarorhoi-hukumat/2020/1-dar-borai-azoi-rayosati-bonki-davlatii-amonatguzorii-jumhurii-tojikiston-amona,1,main
 2020-01-02,start,,qonunho/2004/14-dar-borai-bekhatarii-sanoatii-inshooti-istehsolii-khatarnok,22,main
 2020-01-02,start,adlia-22828,qonunho/2020/1655-dar-borai-muqovimat-ba-ekstremizm,31,main
@@ -17217,23 +17217,23 @@ day,kind,law,acts,files,branch
 2020-01-02,start,adlia-22891,qonunho/2020/1662-qonuni-jumhurii-tojikiston-az-2-yanvari-soli-2020-1662-dar-borai-vorid-namu,3,main
 2020-01-02,start,adlia-22906,qonunho/2020/1668-dar-borai-assotsiatsiyai-istifodabarandagoni-ob,33,main
 2020-01-02,start,,qonunho/2011/757-dar-borai-ittifoqhoi-kasaba,40,main
-2020-01-02,start,,kodeksi-grazhdanii-qismi-i,491,main
-2020-01-02,start,,kodeksi-jinoyati,456,main
-2020-01-02,start,,kodeksi-murofiai-huquqvayronkunii-mamurii,252,main
-2020-01-02,start,,kodeksi-shahrsozii,90,main
-2020-01-02,start,,qonuni-dar-borai-baqaydgirii-davlatii-shakhsoni-huquqi-va-sohibkoroni-infirod,41,main
-2020-01-02,start,,qonuni-dar-borai-himoya-va-dastgirii-davlatii-sohibkori,27,main
-2020-01-02,start,,qonuni-dar-borai-ipoteka,59,main
-2020-01-02,start,,qonuni-dar-borai-korkhonahoi-davlati,43,main
-2020-01-02,start,,qonuni-dar-borai-sirri-davlati,57,main
+2020-01-02,start,,kodeksho/kodeksi-grazhdanii-qismi-i,491,main
+2020-01-02,start,,kodeksho/kodeksi-jinoyati,456,main
+2020-01-02,start,,kodeksho/kodeksi-murofiai-huquqvayronkunii-mamurii,252,main
+2020-01-02,start,,kodeksho/kodeksi-shahrsozii,90,main
+2020-01-02,start,,qonunho/qonuni-dar-borai-baqaydgirii-davlatii-shakhsoni-huquqi-va-sohibkoroni-infirod,41,main
+2020-01-02,start,,qonunho/qonuni-dar-borai-himoya-va-dastgirii-davlatii-sohibkori,27,main
+2020-01-02,start,,qonunho/qonuni-dar-borai-ipoteka,59,main
+2020-01-02,start,,qonunho/qonuni-dar-borai-korkhonahoi-davlati,43,main
+2020-01-02,start,,qonunho/qonuni-dar-borai-sirri-davlati,57,main
 2020-01-02,law,adlia-22828,qonunho/2003/69-dar-borai-muboriza-bar-ziddi-ekstremizm-ifrotgaroi,22,main
 2020-01-02,law,adlia-22906,qonunho/2006/213-dar-borai-assotsiatsiyai-istifodabarandagoni-ob,26,main
-2020-01-02,unexplained,,kodeksi-andoz-2012,53,main
-2020-01-02,unexplained,,qonuni-dar-borai-khazinadori,11,main
+2020-01-02,unexplained,,kodeksho/kodeksi-andoz-2012,53,main
+2020-01-02,unexplained,,qonunho/qonuni-dar-borai-khazinadori,11,main
 2020-01-06,start,adlia-23816,sanadhoi-digar/2020/01-dar-borai-tasdiqi-qoidahoi-baqaydgirii-shartnoma-oid-ba-guzasht-namudani-huqu,1,main
 2020-01-06,start,adlia-23819,sanadhoi-digar/2020/02-dar-borai-tasdiqi-qoidahoi-peshnihod-va-barrasii-ariza-baroi-dodani-patent-ba,1,main
-2020-01-06,start,,qoidahoi-baqaydgirii-shartnoma-oid-ba-guzasht-namudani-huquqi-istisnoi-ba-tamgha,1,main
-2020-01-06,start,,qoidahoi-peshnihod-va-barrasii-ariza-baroi-dodani-patent-ba-namunai-sanoati,1,main
+2020-01-06,start,,sanadhoi-digar/qoidahoi-baqaydgirii-shartnoma-oid-ba-guzasht-namudani-huquqi-istisnoi-ba-tamgha,1,main
+2020-01-06,start,,sanadhoi-digar/qoidahoi-peshnihod-va-barrasii-ariza-baroi-dodani-patent-ba-namunai-sanoati,1,main
 2020-01-08,start,adlia-22960,qarorhoi-hukumat/2020/2-dar-borai-az-vazifai-raisi-kumitai-kor-bo-zanon-va-oilai-nazdi-hukumati-jumhur,1,main
 2020-01-08,start,adlia-22961,qarorhoi-hukumat/2020/3-dar-borai-az-vazifai-muovini-yakumi-raisi-kumitai-kor-bo-zanon-va-oilai-nazdi,1,main
 2020-01-08,start,adlia-22962,qarorhoi-hukumat/2020/4-dar-borai-az-vazifai-muovini-raisi-kumitai-kor-bo-zanon-va-oilai-nazdi-hukumat,1,main
@@ -17421,9 +17421,9 @@ day,kind,law,acts,files,branch
 2020-03-31,law,adlia-23170,qarorhoi-hukumat/1999/218-dar-borai-tasdiqi-qoidahoi-iqomati-shahrvandoni-khoriji-dar-jumhurii-tojikis,1,main
 2020-03-31,law,adlia-23176,qarorhoi-hukumat/2011/283-dar-borai-muqarrar-namudani-haddi-aqalli-sarmoyai-oinnomavii-pardokhtshavand,1,main
 2020-03-31,law,adlia-23178,qarorhoi-hukumat/2014/33-dar-borai-meyorhoi-andozi-zamin-va-andozi-yagona-baroi-istehsolkunandagoni-ma,1,main
-2020-04-01,unexplained,,qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2020,27,main
-2020-04-02,start,adlia-23188,kodeksi-obi-2020,96,main
-2020-04-02,law,adlia-23188,kodeksi-obi qonunho/2000/34-dar-borai-qabuli-kodeksi-obi-jumhurii-tojikiston,160,main
+2020-04-01,unexplained,,qonunho/qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2020,27,main
+2020-04-02,start,adlia-23188,kodeksho/kodeksi-obi-2020,96,main
+2020-04-02,law,adlia-23188,kodeksho/kodeksi-obi qonunho/2000/34-dar-borai-qabuli-kodeksi-obi-jumhurii-tojikiston,160,main
 2020-04-02,law,adlia-23191,qonunho/2006/165-dar-borai-faoliyati-naqliyotiyu-ekspeditsioni,20,main
 2020-04-03,start,adlia-23185,qarorhoi-hukumat/2020/219-dar-borai-jalb-namudani-qarzi-davlati-jihati-barorishi-qoghazhoi-qimatnoki-d,1,main
 2020-04-07,start,adlia-23199,qarorhoi-hukumat/2020/220-dar-khususi-tasdiqi-sozishnoma-bayni-hukumathoi-davlathoi-azoi-sozmoni-hamko,1,main
@@ -17637,13 +17637,13 @@ day,kind,law,acts,files,branch
 2020-06-30,start,adlia-23540,qarorhoi-majlisi-oli/2020/165-dar-borai-tasdiqi-sozishnomahoi-mablaghguzori-bayni-jumhurii-tojikiston-va-a,1,main
 2020-07-04,start,,qonunho/2015/1182-dar-borai-advokatura-va-faoliyati-advokati,53,main
 2020-07-04,start,adlia-23470,qonunho/2020/1694-dar-borai-yorii-huquqi,37,main
-2020-07-04,start,,kodeksi-murofiavii-jinoyatii,491,main
-2020-07-04,start,,qonuni-dar-borai-baqaydgirii-davlatii-molu-mulki-ghayrimanqul-va-huquqho-ba-o,78,main
-2020-07-04,start,,qonuni-dar-borai-garavi-molu-mulki-manqul-va-baqaydgirii-uhdadorihoi-taminshu,64,main
-2020-07-04,start,,qonuni-dar-borai-garavkhona-lombard,21,main
-2020-07-04,start,,qonuni-dar-borai-ijozatnomadihi-ba-baze-namudhoi-faoliyat,28,main
-2020-07-04,start,,qonuni-dar-borai-kino,19,main
-2020-07-04,start,,qonuni-dar-borai-nizomi-ijozatdihi,34,main
+2020-07-04,start,,kodeksho/kodeksi-murofiavii-jinoyatii,491,main
+2020-07-04,start,,qonunho/qonuni-dar-borai-baqaydgirii-davlatii-molu-mulki-ghayrimanqul-va-huquqho-ba-o,78,main
+2020-07-04,start,,qonunho/qonuni-dar-borai-garavi-molu-mulki-manqul-va-baqaydgirii-uhdadorihoi-taminshu,64,main
+2020-07-04,start,,qonunho/qonuni-dar-borai-garavkhona-lombard,21,main
+2020-07-04,start,,qonunho/qonuni-dar-borai-ijozatnomadihi-ba-baze-namudhoi-faoliyat,28,main
+2020-07-04,start,,qonunho/qonuni-dar-borai-kino,19,main
+2020-07-04,start,,qonunho/qonuni-dar-borai-nizomi-ijozatdihi,34,main
 2020-07-06,start,adlia-23546,farmonhoi-prezident/2020/1567-dar-borai-tartibi-rotatsiyai-joyivazkunii-kormandoni-khizmati-diplomatii-ju,1,main
 2020-07-06,start,adlia-23547,sanadhoi-digar/2020/1567-tartibi-rotatsiyai-joyivazkunii-kormandoni-khizmati-diplomatii-jumhurii-toj,1,main
 2020-07-07,start,adlia-24320,sanadhoi-digar/2020/1853-dar-borai-tartibi-muayyan-kardan-va-barham-dodani-ikhtisos-dar-muassisahoi,1,main
@@ -17712,14 +17712,14 @@ day,kind,law,acts,files,branch
 2020-08-04,start,adlia-23613,farmonhoi-prezident/2020/1580-dar-borai-tadbirhoi-taqviyat-bakhshidani-sathi-hifzi-ijtimoii-aholi-va-ziyo,1,main
 2020-08-04,start,adlia-24317,sanadhoi-digar/2020/585-dar-borai-tasdiqi-tartibi-tashkili-korhoi-peshgirikunanda-va-tavsiyaho-oid-b,1,main
 2020-08-05,start,adlia-24337,sanadhoi-digar/2020/81-dar-borai-tartibi-muqarrar-va-tasdiq-namudani-andozai-pardokhti-mablaghho-bar,1,main
-2020-08-05,start,,qonuni-dar-borai-muqovimat-ba-korrupsiya,37,main
+2020-08-05,start,,qonunho/qonuni-dar-borai-muqovimat-ba-korrupsiya,37,main
 2020-08-07,start,,qonunho/2017/1397-dar-borai-khizmatrasonihoi-pardokhti-va-nizomi-pardokhti,37,main
 2020-08-07,start,adlia-23626,qonunho/2020/1718-dar-borai-sayyohi,39,main
 2020-08-07,start,adlia-23629,qonunho/2020/1719-dar-borai-sughurtai-hatmii-javobgarii-grazhdaniyu-huquqii-sohiboni-vositaho,22,main
 2020-08-07,law,adlia-23614,qonunho/2005/100-dar-borai-muboriza-bar-ziddi-korrupsiya,22,main
 2020-08-07,law,adlia-23626,qonunho/1999/824-dar-borai-turizm,21,main
 2020-08-07,law,adlia-23632,qonunho/2006/196-dar-borai-faoliyati-bahodihi-narkhguzori,26,main
-2020-08-07,unexplained,,qonuni-dar-borai-muqovimat-ba-korrupsiya,20,main
+2020-08-07,unexplained,,qonunho/qonuni-dar-borai-muqovimat-ba-korrupsiya,20,main
 2020-08-13,start,adlia-23644,qarorhoi-hukumat/2020/444-dar-borai-az-vazifai-direktori-muassisai-davlatii-fondi-dastgirii-sohibkorii,1,main
 2020-08-13,start,adlia-23645,qarorhoi-hukumat/2020/445-dar-borai-az-vazifai-direktori-instituti-masalahoi-ob-gidroenergetika-va-eko,1,main
 2020-08-13,start,adlia-23646,qarorhoi-hukumat/2020/446-dar-borai-raisi-rayosati-korkhonai-vohidi-davlatii-bonki-sanoativu-sodirotii,1,main
@@ -18054,9 +18054,9 @@ day,kind,law,acts,files,branch
 2020-12-17,start,,qonunho/2004/41-dar-borai-militsiya,43,main
 2020-12-17,start,,qonunho/2010/675-dar-borai-hifzi-ijtimoii-mayubon,37,main
 2020-12-17,start,,qonunho/1993/916-dar-borai-qushunhoi-dokhilii-vazorati-korhoi-dokhilii-jumhurii-tojikiston,47,main
-2020-12-17,start,,qonuni-dar-borai-auditi-dokhili-dar-tashkilothoi-bakhshi-davlati,24,main
-2020-12-17,start,,qonuni-konstitutsionii-dar-borai-maqomoti-mahallii-hokimiyati-davlati,42,main
-2020-12-17,start,,qonuni-konstitutsionii-dar-borai-maqomoti-prokuraturai-jumhurii-tojikiston,72,main
+2020-12-17,start,,qonunho/qonuni-dar-borai-auditi-dokhili-dar-tashkilothoi-bakhshi-davlati,24,main
+2020-12-17,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-maqomoti-mahallii-hokimiyati-davlati,42,main
+2020-12-17,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-maqomoti-prokuraturai-jumhurii-tojikiston,72,main
 2020-12-18,start,adlia-24308,farmonhoi-prezident/2020/113-dar-khususi-loihai-sozishnomai-moliyavi-bayni-jumhurii-tojikiston-va-ittihod,1,main
 2020-12-18,start,adlia-24309,farmonhoi-prezident/2020/114-dar-khususi-loihai-sozishnomai-moliyavi-bayni-jumhurii-tojikiston-va-ittihod,1,main
 2020-12-25,start,adlia-24327,farmonhoi-prezident/2020/115-dar-khususi-loihai-sozishnomai-granti-amaliyoti-makhsus-bayni-jumhurii-tojik,1,main
@@ -18112,7 +18112,7 @@ day,kind,law,acts,files,branch
 2021-01-01,start,adlia-26005,qarorhoi-hukumat/2022/210-dar-borai-tarifho-baroi-istehsol-va-intiqoli-nerui-barq,1,main
 2021-01-01,start,adlia-23612,qarorhoi-hukumat/2020/433-dar-borai-basti-vazifavi-va-smetai-kharojoti-nigohdorii-attashehoi-tijoratii,1,main
 2021-01-01,start,,sanadhoi-digar/2006/62-qoidahoi-az-jonibi-agentii-mehnat-va-hifzi-ijtimoi-shughli-aholi-va-muhojirat,1,main
-2021-01-01,start,,qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2021,28,main
+2021-01-01,start,,qonunho/qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2021,28,main
 2021-01-07,start,adlia-25026,sanadhoi-digar/2021/08-dar-borai-tartibi-guzaronidani-ozmoishhoi-kliniki-va-tibbiyu-biologi-istifoda,1,main
 2021-01-07,start,adlia-25023,sanadhoi-digar/2021/10-dar-borai-tartibi-tashkil-va-guzaronidani-ekspertizai-dokhili-va-berunii-sifa,1,main
 2021-01-07,start,adlia-25022,sanadhoi-digar/2021/11-dar-borai-tartibi-baqaydgiri-va-aznavbaqaydgirii-ghizoi-tayinoti,1,main
@@ -18126,7 +18126,7 @@ day,kind,law,acts,files,branch
 2021-01-14,start,adlia-25021,sanadhoi-digar/2021/11-f-dar-borai-meyoru-qoidahoi-sokhtmoni-jumhurii-tojikiston-mqs-jt-11-04-2020-l,1,main
 2021-01-16,start,,qarorhoi-hukumat/2014/152-dar-borai-khadamoti-nazorati-davlatii-bekhatarii-korho-dar-sanoat-va-sohai-k,1,main
 2021-01-16,start,,sanadhoi-digar/2014/152-nizomnomai-khadamoti-nazorati-davlatii-bekhatarii-korho-dar-sanoat-va-sohai,1,main
-2021-01-17,unexplained,,kodeksi-andoz-2012,254,main
+2021-01-17,unexplained,,kodeksho/kodeksi-andoz-2012,254,main
 2021-01-18,start,adlia-24407,farmonhoi-prezident/2021/119-dar-borai-muovini-raisi-bonki-millii-tojikiston-tain-namudani-yoqubzoda-m-m,1,main
 2021-01-18,start,adlia-24408,farmonhoi-prezident/2021/120-dar-borai-muovini-raisi-bonki-millii-tojikiston-tain-namudani-tolibzoda-f-n,1,main
 2021-01-18,start,adlia-24409,farmonhoi-prezident/2021/121-dar-borai-az-vazifai-raisi-sudi-nohiyai-bobojon-ghafurovi-viloyati-sughd-ozo,1,main
@@ -18152,9 +18152,9 @@ day,kind,law,acts,files,branch
 2021-01-29,start,,qonunho/2011/720-dar-borai-tartib-va-sharoiti-dar-habs-nigoh-doshtani-gumonbarshuda-aybdorsha,55,main
 2021-01-29,law,adlia-24447,qonunho/2012/895-dar-borai-tayyor-namudani-mutakhassison-bo-nazardoshti-talaboti-bozori-mehna,21,main
 2021-01-29,unexplained,,qonunho/2000/30-dar-borai-uhdadorii-umumii-harbi-va-khizmati-harbi,55,main
-2021-01-29,unexplained,,kodeksi-tandurustii,101,main
-2021-01-29,unexplained,,qonuni-dar-borai-istehsoloti-ijro,90,main
-2021-01-29,unexplained,,qonuni-dar-borai-mavodi-doruvori-va-faoliyati-farmasevti,18,main
+2021-01-29,unexplained,,kodeksho/kodeksi-tandurustii,101,main
+2021-01-29,unexplained,,qonunho/qonuni-dar-borai-istehsoloti-ijro,90,main
+2021-01-29,unexplained,,qonunho/qonuni-dar-borai-mavodi-doruvori-va-faoliyati-farmasevti,18,main
 2021-02-01,start,adlia-24484,qarorhoi-hukumat/2021/10-dar-borai-muovini-raisi-kumitai-memori-va-sokhtmoni-nazdi-hukumati-jumhurii-t,1,main
 2021-02-01,start,adlia-24485,qarorhoi-hukumat/2021/11-dar-borai-muovini-raisi-kumitai-memori-va-sokhtmoni-nazdi-hukumati-jumhurii-t,1,main
 2021-02-01,start,adlia-24486,qarorhoi-hukumat/2021/12-dar-borai-az-vazifai-muovini-raisi-kumitai-memori-va-sokhtmoni-nazdi-hukumati,1,main
@@ -18405,7 +18405,7 @@ day,kind,law,acts,files,branch
 2021-05-06,start,adlia-24755,qarorhoi-hukumat/2021/181-dar-borai-guzaronidani-immunizatsiyai-ilovagi-bar-ziddi-bemorii-falaj-dar-ju,1,main
 2021-05-07,start,adlia-24735,farmonhoi-prezident/2021/177-o-naznachenii-kholzoda-b-n-predsedatelem-fayzabadskogo-rayona,1,main
 2021-05-07,start,adlia-24756,farmonhoi-prezident/2021/178-dar-khususi-loihai-sozishnomai-granti-bayni-jumhurii-tojikiston-va-fondi-quv,1,main
-2021-05-07,unexplained,,qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2021,24,main
+2021-05-07,unexplained,,qonunho/qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2021,24,main
 2021-05-12,start,adlia-24767,qarorhoi-hukumat/2021/182-dar-borai-nomguy-va-hajmi-mahsuloti-ozuqa-suzishvorii-dizeli-va-benzin-ki-az,1,main
 2021-05-12,start,adlia-25287,sanadhoi-digar/2021/49-dar-borai-tartibi-namunavii-muayyan-va-pardokhti-muzdi-mehnati-kormandoni-soh,1,main
 2021-05-14,start,adlia-25692,sanadhoi-digar/2021/410-dar-borai-meyor-va-qoidahoi-sanitari-oid-ba-jamovari-bezarargardoni-intiqol,1,main
@@ -18503,9 +18503,9 @@ day,kind,law,acts,files,branch
 2021-06-25,start,,qonunho/2003/44-dar-borai-musoidat-ba-shughli-aholi,35,main
 2021-06-25,start,,qonunho/1999/886-dar-borai-qarzgirii-davlati-va-qarze-ki-az-jonibi-davlat-kafolat-doda-meshav,20,main
 2021-06-25,law,adlia-24906,qonunho/2002/47-dar-borai-rohhoi-avtomobilgard-va-faoliyati-rohdori,52,main
-2021-06-25,unexplained,,qonuni-dar-borai-faoliyati-auditori,9,main
-2021-06-25,unexplained,,qonuni-dar-borai-ittihodiyahoi-jamiyati,17,main
-2021-06-25,unexplained,,qonuni-konstitutsionii-dar-borai-majlisi-olii-jumhurii-tojikiston,30,main
+2021-06-25,unexplained,,qonunho/qonuni-dar-borai-faoliyati-auditori,9,main
+2021-06-25,unexplained,,qonunho/qonuni-dar-borai-ittihodiyahoi-jamiyati,17,main
+2021-06-25,unexplained,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-majlisi-olii-jumhurii-tojikiston,30,main
 2021-06-26,start,adlia-24932,qarorhoi-hukumat/2021/245-dar-khususi-loihai-yoddoshti-tafohum-bayni-kumitai-kor-bo-javonon-va-varzish,8,main
 2021-06-26,start,adlia-24933,qarorhoi-hukumat/2021/246-dar-khususi-loihai-yoddoshti-tafohum-bayni-kumitai-bekhatarii-ozuqavorii-naz,9,main
 2021-06-26,start,adlia-24934,qarorhoi-hukumat/2021/247-dar-khususi-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati-gurjis,21,main
@@ -18518,8 +18518,8 @@ day,kind,law,acts,files,branch
 2021-06-26,start,,sanadhoi-digar/2015/564-nizomnomai-shuroi-bayniidoravi-oid-ba-hamohangsozii-faoliyat-dar-sohai-sayyo,1,main
 2021-06-26,start,,qarorhoi-hukumat/2007/652-dar-borai-agentii-zakhirahoi-moddii-davlatii-nazdi-hukumati-jumhurii-tojikis,1,main
 2021-06-26,start,,sanadhoi-digar/2007/652-nizomnomai-agentii-zakhirahoi-moddii-davlatii-nazdi-hukumati-jumhurii-tojiki,1,main
-2021-06-26,start,,nizomnomai-shuroi-milli-oid-ba-hamohangsozi-va-rushdi-sohai-molikiyati-zehni-dar,1,main
-2021-06-26,start,,qarori-hukumati-jumhurii-tojikiston-dar-borai-tasisi-shuroi-milli-oid-ba-hamohan,1,main
+2021-06-26,start,,sanadhoi-digar/nizomnomai-shuroi-milli-oid-ba-hamohangsozi-va-rushdi-sohai-molikiyati-zehni-dar,1,main
+2021-06-26,start,,qarorhoi-hukumat/qarori-hukumati-jumhurii-tojikiston-dar-borai-tasisi-shuroi-milli-oid-ba-hamohan,1,main
 2021-06-30,start,adlia-24944,qarorhoi-hukumat/2021/258-dar-borai-hisoboti-vaziri-kishovarzii-jumhurii-tojikiston-oid-ba-jarayoni-ij,1,main
 2021-06-30,start,adlia-24949,qarorhoi-hukumat/2021/263-dar-borai-strategiyai-jumhurii-tojikiston-dar-sohahoi-ilm-tekhnologiya-va-in,1,main
 2021-06-30,start,adlia-24950,sanadhoi-digar/2021/263-strategiyai-jumhurii-tojikiston-dar-sohahoi-ilm-tekhnologiya-va-innovatsiya,1,main
@@ -18889,8 +18889,8 @@ day,kind,law,acts,files,branch
 2021-12-23,start,,qonunho/2010/595-dar-borai-nafaqahoi-sughurtavi-va-davlati,63,main
 2021-12-23,start,,qonunho/2011/790-dar-borai-sughurtai-hatmii-nafaqavii-kasbi,29,main
 2021-12-23,start,,qonunho/2012/847-dar-borai-amniyati-naqliyoti,16,main
-2021-12-23,start,,qonuni-dar-borai-sanadhoi-meyori-huquqi,97,main
-2021-12-23,start,,qonuni-konstitutsionii-dar-borai-sudi-konstitutstionii,87,main
+2021-12-23,start,,qonunho/qonuni-dar-borai-sanadhoi-meyori-huquqi,97,main
+2021-12-23,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-sudi-konstitutstionii,87,main
 2021-12-23,law,adlia-25403,qonunho/1999/845-dar-borai-muboriza-bar-ziddi-terrorizm,33,main
 2021-12-23,law,adlia-25445,qonunho/2010/633-dar-borai-parrandaparvari,14,main
 2021-12-23,law,adlia-25472,qonunho/2004/52-dar-borai-javonon-va-siyosati-davlatii-javonon,34,main
@@ -18943,8 +18943,8 @@ day,kind,law,acts,files,branch
 2021-12-30,law,adlia-25542,qarorhoi-hukumat/2007/99-dar-borai-tasdiqi-oinnomai-akademiyai-ilmhoi-jumhurii-tojikiston sanadhoi-digar/2007/99-oinnomai-akademiyai-ilmhoi-jumhurii-tojikiston-az-3-marti-soli-2007-99,2,main
 2021-12-30,law,adlia-25562,qarorhoi-hukumat/2007/245-dar-borai-zavodho-khojagiho-va-fermahoi-zotparvarii-jumhurii-tojikiston-oid,1,main
 2022-01-01,start,adlia-26191,qarorhoi-hukumat/2022/297-dar-borai-nomguyi-avtomobilho-motosiklho-motorollerho-avtobusho-va-mekhanizm,1,main
-2022-01-01,start,,kodeksi-andoz,400,main
-2022-01-01,start,,qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2022,28,main
+2022-01-01,start,,kodeksho/kodeksi-andoz,400,main
+2022-01-01,start,,qonunho/qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2022,28,main
 2022-01-01,law,adlia-26191,qarorhoi-hukumat/2013/94-dar-borai-nomgui-vositahoi-naqliyot-moshinaho-va-mekhanizmhoi-khudgard-vosita,1,main
 2022-01-04,start,adlia-26497,sanadhoi-digar/2022/1-r-o-perechne-osushestvlenykh-inykh-deystviy-bezdeystviy-kotorye-yavlyayutsya-o,1,main
 2022-01-06,start,adlia-26504,sanadhoi-digar/2022/3-dar-borai-tartibi-peshburd-va-shakli-namunavii-kitobhoi-bahisobgiri-oid-ba-jam,1,main
@@ -18960,8 +18960,8 @@ day,kind,law,acts,files,branch
 2022-01-12,start,adlia-26506,sanadhoi-digar/2022/3-dar-borai-qoidahoi-peshnihodi-etiroznomaho-va-arizaho-ba-shuroi-shikoyati-va-t,1,main
 2022-01-12,start,adlia-26501,sanadhoi-digar/2022/5-f-dar-borai-tartibi-dastrasi-ba-ittiloot-dar-borai-bahisobgirii-kontragentho-d,1,main
 2022-01-12,start,adlia-26499,sanadhoi-digar/2022/6-f-dar-borai-tartibi-peshburdi-hujrai-shakhsii-andozsuporanda-va-peshnihodi-his,1,main
-2022-01-12,start,,qoidahoi-peshnihod-va-barrasii-ariza-baroi-bakaydgirii-tamghahoi-moli,1,main
-2022-01-12,start,,qoidahoi-peshnihodi-etiroznomaho-va-arizaho-ba-shuroi-shikoyati-va-tartibi-barra,1,main
+2022-01-12,start,,sanadhoi-digar/qoidahoi-peshnihod-va-barrasii-ariza-baroi-bakaydgirii-tamghahoi-moli,1,main
+2022-01-12,start,,sanadhoi-digar/qoidahoi-peshnihodi-etiroznomaho-va-arizaho-ba-shuroi-shikoyati-va-tartibi-barra,1,main
 2022-01-13,start,adlia-26509,sanadhoi-digar/2022/2-oid-ba-dasturamali-250-dar-borai-tartibi-tashkil-va-istifodai-zakhira-va-fondi,1,main
 2022-01-13,start,adlia-26502,sanadhoi-digar/2022/3-dar-borai-nomgui-khizmatrasonihoi-moliyavi,1,main
 2022-01-13,start,adlia-25570,farmonhoi-prezident/2022/312-dar-borai-tadbirhoi-taqviyat-bakhshidani-sathi-hifzi-ijtimoii-aholi-ziyod-na,1,main
@@ -19023,7 +19023,7 @@ day,kind,law,acts,files,branch
 2022-02-02,start,adlia-26516,sanadhoi-digar/2022/79-dar-borai-tartibi-hisobu-kitob-nigahdori-taqsimot-dodan-va-furushi-vositahoi,1,main
 2022-02-03,start,,qarorhoi-hukumat/2019/327-dar-borai-tartibi-az-andoz-az-arzishi-ilovashuda-va-boji-gumruki-ozod-namuda,1,main
 2022-02-03,start,,sanadhoi-digar/2019/327-tartibi-az-andoz-az-arzishi-ilovashuda-va-boji-gumruki-ozod-namudani-ashyoi,1,main
-2022-02-03,start,,qarori-hukumat-20-dar-borai-vorid-namudani-taghyirot-ba-qarori-hukumati-jumhurii-tojikiston-az,1,main
+2022-02-03,start,,qarorhoi-hukumat/qarori-hukumat-20-dar-borai-vorid-namudani-taghyirot-ba-qarori-hukumati-jumhurii-tojikiston-az,1,main
 2022-02-07,start,adlia-25629,qarorhoi-hukumat/2022/21-dar-khususi-loihai-sozishnomai-sarmoyaguzori-bayni-hukumati-jumhurii-tojikist,1,main
 2022-02-07,start,adlia-25630,qarorhoi-hukumat/2022/22-dar-borai-nomguyi-mahsuloti-az-jonibi-korkhonai-vohidi-davlati-oid-ba-istehso,1,main
 2022-02-10,start,adlia-26508,sanadhoi-digar/2022/30-dar-borai-dasturamal-oid-ba-tartibi-hisob-va-pardokht-namudani-andoz-az-furus,1,main
@@ -19159,12 +19159,12 @@ day,kind,law,acts,files,branch
 2022-03-18,start,adlia-25858,qonunho/2022/1865-dar-borai-zakhirahoi-genetiki,28,main
 2022-03-18,start,adlia-25861,qonunho/2022/1866-dar-borai-dastgirii-davlatii-sohahoi-kompleksi-agrosanoati,23,main
 2022-03-18,start,,qonunho/2007/235-dar-borai-inhisoroti-tabii,26,main
-2022-03-18,start,,kodeksi-ijroi-jazoi-jinoyatii,234,main
+2022-03-18,start,,kodeksho/kodeksi-ijroi-jazoi-jinoyatii,234,main
 2022-03-18,law,adlia-25951,qarorhoi-hukumat/2018/557-dar-borai-naqshai-chorabiniho-oid-ba-hamohangsozii-amalishavii-siyosati-makr,1,main
-2022-03-18,law,qonun-2022-03-18-1867,kodeksi-andoz,210,main
-2022-03-18,unexplained,,qonuni-dar-borai-faoliyati-savdoi-khoriji,21,main
-2022-03-18,unexplained,,qonuni-dar-borai-nizomi-ijozatdihi,15,main
-2022-03-18,unexplained,,qonuni-konstitutsionii-dar-borai-hukumati-jumhurii-tojikiston,25,main
+2022-03-18,law,qonun-2022-03-18-1867,kodeksho/kodeksi-andoz,210,main
+2022-03-18,unexplained,,qonunho/qonuni-dar-borai-faoliyati-savdoi-khoriji,21,main
+2022-03-18,unexplained,,qonunho/qonuni-dar-borai-nizomi-ijozatdihi,15,main
+2022-03-18,unexplained,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-hukumati-jumhurii-tojikiston,25,main
 2022-03-19,start,adlia-26573,sanadhoi-digar/2022/52-o-poryadke-provedeniya-analiza-veroyatnosti-vozniknoveniya-priznakov-bankrots,1,main
 2022-03-28,start,adlia-25880,qarorhoi-hukumat/2022/117-dar-khususi-loihai-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati,19,main
 2022-03-28,start,adlia-25881,qarorhoi-hukumat/2022/118-dar-khususi-loihai-sozishnoma-bayni-agentii-nazorati-mavodi-nashaovari-nazdi,13,main
@@ -19214,7 +19214,7 @@ day,kind,law,acts,files,branch
 2022-03-31,start,adlia-25931,qarorhoi-hukumat/2022/155-dar-borai-giriftan-va-ba-shahrvand-tabarov-kholmurod-dodani-qitahoi-zamin,1,main
 2022-03-31,start,adlia-25932,qarorhoi-hukumat/2022/156-dar-borai-giriftan-va-ba-shahrvand-haydarov-ahmadkhuja-dodani-qitai-zamin,1,main
 2022-03-31,start,adlia-25933,qarorhoi-hukumat/2022/157-dar-borai-giriftan-va-ba-shahrvand-hasanov-sobirjon-dodani-qitai-zamin,1,main
-2022-03-31,start,,qarori-hukumat-151-dar-borai-qoidahoi-andozbandii-faoliyati-sohibkoroni-infirodii-dar-asosi-pat,1,main
+2022-03-31,start,,qarorhoi-hukumat/qarori-hukumat-151-dar-borai-qoidahoi-andozbandii-faoliyati-sohibkoroni-infirodii-dar-asosi-pat,1,main
 2022-04-01,start,adlia-26564,sanadhoi-digar/2022/58-dar-borai-dasturamal-oid-ba-hisob-va-pardokhti-andoz-az-arzishi-ilovashuda-in,1,main
 2022-04-01,start,adlia-26563,sanadhoi-digar/2022/59-dar-borai-dasturamal-oid-ba-hisob-va-pardokht-namudani-andoz-az-obekthoi-ghay,1,main
 2022-04-02,start,,farmonhoi-prezident/2016/699-dar-borai-sokhtori-dastgoh-naqshai-idorakuni-va-shumorai-vohidhoi-korii-sudi,1,main
@@ -19266,8 +19266,8 @@ day,kind,law,acts,files,branch
 2022-04-26,start,,qarorhoi-hukumat/2019/83-dar-borai-tartibi-peshburdi-fehristi-loihahoi-sarmoyaguzori,1,main
 2022-04-26,start,,sanadhoi-digar/2019/83-tartibi-peshburdi-fehristi-loihahoi-sarmoyaguzori-az-1-marti-soli-2019-83,1,main
 2022-04-26,start,,sanadhoi-digar/2003/90-tartibi-kori-tashkilothoe-ki-kholiskorii-metallhoi-qimatbahoro-anjom-medihand,1,main
-2022-04-26,start,,qarori-hukumat-178-dar-borai-tartibi-bargardonidani-mablaghi-barziyod-bahisobgiriftashudai-ando,1,main
-2022-04-26,start,,qarori-hukumat-187-dar-borai-vorid-namudani-taghyirot-va-beetibor-donistani-baze-qarorhoi-hukum,1,main
+2022-04-26,start,,qarorhoi-hukumat/qarori-hukumat-178-dar-borai-tartibi-bargardonidani-mablaghi-barziyod-bahisobgiriftashudai-ando,1,main
+2022-04-26,start,,qarorhoi-hukumat/qarori-hukumat-187-dar-borai-vorid-namudani-taghyirot-va-beetibor-donistani-baze-qarorhoi-hukum,1,main
 2022-04-26,law,adlia-25972,qarorhoi-hukumat/2005/175-dar-borai-tartibi-az-bujeti-jumhuriyavi-bargardonidani-andoz-az-arzishi-ilov sanadhoi-digar/2005/175-tartibi-az-bujeti-jumhuriyavi-bargardonidani-andoz-az-arzishi-ilovashuda-az,2,main
 2022-04-26,law,adlia-25977,qarorhoi-hukumat/2016/195-dar-borai-limiti-shumorai-moshinhoi-sabukravi-khizmatii-maqomoti-ijroiyai-ma,1,main
 2022-04-26,law,adlia-25978,qarorhoi-hukumat/1999/292-dar-borai-muqarrar-namudani-limiti-ba-mashrubot-az-angur-meva-va-buttameva-k,1,main
@@ -19291,7 +19291,7 @@ day,kind,law,acts,files,branch
 2022-04-27,start,adlia-26007,qarorhoi-hukumat/2022/212-dar-borai-giriftan-va-ba-muassisai-davlatii-qarorgohi-iskandarkul-i-dastgohi,1,main
 2022-04-27,start,adlia-26008,qarorhoi-hukumat/2022/213-dar-borai-giriftan-va-ba-shubai-maorifi-maqomoti-ijroiyai-hokimiyati-davlati,1,main
 2022-04-27,start,adlia-26009,qarorhoi-hukumat/2022/214-dar-borai-giriftan-va-ba-jamiyati-sahomii-pushidai-nur-plast-dodani-qitai-za,1,main
-2022-04-27,start,,qarori-hukumat-206-dar-borai-meyorhoi-andozi-zamin-va-andozi-yagonai-kishovarzi-baroi-solhoi-20,1,main
+2022-04-27,start,,qarorhoi-hukumat/qarori-hukumat-206-dar-borai-meyorhoi-andozi-zamin-va-andozi-yagonai-kishovarzi-baroi-solhoi-20,1,main
 2022-04-27,law,adlia-26000,qarorhoi-hukumat/2020/213-dar-borai-meyorhoi-andozi-zamin-va-andozi-yagona-baroi-istehsolkunandagoni-m,1,main
 2022-05-01,start,adlia-25924,qarorhoi-hukumat/2022/151-dar-borai-qoidahoi-andozbandii-faoliyati-sohibkoroni-infirodii-dar-asosi-pat,1,main
 2022-05-01,start,adlia-25970,qarorhoi-hukumat/2022/177-dar-borai-tartibi-guzaronidani-ekspertizai-tibbiyu-ijtimoi,1,main
@@ -19328,7 +19328,7 @@ day,kind,law,acts,files,branch
 2022-05-21,start,,sanadhoi-digar/2020/412-tartibi-pur-kardan-va-peshnihod-namudani-elomiya-oid-ba-vazi-molumulki-az-24,1,main
 2022-05-21,start,,qarorhoi-hukumat/2007/544-dar-borai-tasdiqi-qoidahoi-intiqoli-molho-az-jonibi-shakhsoni-voqei-tavassut,1,main
 2022-05-21,start,,sanadhoi-digar/2007/544-qoidahoi-intiqoli-molho-az-jonibi-shakhsoni-voqei-tavassuti-sarhadi-gumrukii,1,main
-2022-05-21,start,,qarori-hukumat-248-dar-borai-tartibi-pur-kardan-va-peshnihod-namudani-elomiya-oid-ba-andoz-az-d,1,main
+2022-05-21,start,,qarorhoi-hukumat/qarori-hukumat-248-dar-borai-tartibi-pur-kardan-va-peshnihod-namudani-elomiya-oid-ba-andoz-az-d,1,main
 2022-05-21,law,adlia-26042,qarorhoi-hukumat/2003/381-dar-borai-tasdiq-namudani-kvotai-davlatii-vositahoi-nashador qarorhoi-hukumat/2006/462-dar-borai-tasdiq-namudani-kvotai-davlatii-harsolai-moddahoi-psikhotropi,2,main
 2022-05-23,start,adlia-26055,farmonhoi-prezident/2022/386-dar-khususi-loihai-sozishnoma-bayni-jumhurii-tojikiston-va-jumhurii-islomii,27,main
 2022-05-24,start,adlia-26495,sanadhoi-digar/2022/56-qarori-rayosati-bonki-millii-tojikiston-az-24-mayi-soli-2022-56-oid-ba-dastur,1,main
@@ -19380,11 +19380,11 @@ day,kind,law,acts,files,branch
 2022-06-08,start,,qonunho/2011/760-dar-borai-hifzi-muhiti-zist,86,main
 2022-06-08,start,,qonunho/2012/826-dar-borai-tahsiloti-ilovagi,25,main
 2022-06-08,start,,qonunho/2012/890-dar-borai-bekhatarii-mahsuloti-khurokvori,42,main
-2022-06-08,start,adlia-26107,qonuni-konstitutsionii-dar-borai-vazi-huquqii-uzvi-majlisi-milli-va-vakili-majli-2022,3,main
-2022-06-08,law,adlia-26113,qonuni-dar-borai-istehsoloti-ijro,112,main
+2022-06-08,start,adlia-26107,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-vazi-huquqii-uzvi-majlisi-milli-va-vakili-majli-2022,3,main
+2022-06-08,law,adlia-26113,qonunho/qonuni-dar-borai-istehsoloti-ijro,112,main
 2022-06-08,law,adlia-26116,qonunho/2018/1505-qonuni-jumhurii-tojikiston-az-21-fevrali-soli-2018-1505-dar-borai-moratoriy,12,main
-2022-06-08,unexplained,,qonuni-dar-borai-auditi-dokhili-dar-tashkilothoi-bakhshi-davlati,18,main
-2022-06-08,unexplained,,qonuni-konstitutsionii-dar-borai-maqomoti-mahallii-hokimiyati-davlati,35,main
+2022-06-08,unexplained,,qonunho/qonuni-dar-borai-auditi-dokhili-dar-tashkilothoi-bakhshi-davlati,18,main
+2022-06-08,unexplained,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-maqomoti-mahallii-hokimiyati-davlati,35,main
 2022-06-10,start,adlia-26161,qarorhoi-hukumat/2022/280-dar-borai-az-vazifai-direktori-muassisai-davlatii-markazi-barnomahoi-baynalm,1,main
 2022-06-10,start,adlia-26162,qarorhoi-hukumat/2022/281-dar-borai-az-vazifai-rektori-muassisai-davlatii-talimii-donishgohi-davlatii,1,main
 2022-06-10,start,adlia-26163,qarorhoi-hukumat/2022/282-dar-borai-az-vazifai-rektori-muassisai-davlatii-talimii-donishgohi-davlatii,1,main
@@ -19465,13 +19465,13 @@ day,kind,law,acts,files,branch
 2022-07-19,start,,qonunho/2009/489-dar-borai-ozodii-vijdon-va-ittihodiyahoi-dini,37,main
 2022-07-19,start,,qonunho/2002/53-dar-borai-jamiyati-doroi-masuliyati-mahdud,64,main
 2022-07-19,start,,qonunho/2010/587-dar-borai-istifodai-manbahoi-barqarorshavandai-energiya,24,main
-2022-07-19,start,,kodeksi-mehnati-2016,368,main
-2022-07-19,start,,qonuni-konstitutsionii-dar-borai-vazi-huquqii-uzvi-majlisi-milli-va-vakili-majli,41,main
+2022-07-19,start,,kodeksho/kodeksi-mehnati-2016,368,main
+2022-07-19,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-vazi-huquqii-uzvi-majlisi-milli-va-vakili-majli,41,main
 2022-07-19,law,adlia-26242,qonunho/2003/47-dar-borai-khojagii-yorirasoni-shakhsi,22,main
 2022-07-19,law,adlia-26245,qonunho/2013/1021-dar-borai-mohiparvari-mohigiri-va-hifzi-zakhirahoi-mohi,37,main
-2022-07-19,law,adlia-26248,qonuni-dar-borai-mavodi-doruvori-va-faoliyati-farmasevti,39,main
+2022-07-19,law,adlia-26248,qonunho/qonuni-dar-borai-mavodi-doruvori-va-faoliyati-farmasevti,39,main
 2022-07-19,law,adlia-26251,qonunho/2018/1544-dar-borai-durnamohoi-davlati-konsepsiyaho-strategiyaho-va-barnomahoi-rushdi,19,main
-2022-07-19,unexplained,,qonuni-dar-borai-jamiyathoi-sahomi,62,main
+2022-07-19,unexplained,,qonunho/qonuni-dar-borai-jamiyathoi-sahomi,62,main
 2022-07-20,start,,farmonhoi-prezident/2017/870-dar-borai-tasdiqi-nomgui-maqomoti-markazi-hududi-va-digar-maqomoti-vakolatdo,1,main
 2022-07-25,start,adlia-26321,qarorhoi-hukumat/2022/339-dar-borai-az-vazifai-muovini-vaziri-naqliyoti-jumhurii-tojikiston-ozod-namud,1,main
 2022-07-25,start,adlia-26322,qarorhoi-hukumat/2022/340-dar-borai-az-vazifai-sardori-khadamoti-nazorati-davlati-dar-sohai-bekhatarii,1,main
@@ -19517,17 +19517,17 @@ day,kind,law,acts,files,branch
 2022-07-29,start,adlia-26371,qarorhoi-hukumat/2022/385-qarori-hukumati-jumhurii-tojikiston-az-29-iyuli-soli-2022-385-dar-borai-ba-g,1,main
 2022-07-29,start,adlia-26372,qarorhoi-hukumat/2022/386-dar-borai-omodagi-va-barguzorii-vokhurii-panjumi-mashvaratii-saroni-davlatho,1,main
 2022-07-29,start,,sanadhoi-digar/2006/612-nizomnomai-khadamoti-gumruki-nazdi-hukumati-jumhurii-tojikiston-az-28-dekabr,1,main
-2022-07-29,start,,qarori-hukumat-302-dar-borai-meyorhoi-andozi-aksiz-baroi-baze-molhoi-dar-jumhurii-tojikiston-is,1,main
-2022-07-29,start,,qarori-hukumat-360-dar-borai-qoidahoi-bahisobgiri-dodani-raqami-mushakhkhasi-andozsuporanda-va,1,main
-2022-07-29,start,,qarori-hukumat-361-tartibi-az-andoz-az-arzishi-ilovashuda-ozod-namudani-mol-kor-khizmatrasoni-i,1,main
-2022-07-29,start,,qarori-hukumat-363-dar-borai-nomguyi-mahsuloti-makhsusi-istifodai-infirodi-baroi-mayubon-ki-tah,1,main
-2022-07-29,start,,qarori-hukumat-384-oid-ba-vorid-namudani-taghyiru-ilovaho-ba-qarori-hukumati-jumhurii-tojikisto,1,main
+2022-07-29,start,,qarorhoi-hukumat/qarori-hukumat-302-dar-borai-meyorhoi-andozi-aksiz-baroi-baze-molhoi-dar-jumhurii-tojikiston-is,1,main
+2022-07-29,start,,qarorhoi-hukumat/qarori-hukumat-360-dar-borai-qoidahoi-bahisobgiri-dodani-raqami-mushakhkhasi-andozsuporanda-va,1,main
+2022-07-29,start,,qarorhoi-hukumat/qarori-hukumat-361-tartibi-az-andoz-az-arzishi-ilovashuda-ozod-namudani-mol-kor-khizmatrasoni-i,1,main
+2022-07-29,start,,qarorhoi-hukumat/qarori-hukumat-363-dar-borai-nomguyi-mahsuloti-makhsusi-istifodai-infirodi-baroi-mayubon-ki-tah,1,main
+2022-07-29,start,,qarorhoi-hukumat/qarori-hukumat-384-oid-ba-vorid-namudani-taghyiru-ilovaho-ba-qarori-hukumati-jumhurii-tojikisto,1,main
 2022-07-29,law,adlia-26342,qarorhoi-hukumat/2011/359-dar-borai-tasisi-shuroi-amniyati-ozuqavorii-nazdi-hukumati-jumhurii-tojikist sanadhoi-digar/2011/359-nizomnomai-shuroi-amniyati-ozuqavorii-nazdi-hukumati-jumhurii-tojikiston-az,2,main
 2022-07-29,law,adlia-26344,qarorhoi-hukumat/2013/323-dar-borai-qoidahoi-bahisobgiri-dodani-raqamhoi-mushakhkhasi-andozsuporandago sanadhoi-digar/2013/323-qoidahoi-bahisobgiri-dodani-raqamhoi-mushakhkhasi-andozsuporandagon-muqarrar,2,main
 2022-07-29,law,adlia-26346,qarorhoi-hukumat/2013/211-dar-borai-tartibi-az-andoz-az-arzishi-ilovashuda-ozod-namudani-tahvili-molho sanadhoi-digar/2013/211-tartibi-az-andoz-az-arzishi-ilovashuda-ozod-namudani-tahvili-molhoi-ijroi-ko,2,main
 2022-07-29,law,adlia-26348,qarorhoi-hukumat/2013/295-dar-borai-nomgui-vositahoi-tekhnikii-tavonbakhshi-va-mahsuloti-makhsusi-isti,1,main
 2022-07-29,law,adlia-26371,qarorhoi-hukumat/2014/824-dar-borai-giriftan-va-ba-jamiyati-doroi-masuliyati-mahdudi-kkn-regar-dodani,1,main
-2022-07-31,start,,qarori-hukumat-432-dar-borai-tartibi-istifodai-moshinhoi-nazorati-khazinavi-dar-rejai-vaqti-voq,1,main
+2022-07-31,start,,qarorhoi-hukumat/qarori-hukumat-432-dar-borai-tartibi-istifodai-moshinhoi-nazorati-khazinavi-dar-rejai-vaqti-voq,1,main
 2022-08-04,start,adlia-26373,qarorhoi-hukumat/2022/387-dar-borai-azoi-hayati-mushovarai-kumitai-memori-va-sokhtmoni-nazdi-hukumati,1,main
 2022-08-15,start,adlia-27183,sanadhoi-digar/2022/599-dar-borai-tartib-va-meyorhoi-ba-hisob-giriftan-yo-bargardonidani-andozi-aksi,1,main
 2022-08-16,start,adlia-26376,farmonhoi-prezident/2022/419-dar-borai-nizomnomai-tartib-va-sharthoi-adoi-khizmat-dar-agentii-nazorati-ma,1,main
@@ -19623,7 +19623,7 @@ day,kind,law,acts,files,branch
 2022-08-31,start,adlia-26472,qarorhoi-hukumat/2022/446-dar-borai-giriftan-va-ba-jamoati-dehoti-shahriston-dodani-qitai-zamin,1,main
 2022-08-31,start,adlia-26473,qarorhoi-hukumat/2022/447-dar-borai-giriftan-va-ba-shahrvand-qosimov-abdurahmon-nuritdinovich-dodani-q,1,main
 2022-09-01,law,adlia-25819,qonunho/2009/542-dar-borai-nigohdorii-binohoi-bisyorkhonagi-va-shirkati-sohibmulkoni-manzil,42,main
-2022-09-01,unexplained,,kodeksi-manzili,157,main
+2022-09-01,unexplained,,kodeksho/kodeksi-manzili,157,main
 2022-09-03,start,adlia-26474,qarorhoi-hukumat/2022/450-dar-borai-guzaronidani-ruzhoi-immunizatsiyai-ilovagi-bar-ziddi-bemorihoi-sur,1,main
 2022-09-03,start,adlia-26484,farmonhoi-prezident/2022/451-dar-borai-ba-ehtiyot-rukhsat-dodani-khizmatchiyoni-harbie-ki-muhlati-muqarra,1,main
 2022-09-03,start,adlia-26475,qarorhoi-hukumat/2022/451-dar-borai-giriftan-va-ba-jamiyati-doroi-masuliyati-mahdudi-alibobo-va-40-k-d,1,main
@@ -19652,7 +19652,7 @@ day,kind,law,acts,files,branch
 2022-09-22,start,,qarorhoi-hukumat/2006/590-dar-borai-kumitai-davlatii-sarmoyaguzori-va-idorai-amvoli-davlatii-jumhurii,1,main
 2022-09-22,start,,sanadhoi-digar/2006/590-nizomnomai-kumitai-davlatii-sarmoyaguzori-va-idorai-amvoli-davlatii-jumhurii,1,main
 2022-09-22,start,,qarorhoi-hukumat/2018/624-dar-borai-tasis-dodani-muassisai-davlatii-tashakkul-va-rushdi-sohibkorii-toj,1,main
-2022-09-22,start,,qarori-hukumat-459-dar-borai-vorid-namudani-taghyirot-ba-qarori-hukumati-jumhurii-tojikiston-az,1,main
+2022-09-22,start,,qarorhoi-hukumat/qarori-hukumat-459-dar-borai-vorid-namudani-taghyirot-ba-qarori-hukumati-jumhurii-tojikiston-az,1,main
 2022-09-24,start,adlia-26561,qarorhoi-hukumat/2022/465-dar-borai-giriftani-qarzi-davlati,1,main
 2022-09-29,start,adlia-26566,qarorhoi-hukumat/2022/466-dar-borai-az-vazifai-direktori-generalii-jamiyati-sahomii-kushodai-tojik-eyr,1,main
 2022-09-29,start,adlia-26567,qarorhoi-hukumat/2022/467-dar-borai-az-vazifai-sardori-khadamoti-davlatii-nazorat-va-tanzim-dar-sohai,1,main
@@ -19675,7 +19675,7 @@ day,kind,law,acts,files,branch
 2022-09-30,start,adlia-26597,qarorhoi-hukumat/2022/487-dar-borai-nomguy-va-miqdori-molhoi-az-jonibi-jamiyati-doroi-masuliyati-mahdu,1,main
 2022-09-30,start,adlia-26598,qarorhoi-hukumat/2022/488-dar-borai-giriftan-va-ba-shahrvand-avazzoda-mahmadsharif-umar-dodani-qitai-z,1,main
 2022-09-30,start,adlia-26599,qarorhoi-hukumat/2022/489-dar-borai-giriftan-va-ba-shahrvand-sadullozoda-sayyora-nurullo-dodani-qitai,1,main
-2022-09-30,start,,qarori-hukumat-486-dar-borai-nomguyi-mavodi-doruvorii-istehsoli-vatani-ki-tahvili-furushi-onho,1,main
+2022-09-30,start,,qarorhoi-hukumat/qarori-hukumat-486-dar-borai-nomguyi-mavodi-doruvorii-istehsoli-vatani-ki-tahvili-furushi-onho,1,main
 2022-09-30,law,adlia-26593,qarorhoi-shuroi-vaziron/1994/207-dar-borai-tasdiqi-nizomnomai-tartibi-guzashtani-jamomadhoi-uhdadoroni-harbi,1,main
 2022-10-01,law,adlia-26483,qarorhoi-hukumat/2019/329-dar-borai-tarifhoi-nerui-barq-va-garmi qarorhoi-hukumat/2022/210-dar-borai-tarifho-baroi-istehsol-va-intiqoli-nerui-barq,2,main
 2022-10-03,start,adlia-26620,qarorhoi-majlisi-oli/2022/829-dar-khususi-tasdiqi-sozishnoma-oid-ba-mablaghguzori-barnomai-reghiland-ca-lo,1,main
@@ -19698,7 +19698,7 @@ day,kind,law,acts,files,branch
 2022-10-10,start,adlia-26605,qarorhoi-hukumat/2022/496-dar-khususi-loihai-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati,12,main
 2022-10-10,start,adlia-26606,qarorhoi-hukumat/2022/497-dar-khususi-loihai-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati,13,main
 2022-10-10,start,adlia-26607,qarorhoi-hukumat/2022/498-dar-khususi-loihai-sozishnoma-bayni-kumitai-rushdi-sayyohii-nazdi-hukumati-j,10,main
-2022-10-10,unexplained,,qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2022,25,main
+2022-10-10,unexplained,,qonunho/qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2022,25,main
 2022-10-12,start,adlia-26614,farmonhoi-prezident/2022/464-dar-khususi-loihai-sozishnoma-oid-ba-tasisi-shuroi-mashvaratii-rohbaroni-maq,6,main
 2022-10-12,start,adlia-26615,farmonhoi-prezident/2022/465-dar-khususi-loihai-sozishnoma-oid-ba-hamkorii-davlathoi-ishtirokchii-ittihod,34,main
 2022-10-19,start,adlia-26630,farmonhoi-prezident/2022/467-dar-borai-raisi-nohiyai-varzob-tain-namudani-safarzoda-sh-n,1,main
@@ -19733,7 +19733,7 @@ day,kind,law,acts,files,branch
 2022-10-25,start,adlia-26669,qarorhoi-hukumat/2022/515-dar-borai-muassisai-davlatii-mujtamai-jumhuriyavii-osorkhonahoi-baljuvon,1,main
 2022-10-25,start,,qarorhoi-hukumat/2006/608-dar-borai-kumitai-kor-bo-zanon-va-oilai-nazdi-hukumati-jumhurii-tojikiston,1,main
 2022-10-25,start,,sanadhoi-digar/2006/608-nizomnomai-kumitai-kor-bo-zanon-va-oilai-nazdi-hukumati-jumhurii-tojikiston,1,main
-2022-10-25,start,,qarori-hukumat-521-dar-borai-vorid-namudani-taghyirot-ba-qarori-hukumati-jumhurii-tojikiston-az,1,main
+2022-10-25,start,,qarorhoi-hukumat/qarori-hukumat-521-dar-borai-vorid-namudani-taghyirot-ba-qarori-hukumati-jumhurii-tojikiston-az,1,main
 2022-10-25,law,adlia-26657,qarorhoi-hukumat/1999/33-dar-borai-tasdiqi-nizomnoma-dar-borai-tartibi-davati-shahrvandon-ba-khizmati sanadhoi-digar/1999/33-nizomnoma-dar-borai-tartibi-davati-shahrvandon-ba-khizmati-harbi-az-4-fevrali,2,main
 2022-10-25,law,adlia-26666,qarorhoi-hukumat/2003/299-dar-borai-tasdiqi-nizomnomai-komissiyai-amniyati-khimiyavii-jumhurii-tojikis qarorhoi-hukumat/2003/92-dar-borai-tasisi-komissiyai-amniyati-khimiyavii-jumhurii-tojikiston sanadhoi-digar/2003/299-nizomnomai-komissiyai-amniyati-khimiyavii-jumhurii-tojikiston-az-3-iyuli-sol,3,main
 2022-10-25,law,adlia-26675,qarorhoi-hukumat/1997/551-dar-khususi-tasdiqi-nizomnoma-dar-borai-tartibi-dodani-rutbahoi-makhsus-ba-k sanadhoi-digar/1997/551-polozhenie-o-poryadke-prisvoeniya-klassnykh-chinov-sotrudnikam-nalogovykh-or,2,main
@@ -19753,7 +19753,7 @@ day,kind,law,acts,files,branch
 2022-10-31,start,adlia-26697,qarorhoi-hukumat/2022/537-dar-borai-natijai-baruykhatgirii-qitahoi-zamini-az-gardishi-kishovarzi-barom,1,main
 2022-10-31,start,adlia-26698,qarorhoi-hukumat/2022/538-dar-borai-giriftan-va-ba-jamiyati-doroi-masuliyati-mahdudi-qulla-dodani-qita,1,main
 2022-10-31,start,adlia-26699,qarorhoi-hukumat/2022/539-dar-borai-giriftan-va-ba-jamiyati-doroi-masuliyati-mahdudi-ormon-09-dodani-q,1,main
-2022-10-31,start,,qarori-hukumat-535-dar-borai-nomguyi-sohahoi-afzaliyatnoke-ki-ba-onho-imtiyozhoi-andozi-mutobiq,1,main
+2022-10-31,start,,qarorhoi-hukumat/qarori-hukumat-535-dar-borai-nomguyi-sohahoi-afzaliyatnoke-ki-ba-onho-imtiyozhoi-andozi-mutobiq,1,main
 2022-11-02,start,adlia-26703,sanadhoi-digar/2022/471-nizomnoma-dar-borai-tartibi-ba-kormandoni-maqomoti-andoz-dodani-rutbahoi-tak,1,main
 2022-11-02,start,adlia-26702,farmonhoi-prezident/2022/471-oid-ba-nizomnoma-dar-borai-tartibi-ba-kormandoni-maqomoti-andoz-dodani-rutba,1,main
 2022-11-02,start,adlia-26704,farmonhoi-prezident/2022/472-dar-khususi-loihai-sozishnomai-granti-amaliyoti-makhsus-bayni-jumhurii-tojik,1,main
@@ -19810,7 +19810,7 @@ day,kind,law,acts,files,branch
 2022-11-29,start,adlia-26814,qarorhoi-hukumat/2022/585-dar-borai-sanadi-komissiyai-davlatii-qabuli-inshooti-sokhtmonash-baitmomrasi,1,main
 2022-11-29,start,adlia-26815,qarorhoi-hukumat/2022/586-dar-borai-tasisi-muassisai-davlatii-markazi-vokunish-ba-holathoi-favquloda-d,1,main
 2022-11-29,start,adlia-26816,qarorhoi-hukumat/2022/587-dar-borai-tasis-dodani-jamiyati-doroi-masuliyati-mahdudi-parki-nassojii-shah,1,main
-2022-11-29,start,,qarori-hukumat-583-dar-borai-namudhoi-molhoi-andozbandishavanda-ki-bo-istifoda-az-nizomi-gumruk,1,main
+2022-11-29,start,,qarorhoi-hukumat/qarori-hukumat-583-dar-borai-namudhoi-molhoi-andozbandishavanda-ki-bo-istifoda-az-nizomi-gumruk,1,main
 2022-11-29,law,adlia-26778,qarorhoi-hukumat/2019/260-dar-borai-tartibi-bargardonidani-mablaghho-az-jonibi-mutakhassisoni-javone-k sanadhoi-digar/2019/260-tartibi-bargardonidani-mablaghho-az-jonibi-mutakhassisoni-javone-ki-az-hisob,2,main
 2022-11-29,law,adlia-26780,qarorhoi-hukumat/2017/94-dar-borai-standarti-davlatii-tahsiloti-olii-kasbi-dar-jumhurii-tojikiston sanadhoi-digar/2017/94-standarti-davlatii-tahsiloti-olii-kasbi-dar-jumhurii-tojikiston-az-25-fevrali,2,main
 2022-11-29,law,adlia-26784,qarorhoi-hukumat/2009/207-dar-borai-nizomnomai-komissiyai-jumhuriyavi-oid-ba-intikhob-va-tayyor-namuda sanadhoi-digar/2009/207-nizomnomai-komissiyai-jumhuriyavi-oid-ba-intikhob-va-tayyor-namudani-kadrho,2,main
@@ -19840,7 +19840,7 @@ day,kind,law,acts,files,branch
 2022-12-14,start,adlia-27627,sanadhoi-digar/2022/yoddoshti-tafohum-bayni-khadamoti-gumruki-nazdi-hukumati-jumhurii-tojikiston-va,11,main
 2022-12-16,start,adlia-26950,qarorhoi-majlisi-oli/2022/350-oid-ba-ivaz-namudani-nomi-dehai-jirgatoli-dehoti-jirgatol-ba-dehai-sariosiyo,1,main
 2022-12-16,start,adlia-26835,farmonhoi-prezident/2022/484-dar-khususi-loihai-sozishnomai-mablaghguzori-bayni-jumhurii-tojikiston-va-fo,1,main
-2022-12-16,start,,qonuni-dar-borai-vorid-namudani-taghyiru-ilovaho-ba-kodeksi-gumruki-jumhurii,3,main
+2022-12-16,start,,qonunho/qonuni-dar-borai-vorid-namudani-taghyiru-ilovaho-ba-kodeksi-gumruki-jumhurii,3,main
 2022-12-20,start,adlia-26846,qarorhoi-hukumat/2022/604-dar-khususi-loihai-sozishnoma-dar-borai-taqsimi-kharojoti-faoliyati-loihavii,16,main
 2022-12-20,start,adlia-26844,qarorhoi-hukumat/2022/605-dar-borai-dastgirii-davlatii-shirkati-sahomii-kholdingii-kushodai-barqi-toji,1,main
 2022-12-20,start,adlia-26845,qarorhoi-hukumat/2022/606-dar-borai-ba-takhir-guzoshtani-muhlati-pardokhti-qarzi-jamiyati-sahomii-kush,1,main
@@ -19857,14 +19857,14 @@ day,kind,law,acts,files,branch
 2022-12-24,start,,qonunho/2011/753-dar-borai-ruzhoi-id,9,main
 2022-12-24,start,,qonunho/2005/89-dar-borai-kafolathoi-davlatii-barobarhuquqii-mardonu-zanon-va-imkoniyathoi-ba,25,main
 2022-12-24,start,,qonunho/2013/992-dar-borai-garavkhona-lombard,23,main
-2022-12-24,start,,kodeksi-murofiavii-iqtisodii,342,main
-2022-12-24,start,,qonuni-dar-borai-televizion-va-radioshunavoni,37,main
+2022-12-24,start,,kodeksho/kodeksi-murofiavii-iqtisodii,342,main
+2022-12-24,start,,qonunho/qonuni-dar-borai-televizion-va-radioshunavoni,37,main
 2022-12-24,law,adlia-26855,qonunho/1995/61-dar-borai-jovidon-sokhtani-khotirai-shahrvandone-ki-hangomi-muhofizati-vatan,20,main
 2022-12-24,law,adlia-26867,qonunho/1999/886-dar-borai-qarzgirii-davlati-va-qarze-ki-az-jonibi-davlat-kafolat-doda-meshav,20,main
-2022-12-24,unexplained,,kodeksi-fazoi-havoii,128,main
-2022-12-24,unexplained,,qonuni-dar-borai-faoliyati-ehsonkori,23,main
-2022-12-24,unexplained,,qonuni-dar-borai-ijozatnomadihi-ba-baze-namudhoi-faoliyat,24,main
-2022-12-24,unexplained,,qonuni-dar-borai-masuliyati-padaru-modar-dar-talimu-tarbiyai-farzand,18,main
+2022-12-24,unexplained,,kodeksho/kodeksi-fazoi-havoii,128,main
+2022-12-24,unexplained,,qonunho/qonuni-dar-borai-faoliyati-ehsonkori,23,main
+2022-12-24,unexplained,,qonunho/qonuni-dar-borai-ijozatnomadihi-ba-baze-namudhoi-faoliyat,24,main
+2022-12-24,unexplained,,qonunho/qonuni-dar-borai-masuliyati-padaru-modar-dar-talimu-tarbiyai-farzand,18,main
 2022-12-25,start,adlia-26665,sanadhoi-digar/2022/512-tartibi-tahiya-va-etirofi-standarthoi-salohiyati-har-yak-kasb-az-25-oktyabri,1,main
 2022-12-29,start,,sanadhoi-digar/2007/107-nizomnomai-khadamoti-davlatii-nazorat-va-tanzim-dar-sohai-naqliyot-az-3-mart,1,main
 2022-12-29,start,,sanadhoi-digar/2014/125-nizomnomai-agentii-behdoshti-zamin-va-obyorii-nazdi-hukumati-jumhurii-tojiki,1,main
@@ -19907,7 +19907,7 @@ day,kind,law,acts,files,branch
 2022-12-29,start,adlia-26994,qarorhoi-hukumat/2022/640-dar-borai-sanadi-komissiyai-davlatii-qabul-jihati-ba-istifoda-dodani-inshoot,1,main
 2022-12-29,start,,qarorhoi-hukumat/2015/704-dar-borai-tasisi-muassisai-davlatii-markazi-yorii-huquqi,1,main
 2022-12-29,start,,qarorhoi-hukumat/1997/83-dar-borai-chorahoi-tatbiqi-farmoni-prezidenti-jumhurii-tojikiston-a3-29-dekab,1,main
-2022-12-29,start,,qarori-hukumat-611-dar-borai-tartibi-tayyor-kardan-omodasozi-va-muomiloti-tamghahoi-aksizi-va-n,1,main
+2022-12-29,start,,qarorhoi-hukumat/qarori-hukumat-611-dar-borai-tartibi-tayyor-kardan-omodasozi-va-muomiloti-tamghahoi-aksizi-va-n,1,main
 2022-12-29,law,adlia-26959,sanadhoi-digar/2003/583-poryadok-realizatsii-i-ispolzovaniya-aktsiznykh-marok-na-tabachnuyu-i-alkogo,1,main
 2022-12-29,law,adlia-26968,qarorhoi-hukumat/1998/203-dar-borai-tartibi-tahiya-va-peshnihodi-tavozuni-pardokhti-jumhurii-tojikisto,1,main
 2022-12-29,law,adlia-26978,qarorhoi-hukumat/2001/553-dar-borai-arzishi-koghazi-doroi-nishoni-darajai-hifzash-muqarrarshuda-baroi,1,main
@@ -19918,7 +19918,7 @@ day,kind,law,acts,files,branch
 2023-01-01,start,adlia-25186,sanadhoi-digar/2021/417-qoidahoi-mablaghguzorii-loihahoi-farmoishii-ilmivu-tahqiqoti-dar-jumhurii-to,1,main
 2023-01-01,start,adlia-26659,qarorhoi-hukumat/2022/506-dar-borai-tartibi-bahisobgirii-huquqvayronkunihoi-ba-korrupsiya-aloqamand,1,main
 2023-01-01,start,adlia-26660,sanadhoi-digar/2022/506-tartibi-bahisobgirii-huquqvayronkunihoi-ba-korrupsiya-aloqamand-az-25-oktyab,1,main
-2023-01-01,start,,qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2023,28,main
+2023-01-01,start,,qonunho/qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2023,28,main
 2023-01-01,law,adlia-26659,qarorhoi-hukumat/2006/414-dar-borai-tasdiqi-dasturamali-bahisobgirii-omorii-jinoyathoi-khususiyati-kor sanadhoi-digar/2006/414-dasturamali-bahisobgirii-omorii-jinoyathoi-khususiyati-korrupsionidoshta-va,2,main
 2023-01-01,unexplained,,qarorhoi-hukumat/2006/525-dar-borai-tasdiqi-qoidahoi-tashakkul-ekspertiza-tasdiq-mablaghguzori-va-ijro,1,main
 2023-01-01,unexplained,,sanadhoi-digar/2006/525-qoidahoi-tashakkul-ekspertiza-tasdiq-mablaghguzori-va-ijroi-barnomavu-lolhah,1,main
@@ -20002,7 +20002,7 @@ day,kind,law,acts,files,branch
 2023-02-13,start,adlia-27105,qarorhoi-hukumat/2023/34-dar-borai-rektori-muassisai-davlatii-talimii-donishgohi-baynalmilalii-zabonho,1,main
 2023-02-13,start,adlia-26960,sanadhoi-digar/2022/611-tartibi-tayyor-namudan-omodasozi-va-muomiloti-tamghahoi-aksizi-az-29-dekabri,1,main
 2023-02-13,law,adlia-26959,qarorhoi-hukumat/1997/253-dar-borai-jori-namudani-tamghahoi-aktsiz-baroi-mahsuloti-tamoku-va-mashrubot qarorhoi-hukumat/2003/583-dar-borai-tamghahoi-aksizi-baroi-mahsuloti-tamoku-va-mashrubot qarorhoi-hukumat/2012/774-dar-borai-nomgui-molhoi-zeraksizii-dar-jumhurii-tojikiston-istehsolshavanda,3,main
-2023-02-13,unexplained,,qarori-hukumat-611-dar-borai-tartibi-tayyor-kardan-omodasozi-va-muomiloti-tamghahoi-aksizi-va-n,1,main
+2023-02-13,unexplained,,qarorhoi-hukumat/qarori-hukumat-611-dar-borai-tartibi-tayyor-kardan-omodasozi-va-muomiloti-tamghahoi-aksizi-va-n,1,main
 2023-02-17,start,adlia-27114,farmonhoi-prezident/2023/529-dar-borai-dodani-rutbai-navbatii-harbii-polkovniki-gvardiya-ba-afsaroni-gvar,1,main
 2023-02-17,start,adlia-27115,farmonhoi-prezident/2023/530-dar-khususi-loihai-sozishnomai-mustaqim-bayni-jumhurii-tojikiston-va-bonki-a,1,main
 2023-02-20,start,adlia-27121,farmonhoi-prezident/2023/534-dar-borai-ba-polkovnik-murodzoda-s-dodani-rutbai-olii-harbii-general-mayor,1,main
@@ -20082,9 +20082,9 @@ day,kind,law,acts,files,branch
 2023-03-02,start,adlia-27202,qarorhoi-hukumat/2023/95-dar-khususi-loihai-sozishnoma-bayni-hukumati-jumhurii-tojikiston-va-hukumati,8,main
 2023-03-02,start,adlia-27203,qarorhoi-hukumat/2023/96-dar-khususi-sozishnoma-bayni-vazorati-moliyai-jumhurii-tojikiston-va-vazorati,7,main
 2023-03-02,start,adlia-27204,qarorhoi-hukumat/2023/97-dar-khususi-sozishnomai-mamuri-bayni-agentii-sughurtai-ijtimoi-va-nafaqai-naz,12,main
-2023-03-02,start,,qarori-hukumat-74-dar-borai-tartibi-bargardonidani-mablaghi-andoz-az-arzishi-ilovashuda-ba-namo,1,main
-2023-03-02,start,,qarori-hukumat-75-dar-borai-tartibi-beetimod-etirof-kardani-qarzi-andozi-va-az-hisob-barovardan,1,main
-2023-03-02,start,,qarori-hukumat-77-dar-borai-namuna-va-meyorhoi-dodani-libosi-makhsusi-rasmii-kormandoni-maqomot,1,main
+2023-03-02,start,,qarorhoi-hukumat/qarori-hukumat-74-dar-borai-tartibi-bargardonidani-mablaghi-andoz-az-arzishi-ilovashuda-ba-namo,1,main
+2023-03-02,start,,qarorhoi-hukumat/qarori-hukumat-75-dar-borai-tartibi-beetimod-etirof-kardani-qarzi-andozi-va-az-hisob-barovardan,1,main
+2023-03-02,start,,qarorhoi-hukumat/qarori-hukumat-77-dar-borai-namuna-va-meyorhoi-dodani-libosi-makhsusi-rasmii-kormandoni-maqomot,1,main
 2023-03-02,law,adlia-27175,qarorhoi-hukumat/2005/205-dar-borai-tasdiqi-tartibi-ozod-namudan-az-andozho-va-dodani-digar-imtiyozot sanadhoi-digar/2005/205-tartibi-ozod-namudan-az-andozho-va-dodani-digar-imtiyozot-bargardonidani-and,2,main
 2023-03-02,law,adlia-27177,qarorhoi-hukumat/2014/155-dar-borai-tartibi-az-hisob-barovardann-qarzhoi-beetimod-az-rui-andozho-jarim sanadhoi-digar/2014/155-tartibi-az-hisob-barovardani-qarzhoi-beetimod-az-rui-andozho-jarimaho-va-foi,2,main
 2023-03-02,law,adlia-27179,qarorhoi-hukumat/1996/334-dar-borai-barorishi-vombarghoi-davlatii-nomii-qutohmuddat qarorhoi-hukumat/2009/627-dar-borai-ba-muomilot-barovardani-vekselhoi-davlatii-khazinadorii-jumhurii-t sanadhoi-digar/2009/627-nizomnoma-dar-borai-sharthoi-asosii-barorish-va-gardishi-vekselhoi-davlatii,3,main
@@ -20100,14 +20100,14 @@ day,kind,law,acts,files,branch
 2023-03-15,start,,qonunho/2008/408-dar-borai-sughurtai-tibbi-dar-jumhurii-tojikiston,23,main
 2023-03-15,start,,qonunho/2011/719-dar-borai-barhamdihii-tashkilothoi-qarzi,67,main
 2023-03-15,start,adlia-27313,qarorhoi-majlisi-oli/2023/981-dar-khususi-tasdiqi-sozishnomai-mablaghguzori-bayni-jumhurii-tojikiston-va-f,1,main
-2023-03-15,start,,qonuni-dar-borai-hujjati-elektroni-va-imzoi-elektroni,39,main
+2023-03-15,start,,qonunho/qonuni-dar-borai-hujjati-elektroni-va-imzoi-elektroni,39,main
 2023-03-15,law,adlia-27228,qonunho/2011/684-dar-borai-muqovimat-ba-qonunigardonii-rasmikunonii-daromadhoi-bo-rohi-jinoya,21,main
 2023-03-15,law,adlia-27270,qonunho/2002/51-dar-borai-hujjati-elektroni qonunho/2007/320-dar-borai-imzoi-elektronii-raqami,55,main
-2023-03-15,law,qonun-2023-03-15-1956,kodeksi-andoz,400,main
-2023-03-15,unexplained,,qonuni-dar-borai-baqaydgirii-davlatii-shakhsoni-huquqi-va-sohibkoroni-infirod,41,main
-2023-03-15,unexplained,,qonuni-dar-borai-himoyai-raqobat,27,main
-2023-03-15,unexplained,,qonuni-dar-borai-sanjishi-faoliyati-subekthoi-khojagidor,42,main
-2023-03-15,unexplained,,qonuni-dar-borai-savdo-va-khizmatrasonii-maishi,17,main
+2023-03-15,law,qonun-2023-03-15-1956,kodeksho/kodeksi-andoz,400,main
+2023-03-15,unexplained,,qonunho/qonuni-dar-borai-baqaydgirii-davlatii-shakhsoni-huquqi-va-sohibkoroni-infirod,41,main
+2023-03-15,unexplained,,qonunho/qonuni-dar-borai-himoyai-raqobat,27,main
+2023-03-15,unexplained,,qonunho/qonuni-dar-borai-sanjishi-faoliyati-subekthoi-khojagidor,42,main
+2023-03-15,unexplained,,qonunho/qonuni-dar-borai-savdo-va-khizmatrasonii-maishi,17,main
 2023-03-16,start,adlia-27212,qarorhoi-hukumat/2023/100-dar-borai-az-vazifai-muovini-direktori-agentii-standartizatsiya-metrologiya,1,main
 2023-03-16,start,adlia-27213,qarorhoi-hukumat/2023/101-dar-borai-az-vazifai-muovini-yakumi-sardori-khadamoti-nazorati-davlatii-bekh,1,main
 2023-03-16,start,adlia-27214,qarorhoi-hukumat/2023/102-dar-borai-az-vazifai-muovini-sardori-khadamoti-nazorati-davlatii-bekhatarii,1,main
@@ -20137,9 +20137,9 @@ day,kind,law,acts,files,branch
 2023-03-27,start,,sanadhoi-digar/2016/418-standarti-davlatii-tahsiloti-miyonai-kasbi-az-1-oktyabri-soli-2016-418,1,main
 2023-03-27,start,,sanadhoi-digar/2017/442-nizomnomai-maqomoti-mahallii-memori-va-shahrsozi-az-29-sentyabri-soli-2017-4,1,main
 2023-03-27,start,,qarorhoi-hukumat/2010/77-dar-borai-tasdiq-namudani-shakli-blankhoi-sabti-asnodi-holati-shahrvandi-va-b,1,main
-2023-03-27,start,,qarori-hukumat-117-tartibi-amali-namudani-tarhkunii-shakhsii-shakhsoni-voqei-hangomi-hisobbarob,1,main
-2023-03-27,start,,qarori-hukumat-18-dar-borai-meyori-pardokht-az-foidai-sofi-korkhonahoi-davlati-va-jamiyathoi-kh,1,main
-2023-03-27,start,,qarori-hukumat-390-tartibi-istifodai-usulhoi-alternativii-andozbandi-bo-maqsadi-tatbiqi-choraho,1,main
+2023-03-27,start,,qarorhoi-hukumat/qarori-hukumat-117-tartibi-amali-namudani-tarhkunii-shakhsii-shakhsoni-voqei-hangomi-hisobbarob,1,main
+2023-03-27,start,,qarorhoi-hukumat/qarori-hukumat-18-dar-borai-meyori-pardokht-az-foidai-sofi-korkhonahoi-davlati-va-jamiyathoi-kh,1,main
+2023-03-27,start,,qarorhoi-hukumat/qarori-hukumat-390-tartibi-istifodai-usulhoi-alternativii-andozbandi-bo-maqsadi-tatbiqi-choraho,1,main
 2023-03-27,law,adlia-27277,qarorhoi-hukumat/2012/695-dar-borai-nizomnomai-tashkhisi-tibbii-harbi sanadhoi-digar/2012/695-nizomnomai-tashkhisi-tibbii-harbi-az-3-dekabri-soli-2012-695,3,main
 2023-03-27,law,adlia-27280,qarorhoi-hukumat/2013/499-dar-borai-pardokhthoi-ghayriandozi-ba-daromadi-bujeti-davlati-az-hisobi-foid,1,main
 2023-03-28,start,adlia-27287,qarorhoi-hukumat/2023/125-dar-borai-sari-vaqt-omoda-namudani-sohahoi-iqtisodiyot-va-ijtimoiyoti-jumhur,1,main
@@ -20328,7 +20328,7 @@ day,kind,law,acts,files,branch
 2023-06-12,start,adlia-27536,sanadhoi-digar/2023/263-tartibi-ramzguzorii-elektroni-faoliyati-operatoroni-paygirkunandai-gardishi,1,main
 2023-06-12,start,adlia-27537,qarorhoi-hukumat/2023/264-dar-borai-tartibi-tashkil-namudani-didbongohhoi-andozi-va-nazorati-andozi-ha,1,main
 2023-06-12,start,adlia-27538,sanadhoi-digar/2023/264-tartibi-tashkil-namudani-didbongohhoi-andozi-va-nazorati-andozi-hajmi-istehs,1,main
-2023-06-12,start,,qarori-hukumat-263-dar-borai-ramzguzorii-elektroni-faoliyati-operatoroni-paygirikunandai-gardis,1,main
+2023-06-12,start,,qarorhoi-hukumat/qarori-hukumat-263-dar-borai-ramzguzorii-elektroni-faoliyati-operatoroni-paygirikunandai-gardis,1,main
 2023-06-12,law,adlia-27537,qarorhoi-hukumat/2004/497-oid-ba-nazorati-istehsol-va-muomiloti-mahsulothoi-zeraksizi sanadhoi-digar/2004/497-tartibi-faoliyati-didbongohhoi-nazoratii-andoz-dar-korkhonahoi-ba-istehsol-v,2,main
 2023-06-15,start,,qonunho/2011/758-dar-borai-sughurtai-amonatu-pasandozho,54,main
 2023-06-16,start,adlia-27551,qarorhoi-majlisi-oli/2023/399-oid-ba-ivaz-namudani-nomi-baze-mahalhoi-aholinishini-nohiyai-tojikobod,1,main
@@ -20352,9 +20352,9 @@ day,kind,law,acts,files,branch
 2023-06-22,law,adlia-27584,qonunho/2011/749-dar-borai-palatai-hisobi-jumhurii-tojikiston,39,main
 2023-06-22,law,adlia-27587,qonunho/2002/56-dar-borai-aloqai-barqi,48,main
 2023-06-22,law,adlia-27590,qonunho/1997/435-dar-borai-tamini-chenaki-yagona,25,main
-2023-06-22,unexplained,,kodeksi-murofiai-huquqvayronkunii-mamurii,167,main
-2023-06-22,unexplained,,kodeksi-zamini,149,main
-2023-06-22,unexplained,,qonuni-dar-borai-himoyai-huquqi-istemolkunandagon,37,main
+2023-06-22,unexplained,,kodeksho/kodeksi-murofiai-huquqvayronkunii-mamurii,167,main
+2023-06-22,unexplained,,kodeksho/kodeksi-zamini,149,main
+2023-06-22,unexplained,,qonunho/qonuni-dar-borai-himoyai-huquqi-istemolkunandagon,37,main
 2023-06-23,start,adlia-27548,qarorhoi-hukumat/2023/265-dar-borai-az-vazifai-muovini-vaziri-korhoi-dokhilii-jumhurii-tojikiston-ozod,1,main
 2023-06-23,start,adlia-27549,qarorhoi-hukumat/2023/266-dar-borai-az-vazifai-direktori-idorakunandai-korkhonai-vohidi-davlatii-shirk,1,main
 2023-06-23,start,adlia-27550,qarorhoi-hukumat/2023/267-dar-borai-direktori-idorakunandai-korkhonai-vohidi-davlatii-shirkati-alyumin,1,main
@@ -20415,8 +20415,8 @@ day,kind,law,acts,files,branch
 2023-06-30,start,adlia-27663,qarorhoi-hukumat/2023/316-dar-borai-giriftan-va-ba-jamiyati-doroi-masuliyati-mahdudi-ghayur-guruh-doda,1,main
 2023-06-30,start,adlia-27664,qarorhoi-hukumat/2023/317-dar-borai-giriftan-va-ba-jamiyati-doroi-masuliyati-mahdudi-elit-stroy-servis,1,main
 2023-06-30,start,adlia-27603,farmonhoi-prezident/2023/597-dar-borai-ozod-namudani-sudyaho,1,main
-2023-06-30,unexplained,,qarori-hukumat-302-dar-borai-meyorhoi-andozi-aksiz-baroi-baze-molhoi-dar-jumhurii-tojikiston-is,1,main
-2023-07-01,start,,kodeksi-madanii,1351,main
+2023-06-30,unexplained,,qarorhoi-hukumat/qarori-hukumat-302-dar-borai-meyorhoi-andozi-aksiz-baroi-baze-molhoi-dar-jumhurii-tojikiston-is,1,main
+2023-07-01,start,,kodeksho/kodeksi-madanii,1351,main
 2023-07-03,start,adlia-27604,farmonhoi-prezident/2023/598-dar-borai-az-vazifai-safiri-favqulodda-va-mukhtori-jumhurii-tojikiston-dar-j,1,main
 2023-07-03,start,adlia-27605,farmonhoi-prezident/2023/599-dar-borai-safiri-favqulodda-va-mukhtori-jumhurii-tojikiston-dar-jumhurii-oza,1,main
 2023-07-03,start,adlia-27606,farmonhoi-prezident/2023/600-dar-borai-namoyandai-doimii-jumhurii-tojikiston-dar-nazdi-ittihodi-avrupo-ta,1,main
@@ -20527,7 +20527,7 @@ day,kind,law,acts,files,branch
 2023-08-31,law,adlia-27831,qarorhoi-hukumat/2003/261-dar-khususi-tasdiqi-tavsifi-parcham-nishoni-sarisinagi-ramz-emblema-namunaho,1,main
 2023-09-01,start,,qarorhoi-hukumat/2021/299-dar-borai-tartibi-adoi-khizmati-harbi-dar-hayati-zakhirahoi-davati-safarbari,1,main
 2023-09-01,start,,qarorhoi-hukumat/2022/449-dar-borai-tarifhoi-nerui-barq-va-garmi,1,main
-2023-09-01,law,adlia-27557,qonuni-dar-borai-ijozatnomadihi-ba-baze-namudhoi-faoliyat qonuni-dar-borai-nizomi-ijozatdihi,62,main
+2023-09-01,law,adlia-27557,qonunho/qonuni-dar-borai-ijozatnomadihi-ba-baze-namudhoi-faoliyat qonunho/qonuni-dar-borai-nizomi-ijozatdihi,62,main
 2023-09-04,start,adlia-27856,qarorhoi-hukumat/2023/427-dar-borai-uzvi-hayati-mushovarai-vazorati-adliyai-jumhurii-tojikiston,1,main
 2023-09-04,start,adlia-27857,qarorhoi-hukumat/2023/428-dar-borai-uzvi-hayati-mushovarai-vazorati-korhoi-dokhilii-jumhurii-tojikisto,1,main
 2023-09-04,start,adlia-27859,farmonhoi-prezident/2023/623-dar-khususi-loihai-sozishnoma-dar-borai-tasisi-markazi-baynalmilalii-bahodih,18,main
@@ -20637,7 +20637,7 @@ day,kind,law,acts,files,branch
 2023-10-28,start,adlia-28101,qarorhoi-hukumat/2023/508-dar-borai-giriftan-va-ba-shubai-maorifi-maqomoti-ijroiyai-hokimiyati-davlati,1,main
 2023-10-28,start,adlia-28102,qarorhoi-hukumat/2023/509-dar-borai-giriftan-va-ba-shahrvand-nabizoda-shodmon-sayvali-dodani-qitai-zam,1,main
 2023-10-28,start,adlia-28104,qarorhoi-hukumat/2023/511-dar-borai-giriftan-va-ba-jamiyati-doroi-masuliyati-mahdudi-erajiyon-dodani-q,1,main
-2023-10-28,start,,qarori-hukumat-505-dar-borai-qoidahoi-namunavii-hisobkunii-arzishi-aslii-mol-kor-khizmatrasoni,1,main
+2023-10-28,start,,qarorhoi-hukumat/qarori-hukumat-505-dar-borai-qoidahoi-namunavii-hisobkunii-arzishi-aslii-mol-kor-khizmatrasoni,1,main
 2023-10-28,law,adlia-28097,qarorhoi-hukumat/1999/210-dar-borai-tasdiqi-nizomnomai-kalkulyatsiyai-arzishi-aslii-mahsulot-koru-khiz sanadhoi-digar/1999/210-nizomnomai-kalkulyatsiyai-arzishi-aslii-mahsulot-koru-khizmatrasoni-dar-korh,2,main
 2023-10-31,start,,farmonhoi-prezident/2016/737-dar-borai-fehristi-mansabhoi-davlatii-jumhurii-tojikiston,1,main
 2023-10-31,start,,sanadhoi-digar/2010/968-nizomnomai-shuroi-millii-muqovimat-ba-korrupsiyai-jumhurii-tojikiston-az-14,1,main
@@ -20661,55 +20661,55 @@ day,kind,law,acts,files,branch
 2023-11-13,start,,qonunho/2010/629-dar-borai-parki-tekhnologi,15,main
 2023-11-13,start,,qonunho/2011/722-dar-borai-bonki-millii-tojikiston,102,main
 2023-11-13,start,,qonunho/2005/90-dar-borai-vazi-huquqii-khizmatchiyoni-harbi,29,main
-2023-11-13,start,,kodeksi-murofiavii-grazhdanii,435,main
-2023-11-13,start,,kodeksi-naqliyoti-avtomobilii,139,main
+2023-11-13,start,,kodeksho/kodeksi-murofiavii-grazhdanii,435,main
+2023-11-13,start,,kodeksho/kodeksi-naqliyoti-avtomobilii,139,main
 2023-11-13,law,adlia-28163,qonunho/2012/820-dar-borai-zanburiasalparvari,32,main
-2023-11-13,law,qonun-2023-11-13-2000,kodeksi-andoz,5,main
-2023-11-13,unexplained,,kodeksi-fazoi-havoii,132,main
-2023-11-13,unexplained,,qonuni-dar-borai-faoliyati-bonki,56,main
-2023-11-13,unexplained,,qonuni-dar-borai-ikhtiro,34,main
-2023-11-13,unexplained,,qonuni-dar-borai-khizmati-davlati,39,main
-2023-11-13,unexplained,,qonuni-dar-borai-moliyai-davlatii-jumhurii-tojikiston,46,main
-2023-11-13,unexplained,,qonuni-konstitutsionii-dar-borai-maqomoti-prokuraturai-jumhurii-tojikiston,64,main
+2023-11-13,law,qonun-2023-11-13-2000,kodeksho/kodeksi-andoz,5,main
+2023-11-13,unexplained,,kodeksho/kodeksi-fazoi-havoii,132,main
+2023-11-13,unexplained,,qonunho/qonuni-dar-borai-faoliyati-bonki,56,main
+2023-11-13,unexplained,,qonunho/qonuni-dar-borai-ikhtiro,34,main
+2023-11-13,unexplained,,qonunho/qonuni-dar-borai-khizmati-davlati,39,main
+2023-11-13,unexplained,,qonunho/qonuni-dar-borai-moliyai-davlatii-jumhurii-tojikiston,46,main
+2023-11-13,unexplained,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-maqomoti-prokuraturai-jumhurii-tojikiston,64,main
 2023-11-18,start,adlia-28225,qarorhoi-hukumat/2023/517-dar-khususi-tasdiqi-sozishnoma-bayni-agentii-nazorati-mavodi-nashaovari-nazd,1,main
 2023-11-18,start,adlia-28226,qarorhoi-hukumat/2023/518-dar-khususi-loihai-sozishnoma-bayni-khadamoti-gumruki-nazdi-hukumati-jumhuri,13,main
 2023-11-28,start,adlia-28228,farmonhoi-prezident/2023/652-dar-khususi-loihai-sozishnoma-dar-borai-hamkori-dar-samti-mubodilai-malumot,26,main
-2023-12-16,unexplained,,qonuni-dar-borai-notariati-davlati,71,main
+2023-12-16,unexplained,,qonunho/qonuni-dar-borai-notariati-davlati,71,main
 2023-12-17,start,,qonunho/2020/1690-dar-borai-khizmatrasonihoi-davlati,25,main
-2023-12-17,unexplained,,qonuni-dar-borai-baqaydgirii-davlatii-molu-mulki-ghayrimanqul-va-huquqho-ba-o,43,main
-2023-12-17,unexplained,,qonuni-dar-borai-boji-davlati,10,main
-2023-12-17,unexplained,,qonuni-dar-borai-digar-pardokhthoi-hatmi-ba-bujet,82,main
+2023-12-17,unexplained,,qonunho/qonuni-dar-borai-baqaydgirii-davlatii-molu-mulki-ghayrimanqul-va-huquqho-ba-o,43,main
+2023-12-17,unexplained,,qonunho/qonuni-dar-borai-boji-davlati,10,main
+2023-12-17,unexplained,,qonunho/qonuni-dar-borai-digar-pardokhthoi-hatmi-ba-bujet,82,main
 2024-01-01,start,adlia-27411,qarorhoi-hukumat/2023/189-dar-borai-tartibi-pardokhti-moddii-mohonai-yakumra-ba-gholibon-va-joizadoron,1,main
 2024-01-01,start,adlia-27412,sanadhoi-digar/2023/189-tartibi-pardokhti-moddii-mohonai-yakumra-ba-gholibon-va-joizadoroni-bozihoi,1,main
 2024-01-01,start,adlia-28181,qonunho/2023/2012-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2024-va-durnamoi-n,28,main
-2024-01-01,start,,qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2024,28,main
-2024-01-03,unexplained,,kodeksi-murofiavii-jinoyatii,234,main
-2024-01-03,unexplained,,kodeksi-murofiyavii-grazhdanii,324,main
+2024-01-01,start,,qonunho/qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2024,28,main
+2024-01-03,unexplained,,kodeksho/kodeksi-murofiavii-jinoyatii,234,main
+2024-01-03,unexplained,,kodeksho/kodeksi-murofiyavii-grazhdanii,324,main
 2024-04-26,start,adlia-28072,qarorhoi-hukumat/2023/486-dar-borai-qoidahoi-intikhobi-maydoni-joygirkunii-dastgohi-yadroi-va-nuqtai-g,1,main
 2024-04-26,start,adlia-28073,sanadhoi-digar/2023/486-qoidahoi-intikhobi-maydoni-joygirkunii-dastgohi-yadroi-va-nuqtai-guronidan-a,1,main
-2024-06-19,start,,qonuni-dar-borai-tanzimi-anana-va-jashnu-marosim-dar-jumhurii-tojikiston,23,main
-2024-06-20,start,,qonuni-dar-borai-nishondihanda-baroi-hisobho,4,main
-2024-06-20,law,qonun-2024-06-20-2066,kodeksi-andoz,245,main
-2024-11-13,start,,qonuni-konstitutsionii-dar-borai-sudhoi-jumhurii-tojikiston,140,main
-2024-11-13,unexplained,,kodeksi-murofiyavii-grazhdanii,116,main
-2024-11-13,unexplained,,kodeksi-murofiyavii-iqtisodii,329,main
-2025-01-02,start,,qonuni-dar-borai-faoliyati-bahodihi,31,main
-2025-01-02,start,,qonuni-dar-borai-faoliyati-noshiri-va-poligrafi,25,main
-2025-01-02,start,,qonuni-dar-borai-farhang,71,main
-2025-01-02,start,,qonuni-dar-borai-reklama,36,main
-2025-01-02,unexplained,,qonuni-dar-borai-tukhmiparvari,41,main
-2025-02-11,unexplained,,qonuni-dar-borai-sirri-tijorati,16,main
-2025-02-27,start,,qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2025,28,main
-2025-02-28,start,,qarori-hukumat-115-dar-borai-tanzimi-foidai-sofi-korkhonahoi-davlati-va-jamiyathoi-khojagidorie,1,main
-2025-02-28,start,,qarori-hukumat-120-dar-borai-qoidahoi-muqarrar-namudani-andozai-bonusi-obunavi-va-bonusi-kashfi,1,main
-2025-04-15,law,qonun-2025-04-15-2158-2161,kodeksi-andoz,257,main
-2025-05-14,start,,qonuni-dar-borai-doru-molhoi-tibbi-va-faoliyati-farmatsevti,51,main
-2025-05-14,start,,qonuni-dar-borai-sarmoya-va-havasmandgardonii-faoliyati-sarmoyaguzori,38,main
-2025-05-14,law,qonun-2025-05-14-2168,kodeksi-andoz,5,main
-2025-05-14,unexplained,,kodeksi-madanii,270,main
-2025-10-01,unexplained,,kodeksi-gumruki,418,main
-2025-12-17,start,,kodeksi-huquqvayronkunii-mamuri,738,main
-2025-12-17,unexplained,,kodeksi-jinoyati,130,main
-2025-12-17,unexplained,,qonuni-konstitutsionii-dar-borai-sudhoi-jumhurii-tojikiston,85,main
-2025-12-25,start,,tartib-va-sharthoi-vorid-namudani-nomi-rasmi-parcham-nishoni-davlatii-jumhurii-t,1,main
-2026-02-16,unexplained,,kodeksi-huquqvayronkunii-mamuri,686,main
+2024-06-19,start,,qonunho/qonuni-dar-borai-tanzimi-anana-va-jashnu-marosim-dar-jumhurii-tojikiston,23,main
+2024-06-20,start,,qonunho/qonuni-dar-borai-nishondihanda-baroi-hisobho,4,main
+2024-06-20,law,qonun-2024-06-20-2066,kodeksho/kodeksi-andoz,245,main
+2024-11-13,start,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-sudhoi-jumhurii-tojikiston,140,main
+2024-11-13,unexplained,,kodeksho/kodeksi-murofiyavii-grazhdanii,116,main
+2024-11-13,unexplained,,kodeksho/kodeksi-murofiyavii-iqtisodii,329,main
+2025-01-02,start,,qonunho/qonuni-dar-borai-faoliyati-bahodihi,31,main
+2025-01-02,start,,qonunho/qonuni-dar-borai-faoliyati-noshiri-va-poligrafi,25,main
+2025-01-02,start,,qonunho/qonuni-dar-borai-farhang,71,main
+2025-01-02,start,,qonunho/qonuni-dar-borai-reklama,36,main
+2025-01-02,unexplained,,qonunho/qonuni-dar-borai-tukhmiparvari,41,main
+2025-02-11,unexplained,,qonunho/qonuni-dar-borai-sirri-tijorati,16,main
+2025-02-27,start,,qonunho/qonuni-dar-borai-bujeti-davlatii-jumhurii-tojikiston-baroi-soli-2025,28,main
+2025-02-28,start,,qarorhoi-hukumat/qarori-hukumat-115-dar-borai-tanzimi-foidai-sofi-korkhonahoi-davlati-va-jamiyathoi-khojagidorie,1,main
+2025-02-28,start,,qarorhoi-hukumat/qarori-hukumat-120-dar-borai-qoidahoi-muqarrar-namudani-andozai-bonusi-obunavi-va-bonusi-kashfi,1,main
+2025-04-15,law,qonun-2025-04-15-2158-2161,kodeksho/kodeksi-andoz,257,main
+2025-05-14,start,,qonunho/qonuni-dar-borai-doru-molhoi-tibbi-va-faoliyati-farmatsevti,51,main
+2025-05-14,start,,qonunho/qonuni-dar-borai-sarmoya-va-havasmandgardonii-faoliyati-sarmoyaguzori,38,main
+2025-05-14,law,qonun-2025-05-14-2168,kodeksho/kodeksi-andoz,5,main
+2025-05-14,unexplained,,kodeksho/kodeksi-madanii,270,main
+2025-10-01,unexplained,,kodeksho/kodeksi-gumruki,418,main
+2025-12-17,start,,kodeksho/kodeksi-huquqvayronkunii-mamuri,738,main
+2025-12-17,unexplained,,kodeksho/kodeksi-jinoyati,130,main
+2025-12-17,unexplained,,qonunhoi-konstitutsioni/qonuni-konstitutsionii-dar-borai-sudhoi-jumhurii-tojikiston,85,main
+2025-12-25,start,,sanadhoi-digar/tartib-va-sharthoi-vorid-namudani-nomi-rasmi-parcham-nishoni-davlatii-jumhurii-t,1,main
+2026-02-16,unexplained,,kodeksho/kodeksi-huquqvayronkunii-mamuri,686,main

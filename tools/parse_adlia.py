@@ -393,8 +393,8 @@ def main():
             'presidential orders in farmoishhoi-prezident/<year>/, Majlisi Oli resolutions in qarorhoi-majlisi-oli/<year>/, '
             'Supreme Court and Supreme Economic Court plenum resolutions in qarorhoi-plenumi-sudi-oli(-iqtisodi)/<year>/, '
             'Prosecutor General orders in farmoishhoi-prokurori-generali/<year>/, Council/Cabinet of Ministers resolutions in qarorhoi-shuroi-vaziron/<year>/, '
-            'other acts in sanadhoi-digar/<year>/; new codes and constitutional laws at the root beside the codes '
-            'already held. Where the register holds no Tajik text the Russian text is used (marked in the version note).']
+            'other acts in sanadhoi-digar/<year>/; new codes in kodeksho/ and constitutional laws in '
+            'qonunhoi-konstitutsioni/, beside the codes and constitutional laws already held. Where the register holds no Tajik text the Russian text is used (marked in the version note).']
     c['decisions'] = dec
     (D / 'parsed.json').write_text(json.dumps(status, ensure_ascii=False, indent=1), encoding='utf-8')
     (D / 'need_ru.txt').write_text('\n'.join(map(str, need_ru)) + '\n', encoding='utf-8')

@@ -47,8 +47,12 @@ class Cat:
         self.p.wait()
 
 
+OLD: dict[str, str] = {}  # an act's folder -> its top-level folder before 2026-12-17 (data/folders.json)
+
+
 def commits_by_act(repo: Path, branch: str, act: str) -> list[tuple[str, str]]:
-    out = git(repo, 'log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', branch, '--', act)
+    old = [OLD[act]] if act in OLD else []  # commits before the layout move hold the act at its old folder
+    out = git(repo, 'log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', branch, '--', act, *old)
     return [(h, d.strip()) for h, d in (l.split('\t', 1) for l in out.splitlines()) if d.strip()]
 
 
@@ -94,21 +98,28 @@ def tree_oids(cat: 'Cat', commit: str, act: str, cache: dict) -> dict[str, str]:
                 elif mode != b'160000':
                     out[path] = oid
         walk(f'{commit}:{act}', act)
+        if not out and act in OLD:  # a commit before the layout move: read the old folder, named as the act's folder now
+            walk(f'{commit}:{OLD[act]}', act)
         cache[key] = {f: o for f, o in out.items() if f.endswith('.md') and f != f'{act}/README.md'}
     return cache[key]
 
 
 def check(repo: Path, corpus: Path) -> dict:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
-    from build import load  # the same corpus.json + corpus.d/ merge the build used
+    from build import load, act_dir  # the same corpus.json + corpus.d/ merge the build used, and the same folders
     c, raw = load(corpus.parent)
+    try:
+        moved = json.loads(git(repo, 'show', 'HEAD:data/folders.json')).get('folders') or {}
+    except (subprocess.CalledProcessError, ValueError):
+        moved = {}
+    OLD.update({v: k for k, v in moved.items()})
     future = c['country'].get('future_branch', 'futuro')
     has_future = bool(git(repo, 'branch', '--list', future).strip())
     cat = Cat(repo)
     trees: dict = {}
     mismatches, versions, details = 0, 0, []
     for act in c['acts']:
-        slug = f"{act['dir']}/{act['slug']}" if act.get('dir') else act['slug']
+        slug = act_dir(act)
         rows = commits_by_act(repo, future if has_future else 'main', slug)
         prev = None
         vs = act['versions']
