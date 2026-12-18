@@ -24,7 +24,8 @@ Tajik as the Ministry of Justice register ("Адлия") groups them, and a few 
 - `sanadhoi-digar/`: other acts (ministry and agency rules, regulations and instructions), by year (3,487), and
   `sanadhoi-digar/<name>/` for the 12 rules from WIPO Lex.
 - `data/`: tables (`laws.csv`, `versions.json`, `commits.csv`, `repo.json`) and `folders.json`, which gives each act
-  moved on 2026-12-17 its folder.
+  moved on 2026-12-17 its folder; `paths.json` holds the same map, with the rules for a new act's folder, in the form
+  the shared publisher reads.
 - `tools/`: the fetch, parse, build and check scripts; `on.py` reads a law on a given day.
 - `vulnerabilities/` and `visualisations/`: placeholders, each with a `README.md`.
 
