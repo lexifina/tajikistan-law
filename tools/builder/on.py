@@ -9,8 +9,9 @@
 Each commit carries the day its change took effect in an `In-force:` trailer. That trailer, not the commit date, is
 the source of truth: git cannot store dates before 1970, and reading the trailer avoids time-zone edge cases. The text
 in force on a day is the last commit on or before it that touches the act. Laws published but not yet in force live on
-the future branch, which is read for days after the newest commit on main. Merge commits are ignored. Standard library
-only.
+the future branch, which is read for days after the newest commit on main. Merge commits are ignored. A commit whose
+In-force a later correction commit fixes (Kind: correction, Supersedes: <that commit>) is read on the correction's
+In-force day. Standard library only.
 
 Until 2026-12-17 the codes, constitutional laws and the acts from andoz.tj and WIPO Lex were folders at the top
 level; data/folders.json gives each one's folder since (kodeksho/kodeksi-andoz/, ...). An act may be named either
@@ -74,14 +75,36 @@ def exists(commit: str, path: str) -> bool:
     return bool(git('ls-tree', '--name-only', commit, '--', path).strip())
 
 
+_REDATED: dict = {}
+
+
+def redated(branch: str) -> dict[str, str]:
+    """{commit: in-force day} from the correction commits on branch (Kind: correction) that name the commit in a
+    Supersedes trailer: its own In-force was wrong, and the correction's In-force is the day its text took effect. The
+    commit keeps its place in the history; the newest correction wins."""
+    key = branch
+    if key not in _REDATED:
+        fmt = '%(trailers:key=Supersedes,valueonly,separator=%x1f)%x1e%(trailers:key=In-force,valueonly,separator=)%x1d'
+        out: dict[str, str] = {}
+        for rec in git('log', '--no-merges', '--grep=^Kind: *correction', f'--format={fmt}', branch).split('\x1d'):
+            sup, _, day = rec.strip('\n').partition('\x1e')
+            for h in sup.split('\x1f'):
+                if h.strip() and day.strip():
+                    out.setdefault(h.strip(), day.strip())
+        _REDATED[key] = out
+    return _REDATED[key]
+
+
 def history(branch: str, path: str) -> list[tuple[str, str, str]]:
-    """(commit, in-force day, author) for every commit touching path (under either name), newest first."""
+    """(commit, in-force day, author) for every commit touching path (under either name), newest first; a commit a
+    correction supersedes is dated by the correction (redated())."""
     out = git('log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)%x09%an', branch, '--', *names(path))
+    fix = redated(branch)
     rows = []
     for line in out.splitlines():
         h, d, a = (line.split('\t') + ['', ''])[:3]
         if d.strip():
-            rows.append((h, d.strip(), a))
+            rows.append((h, fix.get(h, d.strip()), a))
     return rows
 
 
